@@ -28,7 +28,8 @@ h2 { font-size: 1.2rem; margin: 36px 0 8px; padding-top: 16px; border-top: 1px s
 a { color: var(--link); }
 ul { padding-inline-start: 1.4em; }
 li { margin: 4px 0; }
-h1, h2 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; letter-spacing: -0.01em; }
+h3 { font-size: 1.05rem; margin: 24px 0 6px; }
+h1, h2, h3 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; letter-spacing: -0.01em; }
 .back img { height: 28px; width: auto; }
 .logo-dark { display: none; }
 @media (prefers-color-scheme: dark) { .logo-light { display: none; } .logo-dark { display: block; } }

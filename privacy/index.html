@@ -13,7 +13,7 @@
 <main>
 <p class="back"><a href="../" aria-label="Prepatorix home"><img class="logo-light" src="../assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="../assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p>
 <h1>Privacy Policy</h1>
-<p class="meta">Effective date: 9 December 2026</p>
+<p class="meta">Effective date: 12 December 2026</p>
 
 <p>Prepatorix is an app for exam and interview preparation. This policy explains what data the
 Prepatorix Android app ("the app") collects, why, who receives it, and the choices you have. It
@@ -28,8 +28,8 @@ applies to the app and to this website.</p>
 <ul>
 <li>You do not need an account. We do not ask for your name, phone number or address.</li>
 <li>Your answers, results, history and statistics are stored only on your device.</li>
-<li>We use Google Firebase Analytics to understand how the app is used. It does not receive
-your email, your answers or any text you type.</li>
+<li>We use Google Firebase Analytics to understand how the app is used and Firebase Crashlytics
+to find and fix crashes. Neither receives your email, your answers or any text you type.</li>
 <li>We collect your email only if you ask us to notify you about a language or subject, and we
 use it only for that notification.</li>
 <li>We do not sell your personal data.</li>
@@ -44,7 +44,7 @@ data.</p>
 device backup. That backup is managed by Google under your Google account settings; we cannot
 access it.</p>
 
-<h2 id="analytics">4. Usage analytics</h2>
+<h2 id="analytics">4. Usage analytics and crash reports</h2>
 <p>We use <strong>Google Firebase Analytics</strong>, a service of Google, to learn which features
 are used, where people get stuck and what to improve. The app sends events such as:</p>
 <ul>
@@ -68,6 +68,19 @@ turn analytics off at any time in Settings → Privacy in the app.</p>
 <p>Google processes this data under its own terms: see
 <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a> and
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h3 id="crashes">Crash reports</h3>
+<p>We use <strong>Google Firebase Crashlytics</strong>, a service of Google, to learn when and why
+the app crashes or stops responding, so we can fix it. When that happens, the app sends a crash
+report with: the technical trace of the error, the app version, device model and manufacturer,
+operating system version, available memory and storage, screen orientation, the time of the
+crash, and a Crashlytics installation identifier generated for this installation. If analytics is
+on, the report also includes the analytics events listed above that happened shortly before the
+crash.</p>
+<p>Crash reports never contain your email, the text of questions or answers, the note you write
+in a request, the text of a feedback report or an AI prompt.</p>
+<p><strong>Your choice.</strong> Crash reports are sent to keep the app working. You can turn them
+off at any time in Settings → Privacy in the app.</p>
 
 <h2 id="notify">5. "Notify me" requests</h2>
 <p>When a language or subject is not available yet, you can ask to be notified when it is. For
@@ -120,6 +133,7 @@ the product, the purchase status and a purchase token used to verify it.</p>
 <ul>
 <li>Analytics and personalized ads: your consent where required, otherwise our legitimate
 interest in understanding and improving the app.</li>
+<li>Crash reports: our legitimate interest in keeping the app stable; you can turn them off.</li>
 <li>"Notify me" requests and question feedback: your request, so we can do what you asked.</li>
 <li>Purchases: to provide the plan you bought.</li>
 <li>Security and legal obligations: our legal obligations and legitimate interest in keeping the
@@ -128,7 +142,7 @@ service safe.</li>
 
 <h2 id="sharing">12. Who receives data</h2>
 <p>We share data only with service providers that work for us: Google (Firebase Analytics,
-AdMob, Google Play) and Cloudflare (hosting of our website and server). They may process data in
+Firebase Crashlytics, AdMob, Google Play) and Cloudflare (hosting of our website and server). They may process data in
 the United States and other countries. Where data leaves the European Economic Area or the United
 Kingdom, these providers rely on safeguards such as the European Commission's Standard
 Contractual Clauses. We may also disclose data if the law requires it. We do not sell personal
@@ -138,6 +152,7 @@ consent where consent is required.</p>
 <h2 id="retention">13. How long we keep data</h2>
 <ul>
 <li>Analytics events: up to 14 months, then deleted by Firebase.</li>
+<li>Crash reports: 90 days, then deleted by Crashlytics.</li>
 <li>"Notify me" requests: until we send the notification or you ask us to delete them, whichever
 comes first.</li>
 <li>Question feedback: as long as needed to review and fix the question, and no longer than 2
@@ -150,8 +165,8 @@ years.</li>
 personal data, to restrict or object to its processing, and to withdraw consent at any time.
 Because the app has no accounts, write to
 <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> and include the email you used
-for a request, if any. To delete analytics data for your installation, turn analytics off in the
-app and clear the app's data or reinstall it; you can also ask us to delete it. We answer within
+for a request, if any. To delete analytics data and crash reports for your installation, turn them off in the
+app and clear the app's data or reinstall it; you can also ask us to delete them. We answer within
 30 days.</p>
 <p>You also have the right to complain to a data protection authority, for example the Ukrainian
 Parliament Commissioner for Human Rights or the authority in your country.</p>
