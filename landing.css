@@ -393,3 +393,6 @@ section { padding-block: 88px; }
   html { scroll-behavior: auto; }
   .btn { transition: none; }
 }
+
+/* Keeps anchor targets clear of the sticky header. */
+section[id] { scroll-margin-top: 68px; }

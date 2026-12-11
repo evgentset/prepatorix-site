@@ -47,7 +47,7 @@
       <a href="#subjects">Subjects</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-primary header-cta" href="https://play.google.com/store/apps/details?id=app.prepatorix">Get the app</a>
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">Get the app</a>
   </div>
 </header>
 
@@ -361,7 +361,7 @@ println(result)</div>
   </div>
 </section>
 
-<section aria-labelledby="cta-title">
+<section id="download" aria-labelledby="cta-title">
   <div class="wrap">
     <div class="cta-band">
       <img class="mark" src="assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
@@ -390,5 +390,15 @@ println(result)</div>
   </div>
 </footer>
 
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
 </body>
 </html>
