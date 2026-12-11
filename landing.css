@@ -133,21 +133,21 @@ section { padding-block: 88px; }
 .badge img { display: block; width: auto; }
 /* The Google Play PNG carries its own transparent padding, so it is drawn larger to match the App Store artwork. */
 .badge-play img { height: 80px; margin: -13px -12px; }
-.badge-soon img { height: 54px; opacity: 0.45; filter: grayscale(1); }
-.soon-label {
-  position: absolute;
-  inset-block-start: -10px;
-  inset-inline-end: -10px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: var(--brand-gradient);
-  color: #FFFFFF;
-  font: 700 11px/1.2 var(--display);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  white-space: nowrap;
+/* Plain text until the iOS app is in the App Store; the official badge replaces it then. */
+.store-soon {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 54px;
+  padding-inline: 20px;
+  border-radius: 10px;
+  border: 1.5px dashed var(--outline-variant);
+  line-height: 1.15;
 }
-.cta-band .soon-label { background: #FFFFFF; color: var(--brand-start); }
+.store-soon-name { font: 700 1.05rem/1.15 var(--display); }
+.store-soon-label { font: 700 0.7rem/1.2 var(--display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--primary); }
+.cta-band .store-soon { border-color: rgba(255, 255, 255, 0.7); }
+.cta-band .store-soon-label { color: #FFFFFF; opacity: 0.85; }
 
 /* Hero */
 .hero { position: relative; padding-block: 72px 96px; overflow: hidden; }
