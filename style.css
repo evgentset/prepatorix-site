@@ -33,3 +33,16 @@ h1, h2, h3 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; letter-spa
 .back img { height: 28px; width: auto; }
 .logo-dark { display: none; }
 @media (prefers-color-scheme: dark) { .logo-light { display: none; } .logo-dark { display: block; } }
+
+/* Language switcher (tools/i18n.py) */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.lang-switch { position: relative; }
+.lang-switch summary { list-style: none; display: flex; align-items: center; gap: 6px; cursor: pointer; padding: 6px 10px; border-radius: 999px; color: var(--muted); font-weight: 600; font-size: 0.9rem; }
+.lang-switch summary::-webkit-details-marker { display: none; }
+.lang-switch summary:hover, .lang-switch[open] summary { color: var(--text); background: var(--rule); }
+.lang-switch ul { position: absolute; inset-inline-end: 0; top: calc(100% + 6px); z-index: 20; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; min-width: 300px; max-height: 70vh; overflow: auto; margin: 0; padding: 6px; list-style: none; background: var(--bg); border: 1px solid var(--rule); border-radius: 12px; box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.3); }
+.lang-switch li { margin: 0; }
+.lang-switch a { display: block; padding: 6px 10px; border-radius: 8px; text-decoration: none; color: var(--text); white-space: nowrap; font-size: 0.92rem; }
+.lang-switch a:hover, .lang-switch a:focus-visible { background: var(--rule); }
+.lang-switch a[aria-current] { font-weight: 700; color: var(--link); }
+@media (max-width: 400px) { .lang-switch ul { grid-template-columns: 1fr; min-width: 180px; } }

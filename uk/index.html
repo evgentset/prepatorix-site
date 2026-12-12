@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="uk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepatorix · Підготовка до іспитів і співбесід</title>
+<meta name="description" content="Готуйтеся до технічних співбесід та іспитів із понад 30 000 запитань із 69 дисциплін. Режими тренування та іспиту, запитання з кодом, робота над помилками й статистика. Працює офлайн.">
+<meta name="theme-color" content="#5E0081">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepatorix · Підготовка до іспитів і співбесід">
+<meta property="og:description" content="Понад 30 000 запитань із 69 дисциплін. Тренуйтеся, проходьте іспити на час і вчіться на своїх помилках. Працює офлайн.">
+<meta property="og:url" content="https://prepatorix.app/uk/">
+<meta property="og:image" content="https://prepatorix.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepatorix. Готуйтеся. Тренуйтеся. Розвивайтеся.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepatorix.app/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/landing.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/">
+<script>
+(function () {
+  var codes = ["en", "ru", "uk"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path fill="currentColor" d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></symbol>
+  <symbol id="i-restore" viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Головна сторінка Prepatorix">
+      <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="124" height="30">
+      <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="124" height="30">
+    </a>
+    <nav class="nav" aria-label="Розділи">
+      <a href="#features">Можливості</a>
+      <a href="#modes">Режими</a>
+      <a href="#subjects">Дисципліни</a>
+      <a href="#faq">Поширені запитання</a>
+    </nav>
+    <!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Мова: Українська"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>UK</span></summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk" aria-current="page">Українська</a></li></ul></details><!-- /i18n-switcher -->
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">Завантажити застосунок</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Підготовка до іспитів і співбесід</span>
+      <h1>Приходьте на співбесіду <span class="gradient-text">вже підготовленими.</span></h1>
+      <p class="lead">Prepatorix перетворює понад 30 000 ретельно підготовлених запитань на короткі цілеспрямовані тренування. Вивчайте матеріал із миттєвими поясненнями, тренуйтеся в умовах іспиту та перетворюйте кожну помилку на наступний урок.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Завантажити з Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, незабаром"><span class="store-soon-name">App Store</span><span class="store-soon-label">Незабаром</span></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>30 000+</strong><span>запитань</span></div>
+        <div class="stat"><strong>69</strong><span>дисциплін</span></div>
+        <div class="stat"><strong>23</strong><span>мови контенту</span></div>
+        <div class="stat"><strong>100%</strong><span>офлайн</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+          <div class="appbar"><span class="title">Kotlin</span><span class="chip">Тренування</span></div>
+          <div class="progress"><i></i></div>
+          <div class="q">
+            <div class="meta">Запитання 8 із 20 · Колекції</div>
+            <h4>Що виведе цей код?</h4>
+            <div class="code">val list = listOf(1, 2, 3)
+val result = list
+    .map { it * 2 }
+    .filter { it &gt; 2 }
+println(result)</div>
+            <div class="opt"><b>A</b>[2, 4, 6]</div>
+            <div class="opt correct"><b>B</b>[4, 6]<span class="tag">✓ Правильно</span></div>
+            <div class="opt"><b>C</b>[1, 2, 3]</div>
+            <div class="opt"><b>D</b>Помилка компіляції</div>
+          </div>
+          <div class="explain"><strong>Чому:</strong> map подвоює кожен елемент до [2, 4, 6], а filter залишає значення, більші за 2.</div>
+          <div class="screen-cta">Наступне запитання</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Можливості</span>
+      <h2>Усе необхідне для підготовки — нічого зайвого</h2>
+      <p class="lead">Створено для тих хвилин, які у вас справді є: у дорозі, між зустрічами, напередодні співбесіди.</p>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-school"/></svg></div>
+        <h3>Навчайтеся в процесі</h3>
+        <p>У режимі тренування кожна відповідь перевіряється миттєво, із поясненням, чому вона правильна або неправильна.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-timer"/></svg></div>
+        <h3>Справжні умови іспиту</h3>
+        <p>Режим іспиту додає таймер і приховує результати до завершення, тож оцінка показує, що ви справді знаєте.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>Запитання зі справжнім кодом</h3>
+        <p>Читайте фрагмент, передбачайте результат, знаходьте помилку. Форматування коду зберігається, і він не переноситься навіть на маленькому екрані.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-replay"/></svg></div>
+        <h3>Помилки стають тренуванням</h3>
+        <p>Кожна неправильна відповідь зберігається. Повторюйте саме ці запитання, доки не засвоїте їх — за дисципліною або темою.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-restore"/></svg></div>
+        <h3>Продовжуйте з того самого місця</h3>
+        <p>Закривайте застосунок посеред сесії, навіть під час іспиту. Відповіді й таймер зберігаються, а ви продовжуєте саме там, де зупинилися.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>Стежте за прогресом</h3>
+        <p>Історія кожної сесії, перегляд відповідей, точність за дисциплінами та час навчання. Знайте свій рівень до справжнього випробування.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-offline"/></svg></div>
+        <h3>Повністю працює офлайн</h3>
+        <p>Завантажте дисципліну один раз — і її запитання залишаться на телефоні. Без з’єднання, облікового запису й очікування.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-ai"/></svg></div>
+        <h3>Заглиблюйтеся з AI</h3>
+        <p>Надсилайте свої помилки до ChatGPT, Claude чи іншого асистента з готовим запитом: пояснення понять і нові вправи.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Два способи підготовки</span>
+      <h2>Спочатку вивчіть. Потім перевірте себе.</h2>
+    </div>
+    <div class="modes">
+      <div class="mode">
+        <span class="chip">Тренування</span>
+        <h3>Режим тренування</h3>
+        <p>Для навчання. Оберіть дисципліну, складність і теми та отримуйте відгук одразу після відповіді.</p>
+        <ul>
+          <li>Миттєвий результат після кожного запитання</li>
+          <li>Пояснення до кожної відповіді</li>
+          <li>Вибір тем і складності</li>
+          <li>Запитання з одним або кількома варіантами відповіді</li>
+        </ul>
+      </div>
+      <div class="mode exam">
+        <span class="chip">Іспит</span>
+        <h3>Режим іспиту</h3>
+        <p>Для самоперевірки. Проходження на час без підказок — як на справжньому тесті або етапі відбору.</p>
+        <ul>
+          <li>Таймер, який зберігається після закриття застосунку</li>
+          <li>Результати лише після завершення</li>
+          <li>Перехід між запитаннями через навігатор</li>
+          <li>Повний перегляд відповідей на екрані результатів</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Усередині застосунку</span>
+      <h2 id="showcase-title">Зрозуміло, спокійно й зосереджено на запитанні</h2>
+    </div>
+    <div class="showcase-grid">
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">System Design</span><span class="chip">⏱ 18:42</span></div>
+            <div class="progress"><i style="width:30%"></i></div>
+            <div class="q">
+              <div class="meta">Запитання 12 із 40 · Оберіть усі правильні варіанти</div>
+              <h4>Які методи зменшують затримку читання для популярної сторінки товару?</h4>
+              <div class="opt sel"><b>✓</b>Кешувати сформовану сторінку в CDN</div>
+              <div class="opt sel"><b>✓</b>Додати репліку для читання каталогу</div>
+              <div class="opt"><b></b>Збільшити розмір пакета запису</div>
+              <div class="opt sel"><b>✓</b>Зберігати популярні елементи в кеші в пам’яті</div>
+            </div>
+            <div class="screen-cta">Далі</div>
+          </div>
+        </div>
+        <figcaption>Режим іспиту<span>Таймер, навігатор запитань і жодних підказок до завершення.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Результат</span><span class="chip">Іспит</span></div>
+            <div class="score-ring"><div><span><strong>86%</strong>Результат</span></div></div>
+            <p style="text-align:center;font:700 15px/1.3 var(--display);margin-bottom:14px">Python · 40 запитань</p>
+            <div class="tiles">
+              <div class="tile"><strong>34 / 40</strong><span>Правильні</span></div>
+              <div class="tile"><strong>24:10</strong><span>Тривалість</span></div>
+              <div class="tile"><strong>89%</strong><span>Точність відповідей</span></div>
+              <div class="tile"><strong>6</strong><span>Для повторення</span></div>
+            </div>
+            <div class="screen-cta">Переглянути відповіді</div>
+          </div>
+        </div>
+        <figcaption>Результати й перегляд<span>Переглядайте кожну відповідь, правильний варіант і пояснення.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Статистика</span></div>
+            <div class="tiles">
+              <div class="tile"><strong>48</strong><span>Сесій</span></div>
+              <div class="tile"><strong>81%</strong><span>Середній результат</span></div>
+            </div>
+            <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:94%"></i></div>
+            <div class="rowlist">
+              <div>Kotlin<em>92%</em></div>
+              <div>Android<em>84%</em></div>
+              <div>Алгоритми<em>71%</em></div>
+              <div>System Design<em>66%</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Статистика<span>Точність за дисциплінами, час навчання та ваша динаміка.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">69 дисциплін</span>
+      <h2>Від першої мови програмування до System Design</h2>
+      <p class="lead">Кожна дисципліна поділена на теми та рівні junior, middle і senior, а запитання сформульовані в стилі справжніх співбесід: сценарії, компроміси, налагодження та класичні задачі.</p>
+    </div>
+    <div class="subject-groups">
+      <div class="card">
+        <h3>Мови програмування</h3>
+        <div class="chips"><span>Java</span><span>Kotlin</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>C#</span><span>Go</span><span>Rust</span><span>Swift</span><span>PHP</span><span>Ruby</span><span>Scala</span><span>Dart</span><span>Elixir</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="card">
+        <h3>Мобільна розробка</h3>
+        <div class="chips"><span>Android</span><span>iOS</span><span>Flutter</span><span>React Native</span><span>Kotlin Multiplatform</span></div>
+      </div>
+      <div class="card">
+        <h3>Веб і бекенд</h3>
+        <div class="chips"><span>HTML &amp; CSS</span><span>React</span><span>Angular</span><span>Vue</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Spring</span><span>.NET</span><span>API Design</span><span>Web Performance</span></div>
+      </div>
+      <div class="card">
+        <h3>Комп’ютерні науки й архітектура</h3>
+        <div class="chips"><span>Алгоритми</span><span>OOP &amp; Design Patterns</span><span>System Design</span><span>Мікросервіси</span><span>Мережі</span><span>Операційні системи</span><span>Безпека застосунків</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h3>Дані та AI</h3>
+        <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>Аналіз даних</span><span>Data Science</span><span>Data Engineering</span><span>Apache Spark</span><span>Machine Learning</span><span>Deep Learning</span><span>LLMs</span></div>
+      </div>
+      <div class="card">
+        <h3>DevOps і хмарні технології</h3>
+        <div class="chips"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span><span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>Якість, продукт і дизайн</h3>
+        <div class="chips"><span>QA &amp; Testing</span><span>Test Automation</span><span>Agile &amp; Scrum</span><span>Product Management</span><span>Business Analysis</span><span>UX Design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Як це працює</span>
+      <h2 id="how-title">Готові менш ніж за хвилину</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Оберіть дисципліни</h3><p>Виберіть теми іспиту або співбесіди. Додавайте нові будь-коли.</p></div>
+      <div class="step"><h3>Тренуйтеся або проходьте іспит</h3><p>Задайте кількість запитань, складність і теми або скористайтеся збереженими налаштуваннями.</p></div>
+      <div class="step"><h3>Переглядайте й повторюйте</h3><p>Перегляньте свої відповіді, а потім повторюйте помилки, доки результат не зросте.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lang-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Мови</span>
+      <h2 id="lang-title">Готуйтеся своєю мовою</h2>
+    </div>
+    <div class="langs">
+      <div class="lang-card">
+        <strong class="gradient-text">23</strong>
+        <p>мови контенту. Кожне запитання, відповідь і пояснення доступні кожною з них.</p>
+        <div class="chips"><span>English</span><span>Español</span><span>Français</span><span>Português</span><span>Русский</span><span>Deutsch</span><span>日本語</span><span>Türkçe</span><span>Italiano</span><span>Polski</span><span>Українська</span><span>Nederlands</span><span>Română</span><span>Ελληνικά</span><span>Čeština</span><span>Slovenčina</span><span>Svenska</span><span>Magyar</span><span>עברית</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span><span>한국어</span><span>العربية</span></div>
+      </div>
+      <div class="lang-card">
+        <strong class="gradient-text">19</strong>
+        <p>мов інтерфейсу. Застосунок автоматично використовує мову вашого пристрою.</p>
+        <div class="chips"><span>English</span><span>Deutsch</span><span>Español</span><span>Français</span><span>Italiano</span><span>Português</span><span>Nederlands</span><span>Polski</span><span>Čeština</span><span>Slovenčina</span><span>Română</span><span>Ελληνικά</span><span>Türkçe</span><span>Русский</span><span>Українська</span><span>日本語</span><span>한국어</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Поширені запитання</span>
+      <h2>Відповіді на запитання</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Prepatorix безкоштовний?</summary>
+        <p>Так. Режими тренування та іспиту, пояснення й перегляд відповідей безкоштовні, без денних обмежень. Незабаром з’явиться план Premium із розумним повторенням помилок, оцінкою готовності та повними пробними іспитами.</p>
+      </details>
+      <details>
+        <summary>Чи потрібні обліковий запис або підключення до інтернету?</summary>
+        <p>Обліковий запис і реєстрація не потрібні. Підключення потрібне лише для завантаження дисципліни; після цього її запитання зберігаються на телефоні, тож застосунок працює в літаку чи метро.</p>
+      </details>
+      <details>
+        <summary>Що станеться, якщо я закрию застосунок посеред іспиту?</summary>
+        <p>Нічого не втратиться. Ваші відповіді й таймер постійно зберігаються, а сесія відкриється саме там, де ви її залишили.</p>
+      </details>
+      <details>
+        <summary>Хто створює запитання?</summary>
+        <p>Запитання створені для підготовки у форматі співбесід і перевірені на точність. Кожне має пояснення. Якщо щось здається неправильним, повідомте про це прямо із запитання — ми все виправимо.</p>
+      </details>
+      <details>
+        <summary>Чи є версія для iPhone?</summary>
+        <p>Застосунок для iOS уже в розробці. Сьогодні Prepatorix доступний на Android.</p>
+      </details>
+      <details>
+        <summary>Які дані збирає застосунок?</summary>
+        <p>Ваші відповіді й прогрес залишаються на пристрої. Ми використовуємо анонімну аналітику використання, щоб покращувати застосунок. Деталі читайте в нашій <a href="/uk/privacy/">Політиці конфіденційності</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <img class="mark" src="/assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
+      <h2 id="cta-title">Ваша наступна співбесіда починається тут</h2>
+      <p>Завантажте Prepatorix і дайте відповідь на перше запитання менш ніж за хвилину.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Завантажити з Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, незабаром"><span class="store-soon-name">App Store</span><span class="store-soon-label">Незабаром</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="99" height="24">
+    <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="99" height="24">
+    <span>© 2026 Prepatorix</span>
+    <nav aria-label="Нижній колонтитул">
+      <a href="/uk/privacy/">Політика конфіденційності</a>
+      <a href="/uk/terms/">Умови використання</a>
+      <a href="mailto:hello@prepatorix.app">Контакти</a>
+      <a href="https://play.google.com/store/apps/details?id=app.prepatorix">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
+</body>
+</html>
