@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="hu" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Felhasználási feltételek · Prepatorix</title>
+<meta name="description" content="A Prepatorix alkalmazás használatára vonatkozó feltételek.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/hu/terms/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/terms/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/terms/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/terms/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/terms/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/terms/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/terms/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/terms/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/terms/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/terms/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/terms/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/terms/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/terms/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/terms/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/terms/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/terms/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/terms/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/terms/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/terms/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/terms/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/terms/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/terms/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/terms/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/terms/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/terms/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/hu/" aria-label="Prepatorix kezdőlap"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Nyelv: Magyar"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>HU</span></summary><ul><li><a href="/terms/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/terms/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/terms/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/terms/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/terms/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/terms/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/terms/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/terms/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/terms/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/terms/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/terms/" hreflang="hu" lang="hu" data-lang="hu" aria-current="page">Magyar</a></li><li><a href="/he/terms/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/terms/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/terms/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/terms/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/terms/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Felhasználási feltételek</h1>
+<p class="meta">Hatálybalépés dátuma: 2026. december 12.</p>
+<!-- i18n-legal-note --><p class="meta">Ez a szöveg fordítás; eltérés esetén a <a href="/terms/">angol nyelvű változat</a> az irányadó.</p><!-- /i18n-legal-note -->
+
+<p>Ezek a feltételek vonatkoznak a Prepatorix Android- és iOS-alkalmazásának (a továbbiakban: „az alkalmazás”) és a jelen weboldalnak a használatára. Az alkalmazás telepítésével vagy használatával elfogadod ezeket. Ha nem értesz egyet velük, kérjük, ne használd az alkalmazást.</p>
+
+<h2 id="who">1. Kik vagyunk</h2>
+<p>A Prepatorix fejlesztője és üzemeltetője Yevhen Tsot, Ukrajnában élő egyéni fejlesztő (a továbbiakban: „Prepatorix”, „mi”, „minket”).</p>
+<p>Kapcsolat: <a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+
+<h2 id="app">2. Mi az alkalmazás</h2>
+<p>A Prepatorix gyakorlókérdésekkel, magyarázatokkal, vizsgákkal, eredményekkel és statisztikákkal segít felkészülni a vizsgákra és a technikai interjúkra. Az alkalmazáshoz nincs szükség fiókra, a haladásodat pedig az eszközödön tároljuk, az <a href="/hu/privacy/">Adatvédelmi szabályzatunkban</a> leírtak szerint.</p>
+<p>Az alkalmazás használatához legalább 16 évesnek kell lenned, vagy szülői, illetve gyámi engedéllyel kell rendelkezned.</p>
+
+<h2 id="content">3. Tananyag</h2>
+<p>A kérdéseket, válaszokat és magyarázatokat gondosan írjuk és ellenőrizzük, és folyamatosan fejlesztjük őket. A tartalom azonban kizárólag tanulási és gyakorlási célokat szolgál:</p>
+<ul>
+<li>tartalmazhat hibákat, illetve a technológiák változásával elavulhat;</li>
+<li>nem minősül szakmai, jogi vagy karrier-tanácsadásnak;</li>
+<li>nem garantálja, hogy sikerül teljesítened egy vizsgát, interjút vagy tanúsítványt szerezned.</li>
+</ul>
+<p>Ha hibát találsz, kérjük, jelentsd az alkalmazásban az adott kérdésből. Ezzel mindenkinek segítesz.</p>
+<p>Az alkalmazásban említett programnyelvek, keretrendszerek, termékek és tanúsítványok nevei a tulajdonosaik védjegyei. A Prepatorix nem áll kapcsolatban velük, és nem támogatják a Prepatorixot.</p>
+
+<h2 id="plans">4. Ingyenes és fizetős csomagok</h2>
+<p>Az alkalmazás alapfunkciói ingyenesek. Egyes funkciók, magasabb limitek és további tartalmak fizetős csomagban (Premium) érhetők el. Az egyes csomagok tartalmát a vásárlás előtt megmutatjuk az alkalmazásban.</p>
+<ul>
+<li><strong>Ingyenes próbaidőszak és promóciós hozzáférés.</strong> Az új telepítések ingyenes Premium-időszakot kaphatnak, a korai felhasználók pedig az alkalmazásban az adott időpontban leírtak szerint alapítói ajánlat keretében Premium-hozzáférést kaphatnak. Ez a hozzáférés az alkalmazás eszközödre történő telepítéséhez kötődik, és előfordulhat, hogy az alkalmazás újratelepítése vagy új eszközre költözés után nem állítható vissza.</li>
+<li><strong>Az előfizetéseket</strong> a Google Play (iOS-en az App Store) számlázza az általad választott időszakra, és az előfizetés automatikusan megújul, amíg le nem mondod. Bármikor lemondhatod a Google Play- vagy App Store-előfizetési beállításaidban; a Premium-hozzáférés az általad kifizetett időszak végéig aktív marad.</li>
+<li><strong>Az egyszeri vásárlások</strong>, például a szezonbérlet, ahhoz az áruházi fiókhoz kapcsolódnak, amelyet a vásárláskor használtál, és visszaállíthatók azokon az eszközeiden, amelyeken ugyanazt a fiókot használod. A szezonbérlet a vásárláskor feltüntetett időszakra biztosít Premium-hozzáférést, és nem újul meg.</li>
+<li><strong>Az árak</strong> az alkalmazásban és az áruházban, a helyi pénznemedben jelennek meg, mielőtt megerősíted a vásárlást. Ha módosítjuk egy előfizetés árát, az áruház a szabályai szerint előzetesen értesít róla.</li>
+<li><strong>A visszatérítéseket</strong> a Google Play vagy az App Store kezeli a saját visszatérítési szabályzata alapján. Nekünk is írhatsz, és segítünk, amennyiben azt az áruház lehetővé teszi.</li>
+</ul>
+<p>Ha az Európai Unióban vagy az Egyesült Királyságban élsz, a digitális tartalom megvásárlásától számított 14 napon belül elállási jogod van. Amikor kéred a tartalom vagy az előfizetés azonnali megkezdését, elfogadod, hogy ez a jogod a hozzáférés megkezdésekor megszűnik, a jogszabályok által megengedett módon. Ez nem érinti a hibás vagy a leírtaknak meg nem felelő tartalommal kapcsolatos törvényes jogaidat.</p>
+
+<h2 id="ads">5. Hirdetések</h2>
+<p>Az alkalmazás ingyenes verziója hirdetéseket jeleníthet meg. A fizetős csomagok, az ingyenes próbaidőszak és az alapítói hozzáférés nem tartalmaz hirdetéseket. A hirdetések adatfelhasználásáról az <a href="/hu/privacy/#ads">Adatvédelmi szabályzat</a> rendelkezik.</p>
+
+<h2 id="use">6. Elfogadható használat</h2>
+<p>Az alkalmazást saját tanulásodra használhatod. Elfogadod, hogy nem fogsz:</p>
+<ul>
+<li>kérdéseket, válaszokat vagy magyarázatokat egészben vagy nagyobb részben másolni, kinyerni, közzétenni, értékesíteni vagy újra terjeszteni, többek között másik termék vagy adathalmaz betanításához vagy létrehozásához;</li>
+<li>az alkalmazást visszafejteni, módosítani vagy manipulálni, illetve megkerülni a csomagokra, limitekre vagy vásárlásokra vonatkozó korlátozásokat;</li>
+<li>az alkalmazást vagy a visszajelzési űrlapokat kéretlen, jogellenes vagy sértő tartalom küldésére használni;</li>
+<li>zavarni az alkalmazás, a weboldalunk vagy a szervereink működését.</li>
+</ul>
+<p>Saját eredményed képének megosztása vagy egyetlen kérdés idézése annak megvitatásához megengedett.</p>
+
+<h2 id="ip">7. Tulajdonjog</h2>
+<p>Az alkalmazás, annak kialakítása, a Prepatorix név és logó, valamint a tananyag hozzánk vagy licencadóinkhoz tartozik. Személyes, nem kizárólagos és nem átruházható jogot biztosítunk számodra az alkalmazás használatára az általad birtokolt vagy ellenőrzött eszközökön, e feltételek és annak az áruháznak a szabályai szerint, ahonnan letöltötted.</p>
+<p>Ha visszajelzést vagy javaslatot küldesz nekünk, például jelentesz egy kérdéssel kapcsolatos hibát, engedélyezed számunkra annak felhasználását az alkalmazás fejlesztéséhez, anélkül, hogy ezzel szemben bármilyen kötelezettségünk keletkezne veled szemben.</p>
+
+<h2 id="third-party">8. Egyéb alkalmazások és szolgáltatások</h2>
+<p>Az alkalmazás átadhat egy kérdést az általad választott AI-asszisztensnek vagy másik alkalmazásnak, és megoszthatja az eredményed képét az eszközöd megosztási felületén keresztül. Ezeket az alkalmazásokat és szolgáltatásokat nem mi üzemeltetjük, és azokra a saját feltételeik vonatkoznak. Az AI által adott válaszok tévesek lehetnek; ellenőrizd őket, mielőtt rájuk hagyatkozol.</p>
+<p>A vásárlásokat a Google Play vagy az App Store dolgozza fel a saját feltételei szerint.</p>
+
+<h2 id="availability">9. Az alkalmazás változásai</h2>
+<p>Folyamatosan fejlesztjük az alkalmazást, ezért funkciókat és tartalmakat adhatunk hozzá, módosíthatunk vagy távolíthatunk el. Ha eltávolítunk egy olyan fizetős funkciót, amely központi jelentőségű az általad kifizetett csomagban, tisztességes megoldást kínálunk, például időarányos visszatérítést, amennyiben azt az áruház lehetővé teszi. Előfordulhat, hogy megszüntetjük az alkalmazás kínálatát; ilyen esetben igyekszünk előzetesen értesítést küldeni.</p>
+
+<h2 id="liability">10. Felelősségünk</h2>
+<p>Az alkalmazást „adott állapotban” és „elérhető állapotban” biztosítjuk. A jogszabályok által megengedett mértékben nem vállalunk felelősséget közvetett vagy következményes károkért, az elvesztett lehetőségekért, például egy sikertelen vizsga vagy interjú miatt, illetve az eszközödön tárolt adatok elvesztéséért. A veled szembeni teljes felelősségünk a követelés benyújtását megelőző 12 hónapban az alkalmazásért általad fizetett összegre korlátozódik.</p>
+<p>E feltételek egyetlen rendelkezése sem korlátozza a jogszabály alapján nem korlátozható felelősséget, például a szándékosságért vagy súlyos gondatlanságért fennálló felelősséget, illetve a lakóhelyed szerinti országban fogyasztóként megillető kötelező jogaidat.</p>
+
+<h2 id="termination">11. E feltételek megszüntetése</h2>
+<p>Bármikor abbahagyhatod az alkalmazás használatát annak eltávolításával; előtte mondd le az előfizetést az áruházi beállításaidban. Felfüggeszthetjük az alkalmazás manipulálásával vagy a vásárlások manipulálásával megszerzett fizetős funkciókhoz való hozzáférést.</p>
+
+<h2 id="law">12. Alkalmazandó jog</h2>
+<p>Ezekre a feltételekre Ukrajna jogszabályai irányadók. Ha fogyasztó vagy, a lakóhelyed szerinti ország kötelező jogszabályai által biztosított védelmet is megtartod, és a követelésedet az ottani bíróságokon is előterjesztheted. Mielőtt bírósághoz fordulnál, kérjük, írj nekünk: a legtöbb problémát gyorsan meg lehet oldani.</p>
+
+<h2 id="changes">13. A feltételek módosítása</h2>
+<p>Frissíthetjük ezeket a feltételeket, például új funkciók hozzáadásakor vagy a jogszabályok változásakor. Módosítjuk a fenti hatálybalépési dátumot, és ha a változás jelentős, az alkalmazásban is tájékoztatunk róla. Ha a változás hatálybalépése után tovább használod az alkalmazást, az új feltételek alkalmazandók.</p>
+
+<h2 id="contact">14. Kapcsolat</h2>
+<p>Prepatorix<br>
+<a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+</main>
+</body>
+</html>

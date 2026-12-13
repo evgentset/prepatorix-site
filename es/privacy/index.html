@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad · Prepatorix</title>
+<meta name="description" content="Cómo la app Prepatorix recopila, utiliza y protege tus datos.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/es/" aria-label="Página de inicio de Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Idioma: Español"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>ES</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es" aria-current="page">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Política de privacidad</h1>
+<p class="meta">Fecha de entrada en vigor: 12 de diciembre de 2026</p>
+<!-- i18n-legal-note --><p class="meta">Esta es una traducción. Si existe alguna discrepancia, prevalece la versión en inglés, disponible en <a href="/privacy/">esta página</a>.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix es una app para preparar exámenes y entrevistas. Esta política explica qué datos recopila
+la app de Android de Prepatorix («la app»), por qué los recopilamos, quién los recibe y qué opciones
+tienes. Se aplica a la app y a este sitio web. Las reglas de uso de la app se encuentran en nuestros
+<a href="/es/terms/">Términos de uso</a>.</p>
+
+<h2 id="who">1. Quiénes somos</h2>
+<p>Prepatorix es desarrollada y operada por Yevhen Tsot, un desarrollador independiente con sede en Ucrania
+(«Prepatorix», «nosotros»). Somos los responsables del tratamiento de los datos personales descritos aquí.</p>
+<p>Contacto: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Resumen</h2>
+<ul>
+<li>No necesitas una cuenta. No te pedimos tu nombre, número de teléfono ni dirección.</li>
+<li>Tus respuestas, resultados, historial y estadísticas se almacenan únicamente en tu dispositivo.</li>
+<li>Usamos Google Firebase Analytics para entender cómo se utiliza la app y Firebase Crashlytics
+para encontrar y solucionar fallos. Ninguno recibe tu correo electrónico, tus respuestas ni ningún texto que escribas.</li>
+<li>Solo recopilamos tu correo electrónico si nos pides que te avisemos sobre un idioma o una materia, y
+lo usamos únicamente para enviarte esa notificación.</li>
+<li>No vendemos tus datos personales.</li>
+</ul>
+
+<h2 id="device">3. Datos almacenados únicamente en tu dispositivo</h2>
+<p>Tus sesiones, respuestas, resultados, errores, historial, estadísticas y ajustes se guardan en el
+almacenamiento privado de la app en tu dispositivo para que puedas continuar donde lo dejaste y revisar tu
+progreso. No recibimos estos datos. Se eliminan cuando desinstalas la app o borras sus datos.</p>
+<p>Si la copia de seguridad de Android está activada para tu cuenta de Google, Android puede incluir estos datos
+en la copia de seguridad de tu dispositivo. Google gestiona esa copia de seguridad según los ajustes de tu cuenta
+de Google; no podemos acceder a ella.</p>
+
+<h2 id="analytics">4. Analítica de uso e informes de fallos</h2>
+<p>Usamos <strong>Google Firebase Analytics</strong>, un servicio de Google, para saber qué funciones se utilizan,
+dónde tienen dificultades las personas y qué podemos mejorar. La app envía eventos como:</p>
+<ul>
+<li>app abierta, incorporación completada, pantalla visualizada;</li>
+<li>sesión iniciada o completada, con la materia, el modo, la dificultad, el número de preguntas y
+un rango de puntuación (por ejemplo, «40–49»), nunca tus respuestas exactas;</li>
+<li>elemento de Próximamente visualizado, vista previa iniciada o completada, resultado compartido y app
+elegida en el panel para compartir, transferencia a una IA iniciada, compartida o cancelada;</li>
+<li>idioma o materia solicitados (solo el código del idioma o de la materia).</li>
+</ul>
+<p>Firebase también recopila automáticamente: un identificador de instancia de la app generado para esta
+instalación, el modelo del dispositivo, la versión del sistema operativo, la versión de la app, el idioma del
+dispositivo, el país o región aproximados (derivados de tu dirección IP, que Google no almacena como parte de
+los datos analíticos) y el tiempo de interacción. Hemos desactivado la recopilación del ID de publicidad por
+parte de Firebase Analytics.</p>
+<p>Analytics nunca recibe tu correo electrónico, la nota que escribes en una solicitud, el texto de las preguntas
+o respuestas, el texto de un informe de comentarios ni un prompt de IA.</p>
+<p><strong>Tu elección.</strong> Cuando la ley exige consentimiento (por ejemplo, en el Espacio Económico
+Europeo, el Reino Unido y Suiza), la analítica solo funciona después de que aceptes. Puedes desactivar la
+analítica en cualquier momento en Ajustes → Privacidad dentro de la app.</p>
+<p>Google procesa estos datos conforme a sus propios términos: consulta
+<a href="https://firebase.google.com/support/privacy">Privacidad y seguridad de Firebase</a> y la
+<a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.</p>
+
+<h3 id="crashes">Informes de fallos</h3>
+<p>Usamos <strong>Google Firebase Crashlytics</strong>, un servicio de Google, para saber cuándo y por qué
+la app falla o deja de responder, de modo que podamos solucionarlo. Cuando ocurre, la app envía un informe de
+fallo con: el registro técnico del error, la versión de la app, el modelo y fabricante del dispositivo, la
+versión del sistema operativo, la memoria y el almacenamiento disponibles, la orientación de la pantalla, la
+hora del fallo y un identificador de instalación de Crashlytics generado para esta instalación. Si la analítica
+está activada, el informe también incluye los eventos analíticos indicados anteriormente que ocurrieron poco
+antes del fallo.</p>
+<p>Los informes de fallos nunca contienen tu correo electrónico, el texto de las preguntas o respuestas, la nota
+que escribes en una solicitud, el texto de un informe de comentarios ni un prompt de IA.</p>
+<p><strong>Tu elección.</strong> Los informes de fallos se envían para mantener la app en funcionamiento. Puedes
+desactivarlos en cualquier momento en Ajustes → Privacidad dentro de la app.</p>
+
+<h2 id="notify">5. Solicitudes de «Avísame»</h2>
+<p>Cuando un idioma o una materia aún no está disponible, puedes pedir que te avisemos cuando lo esté. Para ello
+recopilamos:</p>
+<ul>
+<li>tu dirección de correo electrónico;</li>
+<li>el idioma o la materia por la que preguntaste;</li>
+<li>en el caso de las materias, una nota opcional de hasta 300 caracteres sobre aquello para lo que te estás preparando.</li>
+</ul>
+<p>Usamos tu correo electrónico únicamente para avisarte de que ese idioma o materia está disponible. No enviamos
+marketing ni compartimos tu correo electrónico con anunciantes. La solicitud se conserva en tu dispositivo hasta
+que se entrega a nuestro servidor, alojado por nuestros proveedores de servicios (Google Firebase y Cloudflare).
+Puedes retirar una solicitud en cualquier momento escribiéndonos.</p>
+
+<h2 id="feedback">6. Comentarios sobre preguntas</h2>
+<p>Si informas de un problema con una pregunta, recibimos el identificador de la pregunta, el motivo que
+seleccionaste y el mensaje que escribiste. No incluyas información personal en el mensaje. Usamos estos informes
+únicamente para corregir y mejorar el contenido.</p>
+
+<h2 id="ai">7. Envío de errores a un asistente de IA</h2>
+<p>Puedes elegir enviar tus errores a un asistente de IA como ChatGPT o Claude, o a cualquier app mediante el
+panel para compartir de Android. Antes de que nada salga de la app, te mostramos qué se enviará: la materia,
+los temas, las preguntas, tus respuestas incorrectas, las respuestas correctas y las explicaciones. El prompt
+no contiene ningún correo electrónico, cuenta, dispositivo ni identificador analítico. La app que elijas recibe
+este contenido directamente de tu dispositivo y lo gestiona conforme a su propia política de privacidad; nosotros
+no lo recibimos.</p>
+
+<h2 id="share">8. Compartir un resultado</h2>
+<p>Cuando compartes un resultado, la app crea una imagen con la materia, el modo, la puntuación y la duración,
+y la pasa a la app que elijas. No contiene ningún nombre, correo electrónico ni respuestas. No recibimos la
+imagen.</p>
+
+<h2 id="ads">9. Publicidad</h2>
+<p>La versión gratuita de la app puede mostrar anuncios ofrecidos por <strong>Google AdMob</strong>. Los planes
+Premium, de prueba y otros planes de pago no muestran anuncios, y el servicio publicitario no se inicia para ellos.</p>
+<p>Para mostrar y medir anuncios, AdMob puede recopilar el ID de publicidad de tu dispositivo, la dirección IP,
+información del dispositivo y de la app, e interacciones con anuncios. Cuando la ley exige consentimiento, usamos
+la herramienta de consentimiento de Google para preguntarte antes de cualquier solicitud de anuncio, y puedes
+cambiar tu elección posteriormente en Ajustes → Privacidad. Sin consentimiento, solo se muestran anuncios no
+personalizados o limitados. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android.</p>
+<p>Consulta <a href="https://policies.google.com/technologies/partner-sites">Cómo utiliza Google la información
+de sitios o apps que usan sus servicios</a>.</p>
+
+<h2 id="purchases">10. Compras</h2>
+<p>Las suscripciones y compras se procesan mediante <strong>Google Play</strong>. Nunca recibimos los datos de
+tu tarjeta ni de pago. Solo recibimos de Google Play lo necesario para desbloquear tu plan: el producto, el
+estado de la compra y un token de compra utilizado para verificarla.</p>
+
+<h2 id="legal">11. Por qué podemos tratar tus datos</h2>
+<ul>
+<li>Analítica y anuncios personalizados: tu consentimiento cuando sea necesario; de lo contrario, nuestro
+interés legítimo en comprender y mejorar la app.</li>
+<li>Informes de fallos: nuestro interés legítimo en mantener la app estable; puedes desactivarlos.</li>
+<li>Solicitudes de «Avísame» y comentarios sobre preguntas: tu solicitud, para que podamos hacer lo que pediste.</li>
+<li>Compras: para proporcionarte el plan que compraste.</li>
+<li>Seguridad y obligaciones legales: nuestras obligaciones legales y nuestro interés legítimo en mantener el
+servicio seguro.</li>
+</ul>
+
+<h2 id="sharing">12. Quién recibe los datos</h2>
+<p>Solo compartimos datos con proveedores de servicios que trabajan para nosotros: Google (Firebase Analytics,
+Firebase Crashlytics, AdMob, Google Play) y Cloudflare (alojamiento de nuestro sitio web y servidor). Pueden
+procesar datos en Estados Unidos y otros países. Cuando los datos salen del Espacio Económico Europeo o del Reino
+Unido, estos proveedores se basan en garantías como las Cláusulas Contractuales Tipo de la Comisión Europea.
+También podemos revelar datos si la ley lo exige. No vendemos datos personales ni los compartimos para publicidad
+comportamental entre contextos, excepto mediante AdMob con tu consentimiento cuando este sea necesario.</p>
+
+<h2 id="retention">13. Durante cuánto tiempo conservamos los datos</h2>
+<ul>
+<li>Eventos analíticos: hasta 14 meses; después Firebase los elimina.</li>
+<li>Informes de fallos: 90 días; después Crashlytics los elimina.</li>
+<li>Solicitudes de «Avísame»: hasta que enviemos la notificación o nos pidas que las eliminemos, lo que ocurra primero.</li>
+<li>Comentarios sobre preguntas: durante el tiempo necesario para revisar y corregir la pregunta, y no más de 2 años.</li>
+<li>Datos en tu dispositivo: hasta que los elimines o desinstales la app.</li>
+</ul>
+
+<h2 id="rights">14. Tus derechos</h2>
+<p>Según dónde vivas, puedes pedirnos acceder a tus datos personales, corregirlos, eliminarlos o exportarlos,
+restringir u oponerte a su tratamiento y retirar tu consentimiento en cualquier momento. Como la app no tiene
+cuentas, escribe a <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> e incluye el correo
+electrónico que utilizaste para una solicitud, si corresponde. Para eliminar los datos analíticos y los informes
+de fallos de tu instalación, desactívalos en la app y borra los datos de la app o reinstálala; también puedes
+pedirnos que los eliminemos. Respondemos en un plazo de 30 días.</p>
+<p>También tienes derecho a presentar una reclamación ante una autoridad de protección de datos, por ejemplo, el
+Comisionado Parlamentario de Ucrania para los Derechos Humanos o la autoridad de tu país.</p>
+
+<h2 id="children">15. Menores</h2>
+<p>La app no está dirigida a menores de 16 años y no recopilamos conscientemente datos personales de ellos. Si
+crees que un menor nos ha proporcionado una dirección de correo electrónico, ponte en contacto con nosotros y la
+eliminaremos.</p>
+
+<h2 id="security">16. Seguridad</h2>
+<p>Los datos enviados desde la app a nosotros y a nuestros proveedores están cifrados durante la transmisión
+(HTTPS). Limitamos los datos que recopilamos a lo descrito aquí. Ningún método de transmisión o almacenamiento es
+completamente seguro, pero tomamos medidas razonables para proteger tus datos.</p>
+
+<h2 id="changes">17. Cambios en esta política</h2>
+<p>Actualizaremos esta página cuando cambien las prácticas de datos de la app y modificaremos la fecha de entrada
+en vigor indicada arriba. Si un cambio es importante, también te informaremos en la app.</p>
+
+<h2 id="contact">18. Contacto</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

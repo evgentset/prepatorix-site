@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepatorix · Sınav ve mülakat hazırlığı</title>
+<meta name="description" content="69 konuda 30.000'den fazla soruyla teknik mülakatlara ve sınavlara hazırlanın. Pratik ve Sınav modları, kod soruları, hata çalışması ve istatistikler. Çevrimdışı çalışır.">
+<meta name="theme-color" content="#5E0081">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepatorix · Sınav ve mülakat hazırlığı">
+<meta property="og:description" content="69 konuda 30.000'den fazla soru. Pratik yapın, süreli sınavlara girin, hatalarınızdan öğrenin. Çevrimdışı çalışır.">
+<meta property="og:url" content="https://prepatorix.app/tr/">
+<meta property="og:image" content="https://prepatorix.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepatorix. Hazırlanın. Pratik yapın. İlerleyin.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepatorix.app/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/landing.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/tr/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path fill="currentColor" d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></symbol>
+  <symbol id="i-restore" viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Prepatorix ana sayfa">
+      <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="124" height="30">
+      <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="124" height="30">
+    </a>
+    <nav class="nav" aria-label="Bölümler">
+      <a href="#features">Özellikler</a>
+      <a href="#modes">Modlar</a>
+      <a href="#subjects">Konular</a>
+      <a href="#faq">SSS</a>
+    </nav>
+    <!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Dil: Türkçe"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>TR</span></summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr" aria-current="page">Türkçe</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher -->
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">Uygulamayı indir</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Sınav ve mülakat hazırlığı</span>
+      <h1>Mülakatınıza <span class="gradient-text">hazırlıklı girin.</span></h1>
+      <p class="lead">Prepatorix, özenle hazırlanmış 30.000'den fazla soruyu kısa ve odaklı pratiklere dönüştürür. Anında açıklamalarla çalışın, sınav koşullarında prova yapın ve her hatayı bir sonraki dersinize dönüştürün.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Google Play'den indirin" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, yakında"><span class="store-soon-name">App Store</span><span class="store-soon-label">Yakında</span></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>30.000+</strong><span>soru</span></div>
+        <div class="stat"><strong>69</strong><span>konu</span></div>
+        <div class="stat"><strong>23</strong><span>içerik dili</span></div>
+        <div class="stat"><strong>%100</strong><span>çevrimdışı</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+          <div class="appbar"><span class="title">Kotlin</span><span class="chip">Pratik</span></div>
+          <div class="progress"><i></i></div>
+          <div class="q">
+            <div class="meta">20 sorudan 8. soru · Koleksiyonlar</div>
+            <h4>Bu kod ne yazdırır?</h4>
+            <div class="code">val list = listOf(1, 2, 3)
+val result = list
+    .map { it * 2 }
+    .filter { it &gt; 2 }
+println(result)</div>
+            <div class="opt"><b>A</b>[2, 4, 6]</div>
+            <div class="opt correct"><b>B</b>[4, 6]<span class="tag">✓ Doğru</span></div>
+            <div class="opt"><b>C</b>[1, 2, 3]</div>
+            <div class="opt"><b>D</b>Derleme hatası</div>
+          </div>
+          <div class="explain"><strong>Neden:</strong> map her öğeyi [2, 4, 6] olacak şekilde ikiyle çarpar, ardından filter değeri 2'den büyük olanları tutar.</div>
+          <div class="screen-cta">Sonraki soru</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Özellikler</span>
+      <h2>Hazırlanmanız için gereken her şey, dikkatinizi dağıtacak hiçbir şey yok</h2>
+      <p class="lead">Gerçekten ayırabildiğiniz dakikalar için tasarlandı: işe giderken, toplantılar arasında, mülakattan önceki gece.</p>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-school"/></svg></div>
+        <h3>Çözdükçe öğrenin</h3>
+        <p>Pratik modunda her yanıt anında kontrol edilir ve neden doğru ya da yanlış olduğuna dair açıklama gösterilir.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-timer"/></svg></div>
+        <h3>Gerçek sınav koşulları</h3>
+        <p>Sınav modu bir süre sayacı ekler ve siz bitirene kadar geri bildirimi gizler; böylece puanınız gerçekten bildiklerinizi yansıtır.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>Gerçek kod içeren sorular</h3>
+        <p>Kodu okuyun, çıktıyı tahmin edin, hatayı bulun. Kod biçimlendirmesini korur ve küçük ekranlarda bile satırları kaydırmaz.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-replay"/></svg></div>
+        <h3>Hatalarınız çalışmaya dönüşür</h3>
+        <p>Her yanlış yanıt kaydedilir. Bu soruları, konuya veya başlığa göre, tamamen öğrenene kadar yeniden çalışın.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-restore"/></svg></div>
+        <h3>Kaldığınız yerden devam edin</h3>
+        <p>Uygulamayı oturumun ortasında, hatta sınav sırasında kapatabilirsiniz. Yanıtlarınız ve süre sayacı kaydedilir; kaldığınız yerden devam edersiniz.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>İlerlemenizi görün</h3>
+        <p>Her oturumun geçmişi, yanıt inceleme, konu bazında doğruluk ve çalışma süresi. Gerçek sınavdan önce hangi noktada olduğunuzu bilin.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-offline"/></svg></div>
+        <h3>Tamamen çevrimdışı çalışır</h3>
+        <p>Bir konuyu bir kez indirin; soruları telefonunuzda saklansın. Bağlantı yok, hesap yok, beklemek yok.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-ai"/></svg></div>
+        <h3>AI ile daha derine inin</h3>
+        <p>Hatalarınızı hazır bir komutla ChatGPT, Claude veya başka bir asistana gönderin: kavram açıklamaları ve yeni alıştırmalar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Hazırlanmanın iki yolu</span>
+      <h2>Önce öğrenin. Sonra kendinizi sınayın.</h2>
+    </div>
+    <div class="modes">
+      <div class="mode">
+        <span class="chip">Pratik</span>
+        <h3>Pratik modu</h3>
+        <p>Öğrenmek için. Bir konu, zorluk seviyesi ve başlık seçin; yanıtladığınız anda geri bildirim alın.</p>
+        <ul>
+          <li>Her sorudan sonra anında sonuç</li>
+          <li>Her yanıt için açıklama</li>
+          <li>Başlık ve zorluk seviyesi seçimi</li>
+          <li>Tek ve çoktan seçmeli sorular</li>
+        </ul>
+      </div>
+      <div class="mode exam">
+        <span class="chip">Sınav</span>
+        <h3>Sınav modu</h3>
+        <p>Kendinizi ölçmek için. Gerçek bir test veya ön eleme turu gibi, ipuçları olmadan süreli bir deneme.</p>
+        <ul>
+          <li>Uygulamayı kapatsanız da devam eden süre sayacı</li>
+          <li>Geri bildirim yalnızca bitirdikten sonra</li>
+          <li>Gezinme aracıyla sorular arasında geçiş</li>
+          <li>Sonuç ekranında tüm yanıtları inceleme</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Uygulamanın içi</span>
+      <h2 id="showcase-title">Sade, sakin ve soruya odaklı</h2>
+    </div>
+    <div class="showcase-grid">
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">System Design</span><span class="chip">⏱ 18:42</span></div>
+            <div class="progress"><i style="width:30%"></i></div>
+            <div class="q">
+              <div class="meta">40 sorudan 12. soru · Uygun olanların tümünü seçin</div>
+              <h4>Yoğun kullanılan bir ürün sayfasında okuma gecikmesini hangi teknikler azaltır?</h4>
+              <div class="opt sel"><b>✓</b>Oluşturulan sayfayı CDN'de önbelleğe alın</div>
+              <div class="opt sel"><b>✓</b>Katalog için bir okuma replikası ekleyin</div>
+              <div class="opt"><b></b>Yazma toplu işlem boyutunu artırın</div>
+              <div class="opt sel"><b>✓</b>Yoğun kullanılan öğeleri bellek içi önbellekte tutun</div>
+            </div>
+            <div class="screen-cta">Sonraki</div>
+          </div>
+        </div>
+        <figcaption>Sınav modu<span>Süre sayacı, soru gezgini ve sona kadar ipucu yok.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Sonuç</span><span class="chip">Sınav</span></div>
+            <div class="score-ring"><div><span><strong>%86</strong>Puan</span></div></div>
+            <p style="text-align:center;font:700 15px/1.3 var(--display);margin-bottom:14px">Python · 40 soru</p>
+            <div class="tiles">
+              <div class="tile"><strong>34 / 40</strong><span>Doğru</span></div>
+              <div class="tile"><strong>24:10</strong><span>Süre</span></div>
+              <div class="tile"><strong>%89</strong><span>Yanıt doğruluğu</span></div>
+              <div class="tile"><strong>6</strong><span>Yeniden çalışılacak</span></div>
+            </div>
+            <div class="screen-cta">Yanıtları incele</div>
+          </div>
+        </div>
+        <figcaption>Sonuçlar ve inceleme<span>Her yanıtı, doğru seçeneği ve nedenini görün.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">İstatistikler</span></div>
+            <div class="tiles">
+              <div class="tile"><strong>48</strong><span>Oturum</span></div>
+              <div class="tile"><strong>%81</strong><span>Ortalama puan</span></div>
+            </div>
+            <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:94%"></i></div>
+            <div class="rowlist">
+              <div>Kotlin<em>%92</em></div>
+              <div>Android<em>%84</em></div>
+              <div>Algoritmalar<em>%71</em></div>
+              <div>System Design<em>%66</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>İstatistikler<span>Konu bazında doğruluk, çalışma süresi ve ilerleme trendiniz.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">69 konu</span>
+      <h2>İlk programlama dilinizden system design'a</h2>
+      <p class="lead">Her konu; başlıklara ve junior, middle, senior seviyelerine ayrılır. Sorular, gerçek mülakatçıların sorduğu tarzda hazırlanır: senaryolar, ödünleşimler, hata ayıklama ve klasikler.</p>
+    </div>
+    <div class="subject-groups">
+      <div class="card">
+        <h3>Programlama dilleri</h3>
+        <div class="chips"><span>Java</span><span>Kotlin</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>C#</span><span>Go</span><span>Rust</span><span>Swift</span><span>PHP</span><span>Ruby</span><span>Scala</span><span>Dart</span><span>Elixir</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="card">
+        <h3>Mobil</h3>
+        <div class="chips"><span>Android</span><span>iOS</span><span>Flutter</span><span>React Native</span><span>Kotlin Multiplatform</span></div>
+      </div>
+      <div class="card">
+        <h3>Web ve backend</h3>
+        <div class="chips"><span>HTML &amp; CSS</span><span>React</span><span>Angular</span><span>Vue</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Spring</span><span>.NET</span><span>API Tasarımı</span><span>Web Performansı</span></div>
+      </div>
+      <div class="card">
+        <h3>Bilgisayar bilimi ve mimari</h3>
+        <div class="chips"><span>Algoritmalar</span><span>OOP ve Tasarım Kalıpları</span><span>System Design</span><span>Mikroservisler</span><span>Ağlar</span><span>İşletim Sistemleri</span><span>Uygulama Güvenliği</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h3>Veri ve AI</h3>
+        <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>Veri Analizi</span><span>Veri Bilimi</span><span>Veri Mühendisliği</span><span>Apache Spark</span><span>Machine Learning</span><span>Deep Learning</span><span>LLM'ler</span></div>
+      </div>
+      <div class="card">
+        <h3>DevOps ve bulut</h3>
+        <div class="chips"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span><span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>Kalite, ürün ve tasarım</h3>
+        <div class="chips"><span>QA ve Test</span><span>Test Otomasyonu</span><span>Agile ve Scrum</span><span>Ürün Yönetimi</span><span>İş Analizi</span><span>UX Tasarımı</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Nasıl çalışır?</span>
+      <h2 id="how-title">Bir dakikadan kısa sürede hazır</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Konularınızı seçin</h3><p>Sınavınızın veya mülakatınızın kapsamını seçin. İstediğiniz zaman yeni konular ekleyin.</p></div>
+      <div class="step"><h3>Pratik yapın veya sınava girin</h3><p>Soru sayısını, zorluk seviyesini ve başlıkları belirleyin ya da kayıtlı varsayılanlarınızı kullanın.</p></div>
+      <div class="step"><h3>İnceleyin ve yeniden çalışın</h3><p>Yanıtlarınızı gözden geçirin, ardından puanınız yükselene kadar hatalarınızı yeniden çalışın.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lang-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Diller</span>
+      <h2 id="lang-title">Kendi dilinizde hazırlanın</h2>
+    </div>
+    <div class="langs">
+      <div class="lang-card">
+        <strong class="gradient-text">23</strong>
+        <p>dilde uygulama ve içerik. Her soru, cevap ve açıklama bu dillerin her birinde mevcut ve uygulama cihazınızın dilini otomatik olarak kullanıyor.</p>
+        <div class="chips"><span>English</span><span>Español</span><span>Français</span><span>Português</span><span>Русский</span><span>Deutsch</span><span>日本語</span><span>Türkçe</span><span>Italiano</span><span>Polski</span><span>Українська</span><span>Nederlands</span><span>Română</span><span>Ελληνικά</span><span>Čeština</span><span>Slovenčina</span><span>Svenska</span><span>Magyar</span><span>עברית</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span><span>한국어</span><span>العربية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">SSS</span>
+      <h2>Sorularınızın yanıtları</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Prepatorix ücretsiz mi?</summary>
+        <p>Evet. Her konu, Pratik ve Sınav modları, açıklamalar ve yanıt inceleme özellikleri günlük limit olmadan ücretsizdir. Daha hızlı hazırlanmak isteyenler için Premium planı yakında sunulacak: her konu için en zayıf başlıklarınızı gösteren hazır olma puanı, aralıklı tekrar ile tüm oturumlarınızdaki hataların incelenmesi ve AI asistanınız için bir çalışma planı.</p>
+      </details>
+      <details>
+        <summary>Hesaba veya internet bağlantısına ihtiyacım var mı?</summary>
+        <p>Hesap veya kayıt gerekmez. Bağlantıya yalnızca bir konuyu indirmek için ihtiyacınız olur; sonrasında sorular telefonunuzda saklanır, böylece uygulama uçakta veya metroda çalışır.</p>
+      </details>
+      <details>
+        <summary>Sınavın ortasında uygulamayı kapatırsam ne olur?</summary>
+        <p>Hiçbir şey kaybolmaz. Yanıtlarınız ve süre sayacı sürekli kaydedilir; oturum kaldığınız yerden açılır.</p>
+      </details>
+      <details>
+        <summary>Soruları kim hazırlıyor?</summary>
+        <p>Sorular mülakat tarzı hazırlık için yazılır ve doğruluk açısından incelenir. Her sorunun bir açıklaması vardır. Bir şey hatalı görünüyorsa sorunun içinden bildirin, biz de düzeltelim.</p>
+      </details>
+      <details>
+        <summary>iPhone sürümü var mı?</summary>
+        <p>iOS uygulaması hazırlanıyor. Prepatorix bugün Android'de kullanılabilir.</p>
+      </details>
+      <details>
+        <summary>Uygulama hangi verileri topluyor?</summary>
+        <p>Yanıtlarınız ve ilerlemeniz cihazınızda kalır. Uygulamayı geliştirmek için anonim kullanım analizlerinden yararlanırız. Ayrıntıları <a href="/tr/privacy/">Gizlilik Politikamızda</a> bulabilirsiniz.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <img class="mark" src="/assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
+      <h2 id="cta-title">Bir sonraki mülakatınız burada başlıyor</h2>
+      <p>Prepatorix'i indirin ve bir dakikadan kısa sürede ilk sorunuzu yanıtlayın.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Google Play'den indirin" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, yakında"><span class="store-soon-name">App Store</span><span class="store-soon-label">Yakında</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="99" height="24">
+    <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="99" height="24">
+    <span>© 2026 Prepatorix</span>
+    <nav aria-label="Alt bilgi">
+      <a href="/tr/privacy/">Gizlilik Politikası</a>
+      <a href="/tr/terms/">Kullanım Koşulları</a>
+      <a href="mailto:hello@prepatorix.app">İletişim</a>
+      <a href="https://play.google.com/store/apps/details?id=app.prepatorix">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
+</body>
+</html>

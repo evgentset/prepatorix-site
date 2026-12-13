@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepatorix · Luyện thi và phỏng vấn</title>
+<meta name="description" content="Chuẩn bị cho phỏng vấn công nghệ và các kỳ thi với hơn 30.000 câu hỏi thuộc 69 chủ đề. Chế độ Luyện tập và Thi, câu hỏi về mã nguồn, luyện câu sai và thống kê. Hoạt động ngoại tuyến.">
+<meta name="theme-color" content="#5E0081">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepatorix · Luyện thi và phỏng vấn">
+<meta property="og:description" content="Hơn 30.000 câu hỏi thuộc 69 chủ đề. Luyện tập, thi tính giờ và học từ những câu trả lời sai. Hoạt động ngoại tuyến.">
+<meta property="og:url" content="https://prepatorix.app/vi/">
+<meta property="og:image" content="https://prepatorix.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepatorix. Chuẩn bị. Luyện tập. Tiến bộ.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepatorix.app/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/landing.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/vi/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path fill="currentColor" d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></symbol>
+  <symbol id="i-restore" viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Trang chủ Prepatorix">
+      <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="124" height="30">
+      <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="124" height="30">
+    </a>
+    <nav class="nav" aria-label="Các mục">
+      <a href="#features">Tính năng</a>
+      <a href="#modes">Chế độ</a>
+      <a href="#subjects">Chủ đề</a>
+      <a href="#faq">Câu hỏi thường gặp</a>
+    </nav>
+    <!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Ngôn ngữ: Tiếng Việt"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>VI</span></summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi" aria-current="page">Tiếng Việt</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher -->
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">Tải ứng dụng</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Luyện thi và phỏng vấn</span>
+      <h1>Bước vào buổi phỏng vấn với <span class="gradient-text">sự chuẩn bị vững vàng.</span></h1>
+      <p class="lead">Prepatorix biến hơn 30.000 câu hỏi được biên soạn kỹ lưỡng thành những bài luyện tập ngắn gọn, tập trung. Luyện tập với lời giải tức thì, mô phỏng điều kiện thi và biến mỗi lỗi sai thành bài học tiếp theo.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Tải xuống trên Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, sắp ra mắt"><span class="store-soon-name">App Store</span><span class="store-soon-label">Sắp ra mắt</span></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>30.000+</strong><span>câu hỏi</span></div>
+        <div class="stat"><strong>69</strong><span>chủ đề</span></div>
+        <div class="stat"><strong>23</strong><span>ngôn ngữ nội dung</span></div>
+        <div class="stat"><strong>100%</strong><span>ngoại tuyến</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+          <div class="appbar"><span class="title">Kotlin</span><span class="chip">Luyện tập</span></div>
+          <div class="progress"><i></i></div>
+          <div class="q">
+            <div class="meta">Câu hỏi 8/20 · Collections</div>
+            <h4>Đoạn mã này in ra gì?</h4>
+            <div class="code">val list = listOf(1, 2, 3)
+val result = list
+    .map { it * 2 }
+    .filter { it &gt; 2 }
+println(result)</div>
+            <div class="opt"><b>A</b>[2, 4, 6]</div>
+            <div class="opt correct"><b>B</b>[4, 6]<span class="tag">✓ Chính xác</span></div>
+            <div class="opt"><b>C</b>[1, 2, 3]</div>
+            <div class="opt"><b>D</b>Lỗi biên dịch</div>
+          </div>
+          <div class="explain"><strong>Vì sao:</strong> map nhân đôi từng phần tử thành [2, 4, 6], sau đó filter giữ lại các giá trị lớn hơn 2.</div>
+          <div class="screen-cta">Câu hỏi tiếp theo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Tính năng</span>
+      <h2>Mọi thứ bạn cần để chuẩn bị, không gì làm bạn xao nhãng</h2>
+      <p class="lead">Được thiết kế cho những phút bạn thực sự có: trên đường đi, giữa các cuộc họp hay đêm trước buổi phỏng vấn.</p>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-school"/></svg></div>
+        <h3>Học ngay trong quá trình luyện tập</h3>
+        <p>Ở chế độ Luyện tập, mỗi câu trả lời được kiểm tra ngay lập tức, kèm giải thích vì sao đúng hoặc sai.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-timer"/></svg></div>
+        <h3>Mô phỏng điều kiện thi thực tế</h3>
+        <p>Chế độ Thi có đồng hồ đếm giờ và ẩn phản hồi cho đến khi bạn hoàn thành, để điểm số phản ánh đúng những gì bạn biết.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>Câu hỏi với mã nguồn thực tế</h3>
+        <p>Đọc đoạn mã, dự đoán kết quả, tìm lỗi. Mã nguồn giữ nguyên định dạng và không bị xuống dòng, ngay cả trên màn hình nhỏ.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-replay"/></svg></div>
+        <h3>Biến lỗi sai thành bài luyện tập</h3>
+        <p>Mọi câu trả lời sai đều được lưu lại. Luyện lại chính những câu hỏi đó cho đến khi nhớ chắc, theo chủ đề hoặc nội dung.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-restore"/></svg></div>
+        <h3>Tiếp tục từ nơi bạn đã dừng</h3>
+        <p>Đóng ứng dụng giữa chừng, ngay cả trong lúc thi. Câu trả lời và đồng hồ đều được lưu, để bạn tiếp tục chính xác từ nơi đã dừng.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>Theo dõi tiến độ</h3>
+        <p>Lịch sử mọi phiên học, xem lại câu trả lời, độ chính xác theo chủ đề và thời gian học. Biết rõ năng lực của mình trước kỳ thi thật.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-offline"/></svg></div>
+        <h3>Hoạt động hoàn toàn ngoại tuyến</h3>
+        <p>Tải một chủ đề xuống một lần và lưu câu hỏi trên điện thoại. Không cần kết nối, không cần tài khoản, không phải chờ đợi.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-ai"/></svg></div>
+        <h3>Đào sâu hơn với AI</h3>
+        <p>Gửi các câu sai cho ChatGPT, Claude hoặc trợ lý khác bằng câu lệnh có sẵn: giải thích khái niệm và tạo thêm bài tập.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Hai cách chuẩn bị</span>
+      <h2>Học trước. Sau đó chứng minh năng lực.</h2>
+    </div>
+    <div class="modes">
+      <div class="mode">
+        <span class="chip">Luyện tập</span>
+        <h3>Chế độ Luyện tập</h3>
+        <p>Dành cho việc học. Chọn chủ đề, độ khó và nội dung, rồi nhận phản hồi ngay khi trả lời.</p>
+        <ul>
+          <li>Kết quả tức thì sau mỗi câu hỏi</li>
+          <li>Giải thích cho mọi câu trả lời</li>
+          <li>Chọn nội dung và độ khó</li>
+          <li>Câu hỏi một hoặc nhiều lựa chọn</li>
+        </ul>
+      </div>
+      <div class="mode exam">
+        <span class="chip">Thi</span>
+        <h3>Chế độ Thi</h3>
+        <p>Dành cho việc tự kiểm tra. Làm bài có tính giờ, không gợi ý, giống như bài kiểm tra hoặc vòng sàng lọc thực tế.</p>
+        <ul>
+          <li>Đồng hồ vẫn chạy kể cả khi đóng ứng dụng</li>
+          <li>Chỉ nhận phản hồi sau khi hoàn thành</li>
+          <li>Chuyển qua lại giữa các câu hỏi bằng trình điều hướng</li>
+          <li>Xem lại toàn bộ câu trả lời trên màn hình kết quả</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Bên trong ứng dụng</span>
+      <h2 id="showcase-title">Rõ ràng, nhẹ nhàng và tập trung vào câu hỏi</h2>
+    </div>
+    <div class="showcase-grid">
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">System Design</span><span class="chip">⏱ 18:42</span></div>
+            <div class="progress"><i style="width:30%"></i></div>
+            <div class="q">
+              <div class="meta">Câu hỏi 12/40 · Chọn tất cả đáp án phù hợp</div>
+              <h4>Kỹ thuật nào giúp giảm độ trễ đọc cho trang sản phẩm có lượng truy cập cao?</h4>
+              <div class="opt sel"><b>✓</b>Lưu trang đã kết xuất tại CDN</div>
+              <div class="opt sel"><b>✓</b>Thêm bản sao đọc cho danh mục</div>
+              <div class="opt"><b></b>Tăng kích thước lô ghi</div>
+              <div class="opt sel"><b>✓</b>Lưu các mục có lượng truy cập cao trong bộ nhớ đệm</div>
+            </div>
+            <div class="screen-cta">Tiếp theo</div>
+          </div>
+        </div>
+        <figcaption>Chế độ Thi<span>Đồng hồ, trình điều hướng câu hỏi và không gợi ý cho đến cuối bài.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Kết quả</span><span class="chip">Thi</span></div>
+            <div class="score-ring"><div><span><strong>86%</strong>Điểm</span></div></div>
+            <p style="text-align:center;font:700 15px/1.3 var(--display);margin-bottom:14px">Python · 40 câu hỏi</p>
+            <div class="tiles">
+              <div class="tile"><strong>34 / 40</strong><span>Đúng</span></div>
+              <div class="tile"><strong>24:10</strong><span>Thời lượng</span></div>
+              <div class="tile"><strong>89%</strong><span>Độ chính xác</span></div>
+              <div class="tile"><strong>6</strong><span>Cần luyện lại</span></div>
+            </div>
+            <div class="screen-cta">Xem lại câu trả lời</div>
+          </div>
+        </div>
+        <figcaption>Kết quả và xem lại<span>Xem từng câu trả lời, đáp án đúng và lý do.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Thống kê</span></div>
+            <div class="tiles">
+              <div class="tile"><strong>48</strong><span>Phiên học</span></div>
+              <div class="tile"><strong>81%</strong><span>Điểm trung bình</span></div>
+            </div>
+            <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:94%"></i></div>
+            <div class="rowlist">
+              <div>Kotlin<em>92%</em></div>
+              <div>Android<em>84%</em></div>
+              <div>Algorithms<em>71%</em></div>
+              <div>System Design<em>66%</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Thống kê<span>Độ chính xác theo chủ đề, thời gian học và xu hướng tiến bộ.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">69 chủ đề</span>
+      <h2>Từ ngôn ngữ đầu tiên đến thiết kế hệ thống</h2>
+      <p class="lead">Mỗi chủ đề được chia thành các nội dung và cấp độ junior, middle, senior, với những câu hỏi theo phong cách nhà tuyển dụng thực tế: tình huống, đánh đổi, gỡ lỗi và kiến thức nền tảng.</p>
+    </div>
+    <div class="subject-groups">
+      <div class="card">
+        <h3>Ngôn ngữ lập trình</h3>
+        <div class="chips"><span>Java</span><span>Kotlin</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>C#</span><span>Go</span><span>Rust</span><span>Swift</span><span>PHP</span><span>Ruby</span><span>Scala</span><span>Dart</span><span>Elixir</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="card">
+        <h3>Di động</h3>
+        <div class="chips"><span>Android</span><span>iOS</span><span>Flutter</span><span>React Native</span><span>Kotlin Multiplatform</span></div>
+      </div>
+      <div class="card">
+        <h3>Web &amp; backend</h3>
+        <div class="chips"><span>HTML &amp; CSS</span><span>React</span><span>Angular</span><span>Vue</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Spring</span><span>.NET</span><span>API Design</span><span>Web Performance</span></div>
+      </div>
+      <div class="card">
+        <h3>Khoa học máy tính &amp; kiến trúc</h3>
+        <div class="chips"><span>Algorithms</span><span>OOP &amp; Design Patterns</span><span>System Design</span><span>Microservices</span><span>Networking</span><span>Operating Systems</span><span>Application Security</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h3>Dữ liệu &amp; AI</h3>
+        <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>Data Analysis</span><span>Data Science</span><span>Data Engineering</span><span>Apache Spark</span><span>Machine Learning</span><span>Deep Learning</span><span>LLMs</span></div>
+      </div>
+      <div class="card">
+        <h3>DevOps &amp; đám mây</h3>
+        <div class="chips"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span><span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>Chất lượng, sản phẩm &amp; thiết kế</h3>
+        <div class="chips"><span>QA &amp; Testing</span><span>Test Automation</span><span>Agile &amp; Scrum</span><span>Product Management</span><span>Business Analysis</span><span>UX Design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Cách hoạt động</span>
+      <h2 id="how-title">Sẵn sàng trong chưa đầy một phút</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Chọn chủ đề</h3><p>Chọn nội dung có trong kỳ thi hoặc buổi phỏng vấn. Bạn có thể thêm bất cứ lúc nào.</p></div>
+      <div class="step"><h3>Luyện tập hoặc làm bài thi</h3><p>Đặt số câu hỏi, độ khó và nội dung, hoặc sử dụng thiết lập mặc định đã lưu.</p></div>
+      <div class="step"><h3>Xem lại và luyện lại</h3><p>Xem qua các câu trả lời, sau đó luyện lại những câu sai cho đến khi điểm số tăng lên.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lang-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Ngôn ngữ</span>
+      <h2 id="lang-title">Chuẩn bị bằng ngôn ngữ của bạn</h2>
+    </div>
+    <div class="langs">
+      <div class="lang-card">
+        <strong class="gradient-text">23</strong>
+        <p>ngôn ngữ cho ứng dụng và nội dung. Mọi câu hỏi, câu trả lời và lời giải thích đều có sẵn bằng từng ngôn ngữ, và ứng dụng tự động sử dụng ngôn ngữ trên thiết bị của bạn.</p>
+        <div class="chips"><span>English</span><span>Español</span><span>Français</span><span>Português</span><span>Русский</span><span>Deutsch</span><span>日本語</span><span>Türkçe</span><span>Italiano</span><span>Polski</span><span>Українська</span><span>Nederlands</span><span>Română</span><span>Ελληνικά</span><span>Čeština</span><span>Slovenčina</span><span>Svenska</span><span>Magyar</span><span>עברית</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span><span>한국어</span><span>العربية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Câu hỏi thường gặp</span>
+      <h2>Giải đáp thắc mắc</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Prepatorix có miễn phí không?</summary>
+        <p>Có. Mọi chủ đề, chế độ Luyện tập và Thi, lời giải và tính năng xem lại câu trả lời đều miễn phí, không giới hạn hằng ngày. Gói Premium sẽ sớm ra mắt dành cho những ai muốn chuẩn bị nhanh hơn: điểm sẵn sàng cho từng chủ đề cùng các nội dung yếu nhất, xem lại lỗi sai từ tất cả phiên học bằng phương pháp lặp lại ngắt quãng và kế hoạch học tập cho trợ lý AI.</p>
+      </details>
+      <details>
+        <summary>Tôi có cần tài khoản hoặc kết nối Internet không?</summary>
+        <p>Không cần tài khoản và không cần đăng ký. Bạn chỉ cần kết nối để tải một chủ đề; sau đó câu hỏi được lưu trên điện thoại, nên ứng dụng vẫn hoạt động trên máy bay hoặc trong tàu điện ngầm.</p>
+      </details>
+      <details>
+        <summary>Nếu tôi đóng ứng dụng giữa bài thi thì sao?</summary>
+        <p>Không có gì bị mất. Câu trả lời và đồng hồ được lưu liên tục, phiên thi sẽ mở lại chính xác tại nơi bạn đã dừng.</p>
+      </details>
+      <details>
+        <summary>Ai biên soạn các câu hỏi?</summary>
+        <p>Câu hỏi được viết dành cho việc chuẩn bị theo phong cách phỏng vấn và được kiểm tra độ chính xác. Mỗi câu đều có lời giải. Nếu thấy điều gì chưa đúng, hãy báo cáo ngay từ câu hỏi và chúng tôi sẽ sửa.</p>
+      </details>
+      <details>
+        <summary>Có phiên bản iPhone không?</summary>
+        <p>Ứng dụng iOS đang được phát triển. Hiện Prepatorix đã có trên Android.</p>
+      </details>
+      <details>
+        <summary>Ứng dụng thu thập dữ liệu gì?</summary>
+        <p>Câu trả lời và tiến độ của bạn được lưu trên thiết bị. Chúng tôi sử dụng dữ liệu phân tích sử dụng ẩn danh để cải thiện ứng dụng. Xem chi tiết trong <a href="/vi/privacy/">Chính sách bảo mật</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <img class="mark" src="/assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
+      <h2 id="cta-title">Buổi phỏng vấn tiếp theo bắt đầu từ đây</h2>
+      <p>Tải Prepatorix và trả lời câu hỏi đầu tiên trong chưa đầy một phút.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Tải xuống trên Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, sắp ra mắt"><span class="store-soon-name">App Store</span><span class="store-soon-label">Sắp ra mắt</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="99" height="24">
+    <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="99" height="24">
+    <span>© 2026 Prepatorix</span>
+    <nav aria-label="Chân trang">
+      <a href="/vi/privacy/">Chính sách bảo mật</a>
+      <a href="/vi/terms/">Điều khoản sử dụng</a>
+      <a href="mailto:hello@prepatorix.app">Liên hệ</a>
+      <a href="https://play.google.com/store/apps/details?id=app.prepatorix">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
+</body>
+</html>

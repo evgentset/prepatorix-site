@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi · Prepatorix</title>
+<meta name="description" content="Cara aplikasi Prepatorix mengumpulkan, menggunakan, dan melindungi data Anda.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/id/" aria-label="Beranda Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Bahasa: Bahasa Indonesia"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>ID</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id" aria-current="page">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Kebijakan Privasi</h1>
+<p class="meta">Tanggal berlaku: 12 Desember 2026</p>
+<!-- i18n-legal-note --><p class="meta">Ini adalah terjemahan. Jika terdapat perbedaan, versi bahasa Inggris di <a href="/privacy/">tautan ini</a> yang berlaku.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix adalah aplikasi untuk persiapan ujian dan wawancara. Kebijakan ini menjelaskan data apa yang
+dikumpulkan oleh aplikasi Android Prepatorix ("aplikasi"), alasan pengumpulannya, pihak yang menerimanya,
+serta pilihan yang tersedia bagi Anda. Kebijakan ini berlaku untuk aplikasi dan situs web ini. Aturan
+penggunaan aplikasi tercantum dalam <a href="/id/terms/">Ketentuan Penggunaan</a>.</p>
+
+<h2 id="who">1. Tentang kami</h2>
+<p>Prepatorix dikembangkan dan dioperasikan oleh Yevhen Tsot, pengembang individu yang berbasis di Ukraina
+("Prepatorix", "kami"). Kami adalah pengendali data pribadi yang dijelaskan di sini.</p>
+<p>Kontak: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Ringkasan</h2>
+<ul>
+<li>Anda tidak perlu membuat akun. Kami tidak meminta nama, nomor telepon, atau alamat Anda.</li>
+<li>Jawaban, hasil, riwayat, dan statistik Anda hanya disimpan di perangkat Anda.</li>
+<li>Kami menggunakan Google Firebase Analytics untuk memahami penggunaan aplikasi dan Firebase Crashlytics
+untuk menemukan serta memperbaiki kerusakan. Keduanya tidak menerima email, jawaban, atau teks apa pun yang Anda ketik.</li>
+<li>Kami mengumpulkan email Anda hanya jika Anda meminta pemberitahuan tentang bahasa atau subjek, dan
+hanya menggunakannya untuk pemberitahuan tersebut.</li>
+<li>Kami tidak menjual data pribadi Anda.</li>
+</ul>
+
+<h2 id="device">3. Data yang hanya disimpan di perangkat Anda</h2>
+<p>Sesi, jawaban, hasil, kesalahan, riwayat, statistik, dan pengaturan Anda disimpan di penyimpanan pribadi
+aplikasi pada perangkat Anda agar Anda dapat melanjutkan dari bagian terakhir dan meninjau kemajuan.
+Kami tidak menerima data ini. Data tersebut dihapus saat Anda mencopot pemasangan aplikasi atau menghapus datanya.</p>
+<p>Jika pencadangan Android diaktifkan untuk akun Google Anda, Android dapat menyertakan data ini dalam
+cadangan perangkat Anda. Cadangan tersebut dikelola oleh Google melalui pengaturan akun Google Anda;
+kami tidak dapat mengaksesnya.</p>
+
+<h2 id="analytics">4. Analitik penggunaan dan laporan kerusakan</h2>
+<p>Kami menggunakan <strong>Google Firebase Analytics</strong>, layanan dari Google, untuk mengetahui fitur
+yang digunakan, bagian tempat pengguna mengalami kesulitan, dan hal yang perlu ditingkatkan. Aplikasi mengirim
+peristiwa seperti:</p>
+<ul>
+<li>aplikasi dibuka, orientasi awal selesai, layar dilihat;</li>
+<li>sesi dimulai atau selesai, beserta subjek, mode, tingkat kesulitan, jumlah pertanyaan, dan rentang skor
+(misalnya "40–49"), tanpa pernah mengirim jawaban persis Anda;</li>
+<li>item Coming soon dilihat, pratinjau dimulai atau selesai, hasil dibagikan dan aplikasi yang dipilih
+di lembar berbagi, serah terima AI dimulai, dibagikan, atau dibatalkan;</li>
+<li>bahasa atau subjek diminta (hanya kode bahasa atau subjek).</li>
+</ul>
+<p>Firebase juga mengumpulkan secara otomatis: pengenal instans aplikasi yang dibuat untuk instalasi ini, model
+perangkat, versi sistem operasi, versi aplikasi, bahasa perangkat, negara atau wilayah perkiraan (diturunkan
+dari alamat IP Anda, yang tidak disimpan Google sebagai bagian dari data analitik), dan waktu interaksi.
+Kami telah menonaktifkan pengumpulan Advertising ID oleh Firebase Analytics.</p>
+<p>Analitik tidak pernah menerima email Anda, catatan yang Anda tulis dalam permintaan, teks pertanyaan atau
+jawaban, teks laporan masukan, atau prompt AI.</p>
+<p><strong>Pilihan Anda.</strong> Jika hukum mewajibkan persetujuan (misalnya di Area Ekonomi Eropa,
+Britania Raya, dan Swiss), analitik hanya berjalan setelah Anda menyetujuinya. Anda dapat menonaktifkan
+analitik kapan saja melalui Pengaturan → Privasi di aplikasi.</p>
+<p>Google memproses data ini berdasarkan ketentuannya sendiri: lihat
+<a href="https://firebase.google.com/support/privacy">privasi dan keamanan Firebase</a> dan
+<a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+
+<h3 id="crashes">Laporan kerusakan</h3>
+<p>Kami menggunakan <strong>Google Firebase Crashlytics</strong>, layanan dari Google, untuk mengetahui kapan
+dan mengapa aplikasi mengalami kerusakan atau berhenti merespons, agar kami dapat memperbaikinya. Saat itu
+terjadi, aplikasi mengirim laporan kerusakan yang berisi: jejak teknis kesalahan, versi aplikasi, model dan
+produsen perangkat, versi sistem operasi, memori dan penyimpanan yang tersedia, orientasi layar, waktu
+kerusakan, serta pengenal instalasi Crashlytics yang dibuat untuk instalasi ini. Jika analitik aktif, laporan
+juga mencakup peristiwa analitik yang tercantum di atas dan terjadi sesaat sebelum kerusakan.</p>
+<p>Laporan kerusakan tidak pernah berisi email Anda, teks pertanyaan atau jawaban, catatan yang Anda tulis
+dalam permintaan, teks laporan masukan, atau prompt AI.</p>
+<p><strong>Pilihan Anda.</strong> Laporan kerusakan dikirim agar aplikasi tetap berfungsi. Anda dapat
+menonaktifkannya kapan saja melalui Pengaturan → Privasi di aplikasi.</p>
+
+<h2 id="notify">5. Permintaan "Beri tahu saya"</h2>
+<p>Jika suatu bahasa atau subjek belum tersedia, Anda dapat meminta pemberitahuan saat tersedia. Untuk itu kami mengumpulkan:</p>
+<ul>
+<li>alamat email Anda;</li>
+<li>bahasa atau subjek yang Anda tanyakan;</li>
+<li>untuk subjek, catatan opsional hingga 300 karakter tentang persiapan Anda.</li>
+</ul>
+<p>Kami menggunakan email Anda hanya untuk memberi tahu bahwa bahasa atau subjek tersebut telah tersedia.
+Kami tidak mengirimkan pemasaran dan tidak membagikan email Anda kepada pengiklan. Permintaan tersebut
+disimpan di perangkat Anda sampai dikirimkan ke server kami, yang dihosting oleh penyedia layanan kami
+(Google Firebase dan Cloudflare). Anda dapat menarik permintaan kapan saja dengan menghubungi kami.</p>
+
+<h2 id="feedback">6. Masukan tentang pertanyaan</h2>
+<p>Jika Anda melaporkan masalah pada suatu pertanyaan, kami menerima pengenal pertanyaan, alasan yang Anda
+pilih, dan pesan yang Anda tulis. Jangan sertakan informasi pribadi dalam pesan. Kami menggunakan laporan
+ini hanya untuk memperbaiki dan meningkatkan konten.</p>
+
+<h2 id="ai">7. Mengirim kesalahan kepada asisten AI</h2>
+<p>Anda dapat memilih untuk mengirim kesalahan Anda kepada asisten AI seperti ChatGPT atau Claude, atau ke
+aplikasi apa pun melalui lembar berbagi Android. Sebelum apa pun keluar dari aplikasi, kami menunjukkan hal
+yang akan dikirim: subjek, topik, pertanyaan, jawaban Anda yang salah, jawaban yang benar, dan penjelasan.
+Prompt tidak berisi email, akun, perangkat, atau pengenal analitik. Aplikasi yang Anda pilih menerima konten
+ini langsung dari perangkat Anda dan menanganinya berdasarkan kebijakan privasinya sendiri; kami tidak menerimanya.</p>
+
+<h2 id="share">8. Membagikan hasil</h2>
+<p>Saat Anda membagikan hasil, aplikasi membuat gambar yang berisi subjek, mode, skor, dan durasi, lalu
+meneruskannya ke aplikasi yang Anda pilih. Gambar tersebut tidak berisi nama, email, atau jawaban. Kami tidak menerima gambar itu.</p>
+
+<h2 id="ads">9. Periklanan</h2>
+<p>Versi gratis aplikasi dapat menampilkan iklan yang disediakan oleh <strong>Google AdMob</strong>.
+Paket Premium, uji coba, dan paket berbayar lainnya tidak menampilkan iklan, dan layanan iklan tidak dijalankan untuk paket tersebut.</p>
+<p>Untuk menampilkan dan mengukur iklan, AdMob dapat mengumpulkan Advertising ID perangkat Anda, alamat IP,
+informasi perangkat dan aplikasi, serta interaksi dengan iklan. Jika hukum mewajibkan persetujuan, kami
+menggunakan alat persetujuan Google untuk meminta persetujuan Anda sebelum permintaan iklan apa pun, dan
+Anda dapat mengubah pilihan tersebut nanti melalui Pengaturan → Privasi. Tanpa persetujuan, hanya iklan
+nonpersonal atau terbatas yang ditampilkan. Anda dapat mengatur ulang atau menghapus Advertising ID di pengaturan Android.</p>
+<p>Lihat <a href="https://policies.google.com/technologies/partner-sites">Cara Google menggunakan
+informasi dari situs atau aplikasi yang menggunakan layanannya</a>.</p>
+
+<h2 id="purchases">10. Pembelian</h2>
+<p>Langganan dan pembelian diproses oleh <strong>Google Play</strong>. Kami tidak pernah menerima detail
+kartu atau pembayaran Anda. Kami hanya menerima dari Google Play hal yang diperlukan untuk membuka paket
+Anda: produk, status pembelian, dan token pembelian yang digunakan untuk memverifikasinya.</p>
+
+<h2 id="legal">11. Alasan kami dapat memproses data Anda</h2>
+<ul>
+<li>Analitik dan iklan yang dipersonalisasi: persetujuan Anda jika diwajibkan, atau kepentingan sah kami
+untuk memahami dan meningkatkan aplikasi.</li>
+<li>Laporan kerusakan: kepentingan sah kami untuk menjaga stabilitas aplikasi; Anda dapat menonaktifkannya.</li>
+<li>Permintaan "Beri tahu saya" dan masukan tentang pertanyaan: permintaan Anda, agar kami dapat melakukan
+hal yang Anda minta.</li>
+<li>Pembelian: untuk menyediakan paket yang Anda beli.</li>
+<li>Keamanan dan kewajiban hukum: kewajiban hukum dan kepentingan sah kami untuk menjaga keamanan layanan.</li>
+</ul>
+
+<h2 id="sharing">12. Pihak yang menerima data</h2>
+<p>Kami hanya membagikan data kepada penyedia layanan yang bekerja untuk kami: Google (Firebase Analytics,
+Firebase Crashlytics, AdMob, Google Play) dan Cloudflare (hosting situs web dan server kami). Mereka dapat
+memproses data di Amerika Serikat dan negara lain. Jika data keluar dari Area Ekonomi Eropa atau Britania
+Raya, penyedia tersebut mengandalkan perlindungan seperti Klausul Kontrak Standar Komisi Eropa. Kami juga
+dapat mengungkapkan data jika diwajibkan oleh hukum. Kami tidak menjual data pribadi dan tidak membagikannya
+untuk periklanan perilaku lintas konteks, kecuali melalui AdMob dengan persetujuan Anda jika persetujuan diwajibkan.</p>
+
+<h2 id="retention">13. Berapa lama kami menyimpan data</h2>
+<ul>
+<li>Peristiwa analitik: hingga 14 bulan, lalu dihapus oleh Firebase.</li>
+<li>Laporan kerusakan: 90 hari, lalu dihapus oleh Crashlytics.</li>
+<li>Permintaan "Beri tahu saya": sampai pemberitahuan dikirim atau Anda meminta penghapusannya, mana yang lebih dahulu.</li>
+<li>Masukan tentang pertanyaan: selama diperlukan untuk meninjau dan memperbaiki pertanyaan, dan tidak lebih dari 2 tahun.</li>
+<li>Data di perangkat Anda: sampai Anda menghapusnya atau mencopot pemasangan aplikasi.</li>
+</ul>
+
+<h2 id="rights">14. Hak Anda</h2>
+<p>Bergantung pada tempat tinggal Anda, Anda dapat meminta kami untuk mengakses, memperbaiki, menghapus,
+atau mengekspor data pribadi Anda, membatasi atau menolak pemrosesannya, serta menarik persetujuan kapan saja.
+Karena aplikasi tidak memiliki akun, tulis kepada
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> dan sertakan email yang Anda gunakan
+untuk permintaan, jika ada. Untuk menghapus data analitik dan laporan kerusakan pada instalasi Anda,
+nonaktifkan keduanya di aplikasi lalu hapus data aplikasi atau instal ulang aplikasi; Anda juga dapat meminta
+kami menghapusnya. Kami akan menjawab dalam 30 hari.</p>
+<p>Anda juga berhak mengajukan keluhan kepada otoritas perlindungan data, misalnya Komisaris Parlemen Ukraina
+untuk Hak Asasi Manusia atau otoritas di negara Anda.</p>
+
+<h2 id="children">15. Anak-anak</h2>
+<p>Aplikasi ini tidak ditujukan untuk anak-anak di bawah 16 tahun, dan kami tidak dengan sengaja mengumpulkan
+data pribadi dari mereka. Jika Anda yakin seorang anak telah memberikan alamat email kepada kami, hubungi kami
+dan kami akan menghapusnya.</p>
+
+<h2 id="security">16. Keamanan</h2>
+<p>Data yang dikirim dari aplikasi kepada kami dan penyedia kami dienkripsi saat transit (HTTPS). Kami
+membatasi data yang dikumpulkan hanya pada hal-hal yang dijelaskan di sini. Tidak ada metode transfer atau
+penyimpanan yang sepenuhnya aman, tetapi kami mengambil langkah-langkah yang wajar untuk melindungi data Anda.</p>
+
+<h2 id="changes">17. Perubahan pada kebijakan ini</h2>
+<p>Kami akan memperbarui halaman ini saat praktik data aplikasi berubah dan mengubah tanggal berlaku di atas.
+Jika perubahan tersebut signifikan, kami juga akan memberi tahu Anda di aplikasi.</p>
+
+<h2 id="contact">18. Kontak</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

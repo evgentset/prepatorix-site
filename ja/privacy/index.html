@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー · Prepatorix</title>
+<meta name="description" content="Prepatorixアプリによるデータの収集、利用、保護について。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/ja/" aria-label="Prepatorixホーム"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>JA</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>プライバシーポリシー</h1>
+<p class="meta">施行日：2026年12月12日</p>
+<!-- i18n-legal-note --><p class="meta">これは翻訳です。内容に相違がある場合は、<a href="/privacy/">英語版</a>が優先されます。</p><!-- /i18n-legal-note -->
+
+<p>Prepatorixは、試験および面接の準備のためのアプリです。本ポリシーでは、Prepatorix Androidアプリ（以下「本アプリ」）が収集するデータ、その理由、提供先、およびお客様が選択できる事項について説明します。本ポリシーは、本アプリおよび本ウェブサイトに適用されます。本アプリの利用に関する規則については、<a href="/ja/terms/">利用規約</a>をご覧ください。</p>
+
+<h2 id="who">1. 当社について</h2>
+<p>Prepatorixは、ウクライナを拠点とする個人開発者Yevhen Tsotが開発・運営しています（以下「Prepatorix」「当社」）。当社は、ここに記載する個人データの管理者です。</p>
+<p>連絡先：<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. 概要</h2>
+<ul>
+<li>アカウントは必要ありません。氏名、電話番号、住所をお尋ねすることもありません。</li>
+<li>回答、結果、履歴、統計情報は、お使いの端末にのみ保存されます。</li>
+<li>アプリの利用状況を把握するためGoogle Firebase Analyticsを、クラッシュの発見と修正のためFirebase Crashlyticsを使用します。いずれもメールアドレス、回答、入力したテキストを受け取りません。</li>
+<li>言語または科目について通知を希望された場合に限り、メールアドレスを収集し、その通知のためだけに使用します。</li>
+<li>個人データを販売することはありません。</li>
+</ul>
+
+<h2 id="device">3. 端末にのみ保存されるデータ</h2>
+<p>セッション、回答、結果、間違い、履歴、統計情報、設定は、続きから利用したり進捗を確認したりできるよう、本アプリの端末内の専用ストレージに保存されます。当社がこのデータを受け取ることはありません。本アプリをアンインストールするか、データを消去すると削除されます。</p>
+<p>GoogleアカウントでAndroidのバックアップが有効になっている場合、Androidがこのデータを端末のバックアップに含めることがあります。このバックアップはGoogleアカウントの設定に基づきGoogleが管理しており、当社はアクセスできません。</p>
+
+<h2 id="analytics">4. 利用状況分析とクラッシュレポート</h2>
+<p>Googleのサービスである<strong>Google Firebase Analytics</strong>を使用し、どの機能が使われているか、どこで利用者が行き詰まるか、何を改善すべきかを把握します。本アプリは、次のようなイベントを送信します。</p>
+<ul>
+<li>アプリの起動、オンボーディングの完了、画面の表示。</li>
+<li>セッションの開始または完了（科目、モード、難易度、問題数、スコア範囲（例：「40–49」）を含みますが、正確な回答は含みません）。</li>
+<li>「近日公開」項目の表示、プレビューの開始または完了、結果の共有、共有シートで選択したアプリ、AIへの引き継ぎの開始・共有・キャンセル。</li>
+<li>希望された言語または科目（言語または科目のコードのみ）。</li>
+</ul>
+<p>Firebaseは自動的に、今回のインストール用に生成されたアプリインスタンス識別子、端末モデル、OSバージョン、アプリバージョン、端末の言語、おおよその国または地域（IPアドレスから導出されますが、Googleは分析データの一部としてIPアドレスを保存しません）、利用時間も収集します。Firebase AnalyticsによるAdvertising IDの収集は無効にしています。</p>
+<p>Analyticsがメールアドレス、リクエストに記入したメモ、問題や回答のテキスト、フィードバックレポートのテキスト、AIプロンプトを受け取ることはありません。</p>
+<p><strong>お客様の選択。</strong>法律により同意が必要な地域（欧州経済領域、英国、スイスなど）では、同意いただいた後にのみ分析が実行されます。本アプリの「設定」→「プライバシー」から、いつでも分析を無効にできます。</p>
+<p>Googleは自身の規約に基づいてこのデータを処理します。詳しくは、<a href="https://firebase.google.com/support/privacy">Firebaseのプライバシーとセキュリティ</a>および<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>をご覧ください。</p>
+
+<h3 id="crashes">クラッシュレポート</h3>
+<p>Googleのサービスである<strong>Google Firebase Crashlytics</strong>を使用し、本アプリがいつ、なぜクラッシュしたり応答しなくなったりするのかを把握して修正します。その際、本アプリは、エラーの技術的トレース、アプリバージョン、端末モデルおよびメーカー、OSバージョン、利用可能なメモリおよびストレージ、画面の向き、クラッシュした時刻、今回のインストール用に生成されたCrashlyticsインストール識別子を含むクラッシュレポートを送信します。Analyticsが有効な場合、クラッシュ直前に発生した上記の分析イベントもレポートに含まれます。</p>
+<p>クラッシュレポートにメールアドレス、問題や回答のテキスト、リクエストに記入したメモ、フィードバックレポートのテキスト、AIプロンプトが含まれることはありません。</p>
+<p><strong>お客様の選択。</strong>アプリを正常に動作させるため、クラッシュレポートは送信されます。本アプリの「設定」→「プライバシー」から、いつでも送信を無効にできます。</p>
+
+<h2 id="notify">5. 「通知してください」リクエスト</h2>
+<p>言語または科目がまだ利用できない場合、利用可能になったときに通知するよう依頼できます。そのために、次の情報を収集します。</p>
+<ul>
+<li>メールアドレス。</li>
+<li>希望した言語または科目。</li>
+<li>科目の場合、何を準備しているかについての任意のメモ（300文字以内）。</li>
+</ul>
+<p>メールアドレスは、その言語または科目が利用可能になったことをお知らせするためだけに使用します。マーケティングメールを送信したり、広告主とメールアドレスを共有したりすることはありません。リクエストは、当社のサーバー（サービスプロバイダーであるGoogle FirebaseおよびCloudflareがホスト）に配信されるまで端末に保持されます。いつでも当社に連絡してリクエストを撤回できます。</p>
+
+<h2 id="feedback">6. 問題へのフィードバック</h2>
+<p>問題について報告すると、問題の識別子、選択した理由、記入したメッセージを受け取ります。メッセージに個人情報を含めないでください。これらの報告は、コンテンツの修正および改善のためだけに使用します。</p>
+
+<h2 id="ai">7. 間違いのAIアシスタントへの送信</h2>
+<p>間違いをChatGPTやClaudeなどのAIアシスタント、またはAndroidの共有シートを通じて任意のアプリに送信することを選択できます。本アプリの外部に送信される前に、送信内容を表示します。送信内容には、科目、トピック、問題、誤った回答、正しい回答、解説が含まれます。プロンプトにメールアドレス、アカウント、端末、分析の識別子は含まれません。選択したアプリは端末からこのコンテンツを直接受け取り、独自のプライバシーポリシーに基づいて取り扱います。当社がこれを受け取ることはありません。</p>
+
+<h2 id="share">8. 結果の共有</h2>
+<p>結果を共有すると、本アプリは科目、モード、スコア、所要時間を含む画像を作成し、選択したアプリに渡します。氏名、メールアドレス、回答は含まれません。当社が画像を受け取ることはありません。</p>
+
+<h2 id="ads">9. 広告</h2>
+<p>本アプリの無料版では、<strong>Google AdMob</strong>が配信する広告が表示されることがあります。プレミアム、トライアルなどの有料プランでは広告は表示されず、広告サービスも起動しません。</p>
+<p>広告の表示および効果測定のため、AdMobは端末のAdvertising ID、IPアドレス、端末およびアプリの情報、広告とのやり取りを収集することがあります。法律により同意が必要な場合、広告リクエストの前にGoogleの同意ツールで確認し、「設定」→「プライバシー」から後で選択を変更できます。同意しない場合、パーソナライズされていない広告または限定的な広告のみが表示されます。Advertising IDはAndroidの設定からリセットまたは削除できます。</p>
+<p><a href="https://policies.google.com/technologies/partner-sites">Googleがサービスを利用するサイトやアプリから情報を使用する方法</a>をご覧ください。</p>
+
+<h2 id="purchases">10. 購入</h2>
+<p>サブスクリプションおよび購入は<strong>Google Play</strong>が処理します。当社がカード情報や支払い情報を受け取ることはありません。Google Playから受け取るのは、プランの利用開始に必要な情報（商品、購入ステータス、確認に使用する購入トークン）のみです。</p>
+
+<h2 id="legal">11. データを処理する理由</h2>
+<ul>
+<li>分析およびパーソナライズド広告：必要な場合はお客様の同意、それ以外の場合はアプリを理解し改善する当社の正当な利益。</li>
+<li>クラッシュレポート：アプリを安定して動作させる当社の正当な利益。送信は無効にできます。</li>
+<li>「通知してください」リクエストおよび問題へのフィードバック：依頼された対応を行うためのお客様のリクエスト。</li>
+<li>購入：購入されたプランを提供するため。</li>
+<li>セキュリティおよび法的義務：当社の法的義務およびサービスを安全に保つ正当な利益。</li>
+</ul>
+
+<h2 id="sharing">12. データの受領者</h2>
+<p>当社は、当社のために業務を行うサービスプロバイダーとのみデータを共有します。Google（Firebase Analytics、Firebase Crashlytics、AdMob、Google Play）およびCloudflare（当社のウェブサイトとサーバーのホスティング）が該当します。これらの事業者は、米国その他の国でデータを処理することがあります。データが欧州経済領域または英国の外に移転される場合、これらの事業者は欧州委員会の標準契約条項などの保護措置に依拠します。法律により要求される場合、データを開示することもあります。個人データを販売したり、同意が必要な場合のAdMobを通じた場合を除き、コンテキストをまたいだ行動ターゲティング広告のために共有したりすることはありません。</p>
+
+<h2 id="retention">13. データの保存期間</h2>
+<ul>
+<li>分析イベント：最長14か月。その後Firebaseにより削除されます。</li>
+<li>クラッシュレポート：90日間。その後Crashlyticsにより削除されます。</li>
+<li>「通知してください」リクエスト：通知を送信するか、削除を依頼するまでのいずれか早い時点まで。</li>
+<li>問題へのフィードバック：問題の確認と修正に必要な期間。ただし、最長2年間。</li>
+<li>端末上のデータ：削除または本アプリのアンインストールまで。</li>
+</ul>
+
+<h2 id="rights">14. お客様の権利</h2>
+<p>お住まいの地域によっては、個人データへのアクセス、訂正、削除、エクスポート、処理の制限または異議申立て、同意の撤回をいつでも求めることができます。本アプリにはアカウントがないため、<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a>まで、該当する場合はリクエストに使用したメールアドレスを記載してご連絡ください。インストールに関する分析データおよびクラッシュレポートを削除するには、本アプリで無効にしてからアプリのデータを消去するか、再インストールしてください。当社に削除を依頼することもできます。30日以内に回答します。</p>
+<p>また、データ保護機関に苦情を申し立てる権利もあります。例えば、ウクライナ議会人権委員会、またはお住まいの国の当局が該当します。</p>
+
+<h2 id="children">15. 子ども</h2>
+<p>本アプリは16歳未満の子どもを対象としておらず、子どもから故意に個人データを収集することはありません。子どもが当社にメールアドレスを提供したと思われる場合は、ご連絡ください。削除します。</p>
+
+<h2 id="security">16. セキュリティ</h2>
+<p>本アプリから当社および当社のプロバイダーに送信されるデータは、転送中に暗号化されます（HTTPS）。収集するデータは、ここに記載したものに限定しています。転送または保存の方法が完全に安全であるとは限りませんが、データを保護するために合理的な対策を講じています。</p>
+
+<h2 id="changes">17. 本ポリシーの変更</h2>
+<p>アプリのデータ取り扱いが変更された場合、このページを更新し、上記の施行日を変更します。変更が重要な場合は、本アプリ内でもお知らせします。</p>
+
+<h2 id="contact">18. 連絡先</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

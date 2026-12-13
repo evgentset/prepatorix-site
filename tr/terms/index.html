@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kullanım Koşulları · Prepatorix</title>
+<meta name="description" content="Prepatorix uygulamasını kullandığınızda geçerli olan koşullar.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/tr/terms/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/terms/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/terms/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/terms/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/terms/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/terms/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/terms/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/terms/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/terms/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/terms/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/terms/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/terms/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/terms/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/terms/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/terms/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/terms/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/terms/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/terms/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/terms/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/terms/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/terms/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/terms/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/terms/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/terms/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/terms/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/tr/" aria-label="Prepatorix ana sayfası"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Dil: Türkçe"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>TR</span></summary><ul><li><a href="/terms/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/terms/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/terms/" hreflang="tr" lang="tr" data-lang="tr" aria-current="page">Türkçe</a></li><li><a href="/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/terms/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/terms/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/terms/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/terms/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/terms/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/terms/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/terms/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/terms/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/terms/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/terms/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/terms/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/terms/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/terms/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Kullanım Koşulları</h1>
+<p class="meta">Yürürlük tarihi: 12 Aralık 2026</p>
+<!-- i18n-legal-note --><p class="meta">Bu metin bir çeviridir. Farklılık olması durumunda <a href="/terms/">İngilizce sürüm</a> geçerlidir.</p><!-- /i18n-legal-note -->
+
+<p>Bu koşullar, Prepatorix Android ve iOS uygulamasını ("uygulama") ve bu web sitesini
+kullandığınızda geçerlidir. Uygulamayı yükleyerek veya kullanarak bu koşulları kabul etmiş
+olursunuz. Kabul etmiyorsanız lütfen uygulamayı kullanmayın.</p>
+
+<h2 id="who">1. Biz kimiz</h2>
+<p>Prepatorix, Ukrayna'da faaliyet gösteren bireysel geliştirici Yevhen Tsot tarafından
+geliştirilmekte ve işletilmektedir ("Prepatorix", "biz", "bize").</p>
+<p>İletişim: <a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+
+<h2 id="app">2. Uygulama nedir</h2>
+<p>Prepatorix; pratik sorular, açıklamalar, sınavlar, sonuçlar ve istatistiklerle sınavlara ve
+teknik mülakatlara hazırlanmanıza yardımcı olur. Uygulamayı kullanmak için hesap gerekmez ve
+ilerlemeniz <a href="/tr/privacy/">Gizlilik Politikamızda</a> açıklandığı şekilde cihazınızda
+saklanır.</p>
+<p>Uygulamayı kullanabilmek için en az 16 yaşında olmanız veya ebeveyninizin ya da vasinizin
+iznine sahip olmanız gerekir.</p>
+
+<h2 id="content">3. Öğrenme içeriği</h2>
+<p>Soruları, yanıtları ve açıklamaları özenle hazırlayıp gözden geçiriyor ve sürekli
+geliştiriyoruz. Bununla birlikte içerik yalnızca öğrenme ve pratik amacıyla sunulur:</p>
+<ul>
+<li>hatalar içerebilir veya teknolojiler değiştikçe güncelliğini yitirebilir;</li>
+<li>profesyonel, hukuki veya kariyer danışmanlığı değildir;</li>
+<li>bir sınavı, mülakatı veya sertifikasyonu geçeceğinizi garanti etmez.</li>
+</ul>
+<p>Bir hata fark ederseniz lütfen bunu uygulamadaki sorudan bildirin. Bu, herkese yardımcı olur.</p>
+<p>Uygulamada geçen dil, framework, ürün ve sertifika adları sahiplerinin ticari markalarıdır.
+Prepatorix bunlarla bağlantılı değildir ve bunlar tarafından desteklenmemektedir.</p>
+
+<h2 id="plans">4. Ücretsiz ve ücretli planlar</h2>
+<p>Uygulamanın temel özellikleri ücretsizdir. Bazı özellikler, daha yüksek limitler ve ek içerikler
+ücretli bir planda (Premium) sunulur. Her planın kapsamı, satın alma işleminden önce uygulamada
+gösterilir.</p>
+<ul>
+<li><strong>Ücretsiz deneme ve promosyon erişimi.</strong> Yeni yüklemelerde ücretsiz bir Premium
+dönemi sunulabilir ve erken kullanıcılar, uygulamada o sırada açıklanan kurucu kullanıcı teklifine
+kapsamında Premium alabilir. Bu erişim, uygulamanın cihazınıza yüklenmesine bağlıdır ve uygulamayı
+yeniden yüklediğinizde veya yeni bir cihaza geçtiğinizde geri yüklenmeyebilir.</li>
+<li><strong>Abonelikler</strong>, seçtiğiniz dönem için Google Play (iOS'ta App Store) tarafından
+ücretlendirilir ve siz iptal edene kadar otomatik olarak yenilenir. İstediğiniz zaman Google Play
+veya App Store abonelik ayarlarınızdan iptal edebilirsiniz; Premium, ücretini ödediğiniz dönemin
+sonuna kadar aktif kalır.</li>
+<li><strong>Tek seferlik satın alımlar</strong>, örneğin sezon bileti, satın alma işleminde
+kullandığınız mağaza hesabına bağlıdır ve aynı hesabı kullanan cihazlarınızda geri yüklenebilir.
+Sezon bileti, satın alma sırasında gösterilen dönem boyunca Premium sağlar ve yenilenmez.</li>
+<li><strong>Fiyatlar</strong>, satın alma işlemini onaylamadan önce uygulamada ve mağazada yerel
+para biriminizle gösterilir. Bir aboneliğin fiyatını değiştirirsek mağaza, kurallarının gerektirdiği
+şekilde sizi önceden bilgilendirir.</li>
+<li><strong>İadeler</strong>, Google Play veya App Store tarafından kendi iade politikaları
+uyarınca gerçekleştirilir. Bize de yazabilirsiniz; mağazanın izin verdiği ölçüde yardımcı oluruz.</li>
+</ul>
+<p>Avrupa Birliği veya Birleşik Krallık'ta yaşıyorsanız dijital içerik satın alımından 14 gün içinde
+cayma hakkınız vardır. İçeriğin veya aboneliğin hemen başlamasını istediğinizde, yasaların izin
+verdiği ölçüde erişim başladığında bu hakkın sona ermesini kabul etmiş olursunuz. Bu durum,
+kusurlu olan veya açıklamaya uygun olmayan içeriklere ilişkin yasal haklarınızı etkilemez.</p>
+
+<h2 id="ads">5. Reklamlar</h2>
+<p>Uygulamanın ücretsiz sürümünde reklamlar gösterilebilir. Ücretli planlarda, ücretsiz denemede ve
+kurucu kullanıcı erişiminde reklam gösterilmez. Reklamların verileri nasıl kullandığı
+<a href="/tr/privacy/#ads">Gizlilik Politikası</a>'nda açıklanır.</p>
+
+<h2 id="use">6. Kabul edilebilir kullanım</h2>
+<p>Uygulamayı kendi öğreniminiz için kullanabilirsiniz. Şunları yapmamayı kabul edersiniz:</p>
+<ul>
+<li>soruları, yanıtları veya açıklamaları tamamen ya da büyük bölümler halinde kopyalamak,
+çıkarmak, yayımlamak, satmak veya yeniden dağıtmak; buna başka bir ürün ya da veri kümesi
+eğitmek veya oluşturmak da dahildir;</li>
+<li>uygulamanın kaynak kodunu çözmek, uygulamayı değiştirmek veya kurcalamak ya da planları,
+limitleri veya satın alımları aşmaya çalışmak;</li>
+<li>uygulamayı veya geri bildirim formlarını spam, hukuka aykırı ya da kötüye kullanıma yönelik
+içerik göndermek için kullanmak;</li>
+<li>uygulamaya, web sitemize veya sunucularımıza müdahale etmek.</li>
+</ul>
+<p>Kendi sonucunuzu paylaşmak için bir görsel göndermeniz veya tek bir sorudan alıntı yaparak
+soruyu tartışmanız uygundur.</p>
+
+<h2 id="ip">7. Mülkiyet</h2>
+<p>Uygulama, tasarımı, Prepatorix adı ve logosu ile öğrenme içeriği bize veya lisans verenlerimize
+aittir. Bu koşullar ve uygulamayı indirdiğiniz mağazanın kuralları kapsamında, uygulamayı sahibi
+olduğunuz veya kontrol ettiğiniz cihazlarda kullanmanız için size kişisel, münhasır olmayan ve
+devredilemez bir hak veriyoruz.</p>
+<p>Bize geri bildirim veya öneri gönderirseniz, örneğin bir soruyla ilgili bildirimde bulunursanız,
+bunları size karşı herhangi bir yükümlülük doğurmaksızın uygulamayı geliştirmek için kullanmamıza
+izin vermiş olursunuz.</p>
+
+<h2 id="third-party">8. Diğer uygulamalar ve hizmetler</h2>
+<p>Uygulama, bir soruyu bir AI asistanına veya seçtiğiniz başka bir uygulamaya iletebilir ve
+sonucunuzun görselini cihazınızın paylaşım ekranı üzerinden paylaşabilir. Bu uygulama ve hizmetler
+tarafımızca işletilmez ve kendi koşulları geçerlidir. AI yanıtları hatalı olabilir; bunlara
+güvenmeden önce kontrol edin.</p>
+<p>Satın alımlar, kendi koşulları kapsamında Google Play veya App Store tarafından işlenir.</p>
+
+<h2 id="availability">9. Uygulamadaki değişiklikler</h2>
+<p>Uygulamayı sürekli geliştiriyoruz ve özellikleri ile içerikleri ekleyebilir, değiştirebilir veya
+kaldırabiliriz. Ödeme yaptığınız bir planın temelini oluşturan ücretli bir özelliği kaldırırsak,
+mağazanın izin verdiği ölçüde orantılı iade gibi adil bir çözüm sunacağız. Uygulamayı sunmayı
+durdurabiliriz; böyle bir durumda önceden bildirimde bulunmaya çalışacağız.</p>
+
+<h2 id="liability">10. Sorumluluğumuz</h2>
+<p>Uygulama "olduğu gibi" ve "mevcut olduğu şekliyle" sunulur. Yasaların izin verdiği ölçüde,
+dolaylı veya sonuç olarak ortaya çıkan zararlardan, başarısız bir sınav veya mülakat gibi kaçırılan
+fırsatlardan ya da cihazınızda saklanan verilerin kaybından sorumlu değiliz. Size karşı toplam
+sorumluluğumuz, talebin ileri sürülmesinden önceki 12 ay içinde uygulama için ödediğiniz tutarla
+sınırlıdır.</p>
+<p>Bu koşullardaki hiçbir hüküm, kasıt veya ağır ihmal sorumluluğu ya da yaşadığınız ülkedeki
+tüketici olarak sahip olduğunuz zorunlu haklar gibi yasalarca sınırlandırılamayacak sorumlulukları
+sınırlandırmaz.</p>
+
+<h2 id="termination">11. Bu koşulların sona ermesi</h2>
+<p>Uygulamayı kaldırarak istediğiniz zaman kullanmayı bırakabilirsiniz; önce mağaza ayarlarınızdan
+aboneliğinizi iptal edin. Uygulamayı veya satın alımlarını kurcalayarak elde edilen ücretli
+özelliklere erişiminizi askıya alabiliriz.</p>
+
+<h2 id="law">12. Geçerli hukuk</h2>
+<p>Bu koşullar Ukrayna hukukuna tabidir. Tüketiciyseniz yaşadığınız ülkenin zorunlu yasalarının
+sağladığı korumadan da yararlanmaya devam edersiniz ve talebinizi o ülkedeki mahkemelerde ileri
+sürebilirsiniz. Mahkemeye başvurmadan önce lütfen bize yazın: çoğu sorun hızlıca çözülebilir.</p>
+
+<h2 id="changes">13. Bu koşullardaki değişiklikler</h2>
+<p>Örneğin yeni özellikler eklediğimizde veya yasa değiştiğinde bu koşulları güncelleyebiliriz.
+Yukarıdaki yürürlük tarihini değiştiririz ve değişiklik önemliyse sizi uygulama içinde de
+bilgilendiririz. Bir değişiklik yürürlüğe girdikten sonra uygulamayı kullanmaya devam ederseniz
+yeni koşullar geçerli olur.</p>
+
+<h2 id="contact">14. İletişim</h2>
+<p>Prepatorix<br>
+<a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+</main>
+</body>
+</html>

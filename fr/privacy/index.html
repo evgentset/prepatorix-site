@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité · Prepatorix</title>
+<meta name="description" content="Comment l’application Prepatorix collecte, utilise et protège vos données.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/fr/" aria-label="Accueil de Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Langue: Français"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>FR</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr" aria-current="page">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Politique de confidentialité</h1>
+<p class="meta">Date d’entrée en vigueur : 12 décembre 2026</p>
+<!-- i18n-legal-note --><p class="meta">Cette page est une traduction ; en cas de divergence, la version anglaise, disponible sur <a href="/privacy/">cette page</a>, prévaut.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix est une application de préparation aux examens et aux entretiens. Cette politique explique quelles données l’application Android Prepatorix (« l’application ») collecte, pourquoi, qui les reçoit et quels choix s’offrent à vous. Elle s’applique à l’application et à ce site web. Les règles d’utilisation de l’application figurent dans nos
+<a href="/fr/terms/">Conditions d’utilisation</a>.</p>
+
+<h2 id="who">1. Qui sommes-nous ?</h2>
+<p>Prepatorix est développé et exploité par Yevhen Tsot, développeur indépendant établi en Ukraine
+(« Prepatorix », « nous »). Nous sommes le responsable du traitement des données personnelles décrites ici.</p>
+<p>Contact : <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Résumé</h2>
+<ul>
+<li>Vous n’avez pas besoin de créer un compte. Nous ne vous demandons ni votre nom, ni votre numéro de téléphone, ni votre adresse.</li>
+<li>Vos réponses, résultats, historique et statistiques sont stockés uniquement sur votre appareil.</li>
+<li>Nous utilisons Google Firebase Analytics pour comprendre l’utilisation de l’application et Firebase Crashlytics pour détecter et corriger les plantages. Aucun des deux ne reçoit votre adresse e-mail, vos réponses ou les textes que vous saisissez.</li>
+<li>Nous ne collectons votre adresse e-mail que si vous nous demandez de vous informer de la disponibilité d’une langue ou d’un sujet, et nous l’utilisons uniquement pour cette notification.</li>
+<li>Nous ne vendons pas vos données personnelles.</li>
+</ul>
+
+<h2 id="device">3. Données stockées uniquement sur votre appareil</h2>
+<p>Vos sessions, réponses, résultats, erreurs, historique, statistiques et paramètres sont enregistrés dans le stockage privé de l’application sur votre appareil afin que vous puissiez reprendre là où vous vous êtes arrêté et consulter votre progression. Nous ne recevons pas ces données. Elles sont supprimées lorsque vous désinstallez l’application ou effacez ses données.</p>
+<p>Si la sauvegarde Android est activée pour votre compte Google, Android peut inclure ces données dans la sauvegarde de votre appareil. Cette sauvegarde est gérée par Google selon les paramètres de votre compte Google ; nous ne pouvons pas y accéder.</p>
+
+<h2 id="analytics">4. Analyse de l’utilisation et rapports de plantage</h2>
+<p>Nous utilisons <strong>Google Firebase Analytics</strong>, un service de Google, pour savoir quelles fonctionnalités sont utilisées, où les utilisateurs rencontrent des difficultés et ce qui doit être amélioré. L’application envoie notamment les événements suivants :</p>
+<ul>
+<li>application ouverte, intégration terminée, écran consulté ;</li>
+<li>session commencée ou terminée, avec le sujet, le mode, le niveau de difficulté, le nombre de questions et une tranche de score (par exemple « 40–49 »), jamais vos réponses exactes ;</li>
+<li>élément Coming soon consulté, aperçu commencé ou terminé, résultat partagé et application choisie dans la feuille de partage, transfert vers une IA commencé, partagé ou annulé ;</li>
+<li>langue ou sujet demandé (uniquement le code de la langue ou du sujet).</li>
+</ul>
+<p>Firebase collecte également automatiquement : un identifiant d’instance de l’application généré pour cette installation, le modèle de l’appareil, la version du système d’exploitation, la version de l’application, la langue de l’appareil, le pays ou la région approximatifs (déduits de votre adresse IP, que Google ne conserve pas dans le cadre des données d’analyse) et le temps d’utilisation. Nous avons désactivé la collecte de l’identifiant publicitaire par Firebase Analytics.</p>
+<p>Analytics ne reçoit jamais votre adresse e-mail, la note que vous écrivez dans une demande, le texte des questions ou des réponses, le texte d’un rapport de feedback ou une invite destinée à une IA.</p>
+<p><strong>Votre choix.</strong> Lorsque la loi exige votre consentement (par exemple dans l’Espace économique européen, au Royaume-Uni et en Suisse), l’analyse ne fonctionne qu’après votre accord. Vous pouvez désactiver l’analyse à tout moment dans Paramètres → Confidentialité de l’application.</p>
+<p>Google traite ces données selon ses propres conditions : consultez
+<a href="https://firebase.google.com/support/privacy">la confidentialité et la sécurité de Firebase</a> et
+<a href="https://policies.google.com/privacy">la Politique de confidentialité de Google</a>.</p>
+
+<h3 id="crashes">Rapports de plantage</h3>
+<p>Nous utilisons <strong>Google Firebase Crashlytics</strong>, un service de Google, pour savoir quand et pourquoi l’application plante ou cesse de répondre, afin de pouvoir la corriger. Dans ce cas, l’application envoie un rapport de plantage contenant : la trace technique de l’erreur, la version de l’application, le modèle et le fabricant de l’appareil, la version du système d’exploitation, la mémoire et l’espace de stockage disponibles, l’orientation de l’écran, l’heure du plantage et un identifiant d’installation Crashlytics généré pour cette installation. Si Analytics est activé, le rapport comprend également les événements d’analyse mentionnés ci-dessus qui se sont produits peu avant le plantage.</p>
+<p>Les rapports de plantage ne contiennent jamais votre adresse e-mail, le texte des questions ou des réponses, la note que vous écrivez dans une demande, le texte d’un rapport de feedback ou une invite destinée à une IA.</p>
+<p><strong>Votre choix.</strong> Les rapports de plantage sont envoyés pour assurer le bon fonctionnement de l’application. Vous pouvez les désactiver à tout moment dans Paramètres → Confidentialité de l’application.</p>
+
+<h2 id="notify">5. Demandes « M’informer »</h2>
+<p>Lorsqu’une langue ou un sujet n’est pas encore disponible, vous pouvez demander à être informé de sa disponibilité. Pour cela, nous collectons :</p>
+<ul>
+<li>votre adresse e-mail ;</li>
+<li>la langue ou le sujet concerné ;</li>
+<li>pour les sujets, une note facultative de 300 caractères maximum indiquant ce que vous préparez.</li>
+</ul>
+<p>Nous utilisons votre adresse e-mail uniquement pour vous informer que cette langue ou ce sujet est disponible. Nous n’envoyons pas de messages marketing et ne partageons pas votre adresse e-mail avec des annonceurs. La demande est conservée sur votre appareil jusqu’à sa transmission à notre serveur, hébergé par nos prestataires de services (Google Firebase et Cloudflare). Vous pouvez retirer une demande à tout moment en nous écrivant.</p>
+
+<h2 id="feedback">6. Feedback sur les questions</h2>
+<p>Si vous signalez un problème concernant une question, nous recevons l’identifiant de la question, le motif que vous avez sélectionné et le message que vous avez écrit. Veuillez ne pas inclure d’informations personnelles dans le message. Nous utilisons ces rapports uniquement pour corriger et améliorer le contenu.</p>
+
+<h2 id="ai">7. Envoi des erreurs à un assistant IA</h2>
+<p>Vous pouvez choisir d’envoyer vos erreurs à un assistant IA tel que ChatGPT ou Claude, ou à toute application via la feuille de partage Android. Avant que quoi que ce soit ne quitte l’application, nous vous montrons ce qui sera envoyé : le sujet, les thèmes, les questions, vos mauvaises réponses, les bonnes réponses et les explications. L’invite ne contient aucune adresse e-mail ni aucun identifiant de compte, d’appareil ou d’analyse. L’application que vous choisissez reçoit directement ce contenu depuis votre appareil et le traite selon sa propre politique de confidentialité ; nous ne le recevons pas.</p>
+
+<h2 id="share">8. Partage d’un résultat</h2>
+<p>Lorsque vous partagez un résultat, l’application crée une image contenant le sujet, le mode, le score et la durée, puis la transmet à l’application que vous choisissez. Elle ne contient ni nom, ni adresse e-mail, ni réponses. Nous ne recevons pas l’image.</p>
+
+<h2 id="ads">9. Publicité</h2>
+<p>La version gratuite de l’application peut afficher des publicités diffusées par <strong>Google AdMob</strong>. Les formules Premium, d’essai et autres formules payantes n’affichent aucune publicité, et le service publicitaire n’est pas démarré pour ces formules.</p>
+<p>Pour afficher et mesurer les publicités, AdMob peut collecter l’identifiant publicitaire de votre appareil, votre adresse IP, des informations sur votre appareil et votre application, ainsi que vos interactions avec les publicités. Lorsque la loi exige votre consentement, nous utilisons l’outil de consentement de Google pour vous le demander avant toute demande publicitaire, et vous pouvez modifier votre choix ultérieurement dans Paramètres → Confidentialité. Sans consentement, seules des publicités non personnalisées ou limitées sont affichées. Vous pouvez réinitialiser ou supprimer votre identifiant publicitaire dans les paramètres Android.</p>
+<p>Consultez <a href="https://policies.google.com/technologies/partner-sites">Comment Google utilise les informations provenant des sites ou applications qui utilisent ses services</a>.</p>
+
+<h2 id="purchases">10. Achats</h2>
+<p>Les abonnements et achats sont traités par <strong>Google Play</strong>. Nous ne recevons jamais vos données de carte ou de paiement. Google Play nous transmet uniquement les informations nécessaires pour débloquer votre formule : le produit, l’état de l’achat et un jeton d’achat utilisé pour le vérifier.</p>
+
+<h2 id="legal">11. Pourquoi nous pouvons traiter vos données</h2>
+<ul>
+<li>Analyse et publicités personnalisées : votre consentement lorsque celui-ci est requis, ou notre intérêt légitime à comprendre et améliorer l’application.</li>
+<li>Rapports de plantage : notre intérêt légitime à maintenir la stabilité de l’application ; vous pouvez les désactiver.</li>
+<li>Demandes « M’informer » et feedback sur les questions : votre demande, afin que nous puissions faire ce que vous avez demandé.</li>
+<li>Achats : fournir la formule que vous avez achetée.</li>
+<li>Sécurité et obligations légales : nos obligations légales et notre intérêt légitime à assurer la sécurité du service.</li>
+</ul>
+
+<h2 id="sharing">12. Qui reçoit les données</h2>
+<p>Nous partageons des données uniquement avec les prestataires de services qui travaillent pour nous : Google (Firebase Analytics, Firebase Crashlytics, AdMob, Google Play) et Cloudflare (hébergement de notre site web et de notre serveur). Ils peuvent traiter des données aux États-Unis et dans d’autres pays. Lorsque les données quittent l’Espace économique européen ou le Royaume-Uni, ces prestataires s’appuient sur des garanties telles que les clauses contractuelles types de la Commission européenne. Nous pouvons également divulguer des données si la loi l’exige. Nous ne vendons pas les données personnelles et ne les partageons pas à des fins de publicité comportementale intercontextuelle, sauf par l’intermédiaire d’AdMob avec votre consentement lorsque celui-ci est requis.</p>
+
+<h2 id="retention">13. Durée de conservation des données</h2>
+<ul>
+<li>Événements d’analyse : jusqu’à 14 mois, puis supprimés par Firebase.</li>
+<li>Rapports de plantage : 90 jours, puis supprimés par Crashlytics.</li>
+<li>Demandes « M’informer » : jusqu’à l’envoi de la notification ou jusqu’à ce que vous demandiez leur suppression, selon la première éventualité.</li>
+<li>Feedback sur les questions : aussi longtemps que nécessaire pour examiner et corriger la question, et au maximum 2 ans.</li>
+<li>Données sur votre appareil : jusqu’à ce que vous les supprimiez ou désinstalliez l’application.</li>
+</ul>
+
+<h2 id="rights">14. Vos droits</h2>
+<p>Selon votre lieu de résidence, vous pouvez nous demander d’accéder à vos données personnelles, de les corriger, de les supprimer ou de les exporter, de limiter leur traitement ou de vous y opposer, ainsi que de retirer votre consentement à tout moment. L’application ne disposant pas de comptes, écrivez à
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> et indiquez l’adresse e-mail utilisée pour une demande, le cas échéant. Pour supprimer les données d’analyse et les rapports de plantage associés à votre installation, désactivez-les dans l’application et effacez les données de l’application ou réinstallez-la ; vous pouvez également nous demander de les supprimer. Nous répondons dans un délai de 30 jours.</p>
+<p>Vous avez également le droit d’introduire une réclamation auprès d’une autorité de protection des données, par exemple auprès du Commissaire aux droits de l’homme du Parlement ukrainien ou de l’autorité de votre pays.</p>
+
+<h2 id="children">15. Enfants</h2>
+<p>L’application ne s’adresse pas aux enfants de moins de 16 ans et nous ne collectons pas sciemment leurs données personnelles. Si vous pensez qu’un enfant nous a fourni une adresse e-mail, contactez-nous et nous la supprimerons.</p>
+
+<h2 id="security">16. Sécurité</h2>
+<p>Les données envoyées par l’application à nos services et à nos prestataires sont chiffrées pendant leur transmission (HTTPS). Nous limitons les données collectées à ce qui est décrit ici. Aucune méthode de transfert ou de stockage n’est parfaitement sûre, mais nous prenons des mesures raisonnables pour protéger vos données.</p>
+
+<h2 id="changes">17. Modifications de cette politique</h2>
+<p>Nous mettrons à jour cette page lorsque les pratiques de l’application en matière de données changeront et modifierons la date d’entrée en vigueur ci-dessus. Si une modification est importante, nous vous en informerons également dans l’application.</p>
+
+<h2 id="contact">18. Contact</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

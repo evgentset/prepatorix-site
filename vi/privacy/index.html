@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chính sách quyền riêng tư · Prepatorix</title>
+<meta name="description" content="Cách ứng dụng Prepatorix thu thập, sử dụng và bảo vệ dữ liệu của bạn.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/vi/" aria-label="Trang chủ Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Ngôn ngữ: Tiếng Việt"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>VI</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi" aria-current="page">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Chính sách quyền riêng tư</h1>
+<p class="meta">Ngày có hiệu lực: 12 tháng 12 năm 2026</p>
+<!-- i18n-legal-note --><p class="meta">Đây là bản dịch. Nếu có khác biệt, phiên bản tiếng Anh tại <a href="/privacy/">đây</a> sẽ được ưu tiên áp dụng.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix là ứng dụng hỗ trợ chuẩn bị cho các kỳ thi và phỏng vấn. Chính sách này giải thích dữ liệu nào được ứng dụng Prepatorix trên Android (gọi là “ứng dụng”) thu thập, lý do thu thập, bên nào nhận dữ liệu và các lựa chọn của bạn. Chính sách áp dụng cho ứng dụng và trang web này. Các quy định sử dụng ứng dụng được nêu trong
+<a href="/vi/terms/">Điều khoản sử dụng</a>.</p>
+
+<h2 id="who">1. Chúng tôi là ai</h2>
+<p>Prepatorix được phát triển và vận hành bởi Yevhen Tsot, một nhà phát triển cá nhân tại Ukraine
+(“Prepatorix”, “chúng tôi”). Chúng tôi là bên kiểm soát dữ liệu cá nhân được mô tả tại đây.</p>
+<p>Liên hệ: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Tóm tắt</h2>
+<ul>
+<li>Bạn không cần tài khoản. Chúng tôi không yêu cầu tên, số điện thoại hoặc địa chỉ của bạn.</li>
+<li>Câu trả lời, kết quả, lịch sử và số liệu thống kê của bạn chỉ được lưu trên thiết bị.</li>
+<li>Chúng tôi sử dụng Google Firebase Analytics để hiểu cách ứng dụng được sử dụng và Firebase Crashlytics để tìm và khắc phục sự cố. Cả hai dịch vụ đều không nhận email, câu trả lời hoặc bất kỳ nội dung nào bạn nhập.</li>
+<li>Chúng tôi chỉ thu thập email khi bạn yêu cầu được thông báo về một ngôn ngữ hoặc môn học, và chỉ sử dụng email cho thông báo đó.</li>
+<li>Chúng tôi không bán dữ liệu cá nhân của bạn.</li>
+</ul>
+
+<h2 id="device">3. Dữ liệu chỉ được lưu trên thiết bị</h2>
+<p>Các phiên học, câu trả lời, kết quả, lỗi, lịch sử, số liệu thống kê và cài đặt của bạn được lưu trong bộ nhớ riêng của ứng dụng trên thiết bị để bạn có thể tiếp tục từ nơi đã dừng và xem lại tiến độ. Chúng tôi không nhận dữ liệu này. Dữ liệu sẽ bị xóa khi bạn gỡ cài đặt ứng dụng hoặc xóa dữ liệu ứng dụng.</p>
+<p>Nếu tính năng sao lưu Android được bật cho tài khoản Google của bạn, Android có thể đưa dữ liệu này vào bản sao lưu thiết bị. Bản sao lưu đó do Google quản lý theo cài đặt tài khoản Google của bạn; chúng tôi không thể truy cập.</p>
+
+<h2 id="analytics">4. Phân tích việc sử dụng và báo cáo sự cố</h2>
+<p>Chúng tôi sử dụng <strong>Google Firebase Analytics</strong>, một dịch vụ của Google, để tìm hiểu tính năng nào được sử dụng, người dùng gặp khó khăn ở đâu và cần cải thiện điều gì. Ứng dụng gửi các sự kiện như:</p>
+<ul>
+<li>ứng dụng được mở, hoàn tất hướng dẫn ban đầu, màn hình được xem;</li>
+<li>một phiên học được bắt đầu hoặc hoàn tất, kèm môn học, chế độ, độ khó, số câu hỏi và khoảng điểm (ví dụ “40–49”), không bao giờ kèm câu trả lời chính xác của bạn;</li>
+<li>một mục Coming soon được xem, bản xem trước được bắt đầu hoặc hoàn tất, kết quả được chia sẻ và ứng dụng được chọn trong bảng chia sẻ, một quy trình chuyển tiếp sang AI được bắt đầu, chia sẻ hoặc hủy;</li>
+<li>một ngôn ngữ hoặc môn học được yêu cầu (chỉ mã ngôn ngữ hoặc môn học).</li>
+</ul>
+<p>Firebase cũng tự động thu thập: mã nhận dạng phiên bản ứng dụng được tạo cho lần cài đặt này, kiểu thiết bị, phiên bản hệ điều hành, phiên bản ứng dụng, ngôn ngữ thiết bị, quốc gia hoặc khu vực gần đúng (suy ra từ địa chỉ IP của bạn; Google không lưu địa chỉ này trong dữ liệu phân tích) và thời gian tương tác. Chúng tôi đã tắt việc Firebase Analytics thu thập Advertising ID.</p>
+<p>Analytics không bao giờ nhận email, ghi chú bạn viết trong yêu cầu, nội dung câu hỏi hoặc câu trả lời, nội dung báo cáo phản hồi hay lời nhắc AI.</p>
+<p><strong>Lựa chọn của bạn.</strong> Khi pháp luật yêu cầu sự đồng ý (ví dụ tại Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ), analytics chỉ hoạt động sau khi bạn đồng ý. Bạn có thể tắt analytics bất kỳ lúc nào trong Cài đặt → Quyền riêng tư của ứng dụng.</p>
+<p>Google xử lý dữ liệu này theo các điều khoản riêng của mình: xem
+<a href="https://firebase.google.com/support/privacy">Quyền riêng tư và bảo mật của Firebase</a> và
+<a href="https://policies.google.com/privacy">Chính sách quyền riêng tư của Google</a>.</p>
+
+<h3 id="crashes">Báo cáo sự cố</h3>
+<p>Chúng tôi sử dụng <strong>Google Firebase Crashlytics</strong>, một dịch vụ của Google, để biết khi nào và vì sao ứng dụng gặp sự cố hoặc ngừng phản hồi, từ đó khắc phục. Khi xảy ra sự cố, ứng dụng gửi báo cáo gồm: dấu vết kỹ thuật của lỗi, phiên bản ứng dụng, kiểu và nhà sản xuất thiết bị, phiên bản hệ điều hành, bộ nhớ và dung lượng lưu trữ khả dụng, hướng màn hình, thời điểm xảy ra sự cố và mã nhận dạng cài đặt Crashlytics được tạo cho lần cài đặt này. Nếu analytics đang bật, báo cáo cũng gồm các sự kiện analytics nêu trên xảy ra ngay trước sự cố.</p>
+<p>Báo cáo sự cố không bao giờ chứa email, nội dung câu hỏi hoặc câu trả lời, ghi chú bạn viết trong yêu cầu, nội dung báo cáo phản hồi hay lời nhắc AI.</p>
+<p><strong>Lựa chọn của bạn.</strong> Báo cáo sự cố được gửi để duy trì hoạt động của ứng dụng. Bạn có thể tắt chúng bất kỳ lúc nào trong Cài đặt → Quyền riêng tư của ứng dụng.</p>
+
+<h2 id="notify">5. Yêu cầu “Notify me”</h2>
+<p>Khi một ngôn ngữ hoặc môn học chưa có sẵn, bạn có thể yêu cầu được thông báo khi nội dung đó có sẵn. Khi đó, chúng tôi thu thập:</p>
+<ul>
+<li>địa chỉ email của bạn;</li>
+<li>ngôn ngữ hoặc môn học bạn quan tâm;</li>
+<li>đối với môn học, một ghi chú tùy chọn dài tối đa 300 ký tự về nội dung bạn đang chuẩn bị.</li>
+</ul>
+<p>Chúng tôi chỉ sử dụng email của bạn để thông báo rằng ngôn ngữ hoặc môn học này đã có sẵn. Chúng tôi không gửi nội dung tiếp thị và không chia sẻ email của bạn với bên quảng cáo. Yêu cầu được lưu trên thiết bị cho đến khi được gửi đến máy chủ của chúng tôi, do các nhà cung cấp dịch vụ của chúng tôi (Google Firebase và Cloudflare) lưu trữ. Bạn có thể rút lại yêu cầu bất kỳ lúc nào bằng cách liên hệ với chúng tôi.</p>
+
+<h2 id="feedback">6. Phản hồi về câu hỏi</h2>
+<p>Nếu bạn báo cáo vấn đề với một câu hỏi, chúng tôi nhận được mã nhận dạng câu hỏi, lý do bạn chọn và nội dung bạn viết. Vui lòng không đưa thông tin cá nhân vào nội dung đó. Chúng tôi chỉ sử dụng các báo cáo này để sửa và cải thiện nội dung.</p>
+
+<h2 id="ai">7. Gửi lỗi cho trợ lý AI</h2>
+<p>Bạn có thể chọn gửi các lỗi của mình cho trợ lý AI như ChatGPT hoặc Claude, hoặc cho bất kỳ ứng dụng nào thông qua bảng chia sẻ của Android. Trước khi bất kỳ nội dung nào rời khỏi ứng dụng, chúng tôi cho bạn xem nội dung sẽ được gửi: môn học, chủ đề, câu hỏi, câu trả lời sai, câu trả lời đúng và phần giải thích. Lời nhắc không chứa email, tài khoản, thiết bị hoặc mã nhận dạng analytics. Ứng dụng bạn chọn nhận nội dung này trực tiếp từ thiết bị và xử lý theo chính sách quyền riêng tư riêng; chúng tôi không nhận nội dung đó.</p>
+
+<h2 id="share">8. Chia sẻ kết quả</h2>
+<p>Khi bạn chia sẻ kết quả, ứng dụng tạo một hình ảnh gồm môn học, chế độ, điểm số và thời lượng rồi chuyển hình ảnh đó cho ứng dụng bạn chọn. Hình ảnh không chứa tên, email hoặc câu trả lời. Chúng tôi không nhận hình ảnh.</p>
+
+<h2 id="ads">9. Quảng cáo</h2>
+<p>Phiên bản miễn phí của ứng dụng có thể hiển thị quảng cáo do <strong>Google AdMob</strong> cung cấp. Các gói Premium, dùng thử và gói trả phí khác không hiển thị quảng cáo, đồng thời dịch vụ quảng cáo không được khởi chạy cho các gói này.</p>
+<p>Để hiển thị và đo lường quảng cáo, AdMob có thể thu thập Advertising ID, địa chỉ IP, thông tin thiết bị và ứng dụng cũng như tương tác với quảng cáo của bạn. Khi pháp luật yêu cầu sự đồng ý, chúng tôi sử dụng công cụ đồng ý của Google để hỏi bạn trước mọi yêu cầu quảng cáo, và bạn có thể thay đổi lựa chọn sau đó trong Cài đặt → Quyền riêng tư. Nếu không đồng ý, chỉ quảng cáo không cá nhân hóa hoặc quảng cáo giới hạn được hiển thị. Bạn có thể đặt lại hoặc xóa Advertising ID trong cài đặt Android.</p>
+<p>Xem <a href="https://policies.google.com/technologies/partner-sites">Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của Google</a>.</p>
+
+<h2 id="purchases">10. Giao dịch mua</h2>
+<p>Các gói đăng ký và giao dịch mua được xử lý bởi <strong>Google Play</strong>. Chúng tôi không bao giờ nhận thông tin thẻ hoặc thông tin thanh toán của bạn. Chúng tôi chỉ nhận từ Google Play những thông tin cần thiết để mở khóa gói của bạn: sản phẩm, trạng thái giao dịch mua và mã giao dịch mua dùng để xác minh.</p>
+
+<h2 id="legal">11. Lý do chúng tôi có thể xử lý dữ liệu của bạn</h2>
+<ul>
+<li>Analytics và quảng cáo cá nhân hóa: sự đồng ý của bạn khi pháp luật yêu cầu; nếu không, là lợi ích hợp pháp của chúng tôi trong việc tìm hiểu và cải thiện ứng dụng.</li>
+<li>Báo cáo sự cố: lợi ích hợp pháp của chúng tôi trong việc duy trì tính ổn định của ứng dụng; bạn có thể tắt chúng.</li>
+<li>Yêu cầu “Notify me” và phản hồi về câu hỏi: yêu cầu của bạn để chúng tôi thực hiện điều bạn đã yêu cầu.</li>
+<li>Giao dịch mua: để cung cấp gói bạn đã mua.</li>
+<li>Bảo mật và nghĩa vụ pháp lý: nghĩa vụ pháp lý và lợi ích hợp pháp của chúng tôi trong việc duy trì an toàn cho dịch vụ.</li>
+</ul>
+
+<h2 id="sharing">12. Bên nào nhận dữ liệu</h2>
+<p>Chúng tôi chỉ chia sẻ dữ liệu với các nhà cung cấp dịch vụ làm việc cho chúng tôi: Google (Firebase Analytics, Firebase Crashlytics, AdMob, Google Play) và Cloudflare (lưu trữ trang web và máy chủ của chúng tôi). Họ có thể xử lý dữ liệu tại Hoa Kỳ và các quốc gia khác. Khi dữ liệu được chuyển ra khỏi Khu vực Kinh tế châu Âu hoặc Vương quốc Anh, các nhà cung cấp này dựa vào các biện pháp bảo vệ như Điều khoản Hợp đồng Mẫu của Ủy ban châu Âu. Chúng tôi cũng có thể tiết lộ dữ liệu nếu pháp luật yêu cầu. Chúng tôi không bán dữ liệu cá nhân và không chia sẻ dữ liệu cho quảng cáo hành vi xuyên ngữ cảnh, ngoại trừ thông qua AdMob khi bạn đã đồng ý trong trường hợp pháp luật yêu cầu sự đồng ý.</p>
+
+<h2 id="retention">13. Chúng tôi lưu dữ liệu trong bao lâu</h2>
+<ul>
+<li>Sự kiện analytics: tối đa 14 tháng, sau đó Firebase sẽ xóa.</li>
+<li>Báo cáo sự cố: 90 ngày, sau đó Crashlytics sẽ xóa.</li>
+<li>Yêu cầu “Notify me”: cho đến khi chúng tôi gửi thông báo hoặc bạn yêu cầu xóa, tùy thời điểm nào đến trước.</li>
+<li>Phản hồi về câu hỏi: trong thời gian cần thiết để xem xét và sửa câu hỏi, và không quá 2 năm.</li>
+<li>Dữ liệu trên thiết bị: cho đến khi bạn xóa dữ liệu hoặc gỡ cài đặt ứng dụng.</li>
+</ul>
+
+<h2 id="rights">14. Quyền của bạn</h2>
+<p>Tùy nơi bạn sinh sống, bạn có thể yêu cầu chúng tôi truy cập, chỉnh sửa, xóa hoặc xuất dữ liệu cá nhân của mình, hạn chế hoặc phản đối việc xử lý dữ liệu và rút lại sự đồng ý bất kỳ lúc nào. Vì ứng dụng không có tài khoản, hãy viết cho chúng tôi tại
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> và nêu email bạn đã sử dụng cho yêu cầu, nếu có. Để xóa dữ liệu analytics và báo cáo sự cố của lần cài đặt này, hãy tắt chúng trong ứng dụng rồi xóa dữ liệu ứng dụng hoặc cài đặt lại ứng dụng; bạn cũng có thể yêu cầu chúng tôi xóa dữ liệu. Chúng tôi trả lời trong vòng 30 ngày.</p>
+<p>Bạn cũng có quyền khiếu nại với cơ quan bảo vệ dữ liệu, chẳng hạn như Ủy viên Quốc hội Ukraine về Nhân quyền hoặc cơ quan tại quốc gia của bạn.</p>
+
+<h2 id="children">15. Trẻ em</h2>
+<p>Ứng dụng không dành cho trẻ em dưới 16 tuổi và chúng tôi không cố ý thu thập dữ liệu cá nhân của các em. Nếu bạn cho rằng một trẻ em đã cung cấp địa chỉ email cho chúng tôi, hãy liên hệ và chúng tôi sẽ xóa địa chỉ đó.</p>
+
+<h2 id="security">16. Bảo mật</h2>
+<p>Dữ liệu được gửi từ ứng dụng đến chúng tôi và các nhà cung cấp của chúng tôi được mã hóa khi truyền tải (HTTPS). Chúng tôi giới hạn dữ liệu thu thập ở mức được mô tả tại đây. Không có phương thức truyền tải hoặc lưu trữ nào hoàn toàn an toàn, nhưng chúng tôi áp dụng các biện pháp hợp lý để bảo vệ dữ liệu của bạn.</p>
+
+<h2 id="changes">17. Thay đổi chính sách này</h2>
+<p>Chúng tôi sẽ cập nhật trang này khi các hoạt động xử lý dữ liệu của ứng dụng thay đổi và thay đổi ngày có hiệu lực ở trên. Nếu thay đổi quan trọng, chúng tôi cũng sẽ thông báo cho bạn trong ứng dụng.</p>
+
+<h2 id="contact">18. Liên hệ</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

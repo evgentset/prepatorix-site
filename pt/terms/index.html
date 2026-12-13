@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de Uso · Prepatorix</title>
+<meta name="description" content="Os termos aplicáveis ao uso do aplicativo Prepatorix.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/pt/terms/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/terms/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/terms/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/terms/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/terms/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/terms/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/terms/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/terms/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/terms/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/terms/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/terms/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/terms/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/terms/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/terms/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/terms/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/terms/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/terms/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/terms/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/terms/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/terms/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/terms/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/terms/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/terms/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/terms/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/terms/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/pt/" aria-label="Página inicial do Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Idioma: Português"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>PT</span></summary><ul><li><a href="/terms/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/terms/" hreflang="pt" lang="pt" data-lang="pt" aria-current="page">Português</a></li><li><a href="/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/terms/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/terms/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/terms/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/terms/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/terms/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/terms/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/terms/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/terms/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/terms/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/terms/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/terms/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/terms/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/terms/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/terms/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Termos de Uso</h1>
+<p class="meta">Data de vigência: 12 de dezembro de 2026</p>
+<!-- i18n-legal-note --><p class="meta">Esta é uma tradução. Se houver qualquer divergência, prevalece a <a href="/terms/">versão em inglês</a>.</p><!-- /i18n-legal-note -->
+
+<p>Estes termos se aplicam quando você usa o aplicativo Prepatorix para Android e iOS ("o aplicativo") e este
+site. Ao instalar ou usar o aplicativo, você concorda com eles. Se não concordar, não use
+o aplicativo.</p>
+
+<h2 id="who">1. Quem somos</h2>
+<p>Prepatorix é desenvolvido e operado por Yevhen Tsot, um desenvolvedor independente sediado na Ucrânia
+("Prepatorix", "nós", "nosso").</p>
+<p>Contato: <a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+
+<h2 id="app">2. O que é o aplicativo</h2>
+<p>Prepatorix ajuda você a se preparar para exames e entrevistas técnicas com questões de prática,
+explicações, exames, resultados e estatísticas. O aplicativo não precisa de uma conta, e seu progresso
+é armazenado no seu dispositivo, conforme descrito em nossa <a href="/pt/privacy/">Política de Privacidade</a>.</p>
+<p>Você deve ter pelo menos 16 anos ou ter a autorização de um dos pais ou responsável para usar o
+aplicativo.</p>
+
+<h2 id="content">3. Conteúdo de aprendizagem</h2>
+<p>Escrevemos e revisamos as questões, respostas e explicações com cuidado e continuamos aprimorando
+esse conteúdo. Ainda assim, ele é fornecido apenas para aprendizagem e prática:</p>
+<ul>
+<li>pode conter erros ou ficar desatualizado conforme as tecnologias mudam;</li>
+<li>não constitui aconselhamento profissional, jurídico ou de carreira;</li>
+<li>não garante que você será aprovado em um exame, entrevista ou certificação.</li>
+</ul>
+<p>Se encontrar um erro, informe-o a partir da questão no aplicativo. Isso ajuda todo mundo.</p>
+<p>Os nomes de linguagens, frameworks, produtos e certificações mencionados no aplicativo são
+marcas registradas de seus respectivos proprietários. Prepatorix não é afiliado a eles nem é endossado por eles.</p>
+
+<h2 id="plans">4. Planos gratuitos e pagos</h2>
+<p>A parte principal do aplicativo é gratuita. Alguns recursos, limites maiores e conteúdo adicional estão disponíveis
+em um plano pago (Premium). O que cada plano inclui é mostrado no aplicativo antes da compra.</p>
+<ul>
+<li><strong>Período de teste gratuito e acesso promocional.</strong> Novas instalações podem receber um período
+gratuito de Premium, e usuários iniciais podem receber Premium como oferta para fundadores, conforme descrito no
+aplicativo no momento. Esse acesso está vinculado à instalação do aplicativo no seu dispositivo e pode não ser
+restaurado depois que você reinstalar o aplicativo ou mudar para um novo dispositivo.</li>
+<li><strong>Assinaturas</strong> são cobradas pelo Google Play (no iOS, pela App Store) pelo período escolhido e
+renovadas automaticamente até que você cancele. Você pode cancelar a qualquer momento nas configurações de
+assinatura do Google Play ou da App Store; o Premium continuará ativo até o fim do período pelo qual você pagou.</li>
+<li><strong>Compras únicas</strong>, como um passe de temporada, estão vinculadas à conta da loja usada para
+comprá-las e podem ser restauradas nos seus dispositivos que usam a mesma conta. Um passe de temporada concede
+Premium pelo período mostrado no momento da compra e não é renovado.</li>
+<li><strong>Preços</strong> são exibidos no aplicativo e na loja, na sua moeda local, antes da confirmação da compra.
+Se alterarmos o preço de uma assinatura, a loja notificará você com antecedência, conforme exigido por suas regras.</li>
+<li><strong>Reembolsos</strong> são tratados pelo Google Play ou pela App Store de acordo com suas políticas de
+reembolso. Você também pode escrever para nós, e ajudaremos quando a loja permitir.</li>
+</ul>
+<p>Se você mora na União Europeia ou no Reino Unido, tem o direito de desistir de uma compra de conteúdo digital
+no prazo de 14 dias. Quando solicitar que o conteúdo ou a assinatura comece imediatamente, você concorda que esse
+direito termina assim que o acesso começar, conforme permitido por lei. Isso não afeta seus direitos legais em relação
+a conteúdo defeituoso ou que não corresponda à descrição.</p>
+
+<h2 id="ads">5. Publicidade</h2>
+<p>A versão gratuita do aplicativo pode exibir anúncios. Os planos pagos, o período de teste gratuito e o acesso para
+fundadores não exibem anúncios. Como os anúncios usam dados é explicado na <a href="/pt/privacy/#ads">Política de Privacidade</a>.</p>
+
+<h2 id="use">6. Uso aceitável</h2>
+<p>Você pode usar o aplicativo para sua própria aprendizagem. Você concorda em não:</p>
+<ul>
+<li>copiar, extrair, publicar, vender ou redistribuir as questões, respostas ou explicações, integralmente
+ou em grandes partes, inclusive para treinar ou criar outro produto ou conjunto de dados;</li>
+<li>descompilar, modificar ou adulterar o aplicativo, nem contornar seus planos, limites ou compras;</li>
+<li>usar o aplicativo ou os formulários de feedback para enviar spam ou conteúdo ilegal ou abusivo;</li>
+<li>interferir no aplicativo, no nosso site ou nos nossos servidores.</li>
+</ul>
+<p>É permitido compartilhar uma imagem do seu próprio resultado ou citar uma única questão para discuti-la.</p>
+
+<h2 id="ip">7. Propriedade</h2>
+<p>O aplicativo, seu design, o nome e o logotipo Prepatorix e o conteúdo de aprendizagem pertencem a nós ou
+aos nossos licenciadores. Concedemos a você um direito pessoal, não exclusivo e intransferível de usar o aplicativo
+em dispositivos que você possui ou controla, de acordo com estes termos e com as regras da loja de onde você o
+baixou.</p>
+<p>Se você nos enviar feedback ou sugestões, por exemplo, um relato sobre uma questão, você nos permite usá-los para
+melhorar o aplicativo, sem qualquer obrigação para com você.</p>
+
+<h2 id="third-party">8. Outros aplicativos e serviços</h2>
+<p>O aplicativo pode enviar uma questão a um assistente de IA ou a outro aplicativo escolhido por você, e pode
+compartilhar uma imagem do seu resultado por meio da interface de compartilhamento do seu dispositivo. Esses
+aplicativos e serviços não são operados por nós, e os termos próprios deles se aplicam. As respostas de IA podem
+estar erradas; verifique-as antes de confiar nelas.</p>
+<p>As compras são processadas pelo Google Play ou pela App Store de acordo com os termos dessas plataformas.</p>
+
+<h2 id="availability">9. Alterações no aplicativo</h2>
+<p>Continuamos aprimorando o aplicativo e podemos adicionar, alterar ou remover recursos e conteúdo. Se removermos um
+recurso pago que seja essencial para um plano pelo qual você pagou, ofereceremos uma solução justa, como um reembolso
+proporcional, quando a loja permitir. Podemos deixar de oferecer o aplicativo; se isso acontecer, tentaremos avisar
+com antecedência.</p>
+
+<h2 id="liability">10. Nossa responsabilidade</h2>
+<p>O aplicativo é fornecido "no estado em que se encontra" e "conforme disponível". Na medida permitida por lei, não
+somos responsáveis por perdas indiretas ou consequenciais, por oportunidades perdidas, como um exame ou entrevista
+malsucedidos, nem pela perda de dados armazenados no seu dispositivo. Nossa responsabilidade total perante você está
+limitada ao valor que você pagou pelo aplicativo nos 12 meses anteriores à reclamação.</p>
+<p>Nada nestes termos limita uma responsabilidade que não possa ser limitada por lei, como a responsabilidade por
+dolo ou negligência grave, nem seus direitos obrigatórios como consumidor no país onde você mora.</p>
+
+<h2 id="termination">11. Encerramento destes termos</h2>
+<p>Você pode parar de usar o aplicativo a qualquer momento desinstalando-o; primeiro, cancele qualquer assinatura nas
+configurações da sua loja. Podemos suspender o acesso a recursos pagos obtidos por adulteração do aplicativo ou de
+suas compras.</p>
+
+<h2 id="law">12. Lei aplicável</h2>
+<p>Estes termos são regidos pelas leis da Ucrânia. Se você for consumidor, também mantém a proteção das leis
+obrigatórias do país onde mora e pode apresentar uma reclamação nos tribunais de lá. Antes de ir ao tribunal,
+escreva para nós: a maioria dos problemas pode ser resolvida rapidamente.</p>
+
+<h2 id="changes">13. Alterações nestes termos</h2>
+<p>Podemos atualizar estes termos, por exemplo, quando adicionarmos recursos ou quando a lei mudar. Alteraremos a
+data de vigência acima e, se uma alteração for significativa, também informaremos você no aplicativo. Se continuar
+usando o aplicativo após a entrada em vigor de uma alteração, os novos termos se aplicarão.</p>
+
+<h2 id="contact">14. Contato</h2>
+<p>Prepatorix<br>
+<a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+</main>
+</body>
+</html>

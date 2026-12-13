@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepatorix · 試験・面接対策</title>
+<meta name="description" content="69分野、30,000問以上で技術面接や試験に備えましょう。練習モードと試験モード、コード問題、ミス対策、統計機能を搭載。オフラインでも利用できます。">
+<meta name="theme-color" content="#5E0081">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepatorix · 試験・面接対策">
+<meta property="og:description" content="69分野、30,000問以上。練習、時間制限付き試験、ミスからの学習。オフラインでも利用できます。">
+<meta property="og:url" content="https://prepatorix.app/ja/">
+<meta property="og:image" content="https://prepatorix.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepatorix。備える。練習する。成長する。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepatorix.app/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/landing.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/ja/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path fill="currentColor" d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></symbol>
+  <symbol id="i-restore" viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Prepatorix ホーム">
+      <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="124" height="30">
+      <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="124" height="30">
+    </a>
+    <nav class="nav" aria-label="セクション">
+      <a href="#features">特徴</a>
+      <a href="#modes">モード</a>
+      <a href="#subjects">分野</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+    <!-- i18n-switcher --><details class="lang-switch"><summary aria-label="言語: 日本語"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>JA</span></summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja" aria-current="page">日本語</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher -->
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">アプリを入手</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">試験・面接対策</span>
+      <h1>面接会場には、<span class="gradient-text">準備万端で臨もう。</span></h1>
+      <p class="lead">Prepatorixは、厳選された30,000問以上の問題を、短時間で集中して取り組める練習に変えます。すぐに解説を確認し、試験本番さながらの環境で練習し、すべてのミスを次の学びにつなげましょう。</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Google Playで入手" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store、近日公開"><span class="store-soon-name">App Store</span><span class="store-soon-label">近日公開</span></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>30,000+</strong><span>問題</span></div>
+        <div class="stat"><strong>69</strong><span>分野</span></div>
+        <div class="stat"><strong>23</strong><span>コンテンツ言語</span></div>
+        <div class="stat"><strong>100%</strong><span>オフライン</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+          <div class="appbar"><span class="title">Kotlin</span><span class="chip">練習</span></div>
+          <div class="progress"><i></i></div>
+          <div class="q">
+            <div class="meta">20問中8問目 · コレクション</div>
+            <h4>このコードは何を出力しますか？</h4>
+            <div class="code">val list = listOf(1, 2, 3)
+val result = list
+    .map { it * 2 }
+    .filter { it &gt; 2 }
+println(result)</div>
+            <div class="opt"><b>A</b>[2, 4, 6]</div>
+            <div class="opt correct"><b>B</b>[4, 6]<span class="tag">✓ 正解</span></div>
+            <div class="opt"><b>C</b>[1, 2, 3]</div>
+            <div class="opt"><b>D</b>コンパイルエラー</div>
+          </div>
+          <div class="explain"><strong>理由：</strong>mapで各要素が[2, 4, 6]に倍増され、その後filterで2より大きい値だけが残ります。</div>
+          <div class="screen-cta">次の問題</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">特徴</span>
+      <h2>必要なものをすべて、邪魔になるものは一切なし</h2>
+      <p class="lead">通勤中、会議の合間、面接前夜。本当に使える数分のために作られています。</p>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-school"/></svg></div>
+        <h3>解きながら学ぶ</h3>
+        <p>練習モードでは、すべての回答をその場で判定し、正解・不正解の理由も確認できます。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-timer"/></svg></div>
+        <h3>本番さながらの試験環境</h3>
+        <p>試験モードではタイマーが作動し、終了までフィードバックを表示しません。本当の実力を測れます。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>実際のコードを使った問題</h3>
+        <p>コードを読み、出力を予測し、バグを見つけましょう。コードは小さな画面でも書式を保ち、折り返されません。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-replay"/></svg></div>
+        <h3>ミスをトレーニングに変える</h3>
+        <p>間違えた問題はすべて保存されます。分野別・トピック別に、定着するまで繰り返し練習できます。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-restore"/></svg></div>
+        <h3>続きから再開</h3>
+        <p>試験の途中でも、アプリを閉じて大丈夫です。回答とタイマーが保存され、停止したところから正確に再開できます。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>成長を確認する</h3>
+        <p>全セッションの履歴、回答の見直し、分野別の正答率、学習時間を確認できます。本番前に自分の現在地を把握しましょう。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-offline"/></svg></div>
+        <h3>完全オフライン対応</h3>
+        <p>分野を一度ダウンロードすれば、問題はスマートフォンに保存されます。接続もアカウントも待ち時間も不要です。</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-ai"/></svg></div>
+        <h3>AIでさらに深く学ぶ</h3>
+        <p>すぐ使えるプロンプトで、ミスした問題をChatGPT、Claudeなどのアシスタントに送信できます。概念の解説や新しい演習問題も得られます。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">2つの対策方法</span>
+      <h2>まず学ぶ。そして実力を証明する。</h2>
+    </div>
+    <div class="modes">
+      <div class="mode">
+        <span class="chip">練習</span>
+        <h3>練習モード</h3>
+        <p>学習に最適です。分野、難易度、トピックを選ぶと、回答した瞬間にフィードバックが表示されます。</p>
+        <ul>
+          <li>各問題の直後に結果を表示</li>
+          <li>すべての回答に解説付き</li>
+          <li>トピックと難易度を選択</li>
+          <li>単一選択・複数選択問題</li>
+        </ul>
+      </div>
+      <div class="mode exam">
+        <span class="chip">試験</span>
+        <h3>試験モード</h3>
+        <p>実力確認に最適です。ヒントなしの時間制限付きテストで、本番の試験や選考と同じように取り組めます。</p>
+        <ul>
+          <li>アプリを閉じても継続するタイマー</li>
+          <li>終了後にのみフィードバックを表示</li>
+          <li>ナビゲーターで問題間を移動</li>
+          <li>結果画面で回答を完全レビュー</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">アプリの中身</span>
+      <h2 id="showcase-title">明快で、落ち着いて、問題に集中できる</h2>
+    </div>
+    <div class="showcase-grid">
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">System Design</span><span class="chip">⏱ 18:42</span></div>
+            <div class="progress"><i style="width:30%"></i></div>
+            <div class="q">
+              <div class="meta">40問中12問目 · 該当するものをすべて選択</div>
+              <h4>高負荷な商品ページの読み取りレイテンシを短縮する手法はどれですか？</h4>
+              <div class="opt sel"><b>✓</b>CDNでレンダリング済みページをキャッシュする</div>
+              <div class="opt sel"><b>✓</b>カタログ用のリードレプリカを追加する</div>
+              <div class="opt"><b></b>書き込みバッチサイズを増やす</div>
+              <div class="opt sel"><b>✓</b>頻繁に参照されるアイテムをインメモリキャッシュに保持する</div>
+            </div>
+            <div class="screen-cta">次へ</div>
+          </div>
+        </div>
+        <figcaption>試験モード<span>タイマー、問題ナビゲーター、終了まで表示されないヒント。</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">結果</span><span class="chip">試験</span></div>
+            <div class="score-ring"><div><span><strong>86%</strong>スコア</span></div></div>
+            <p style="text-align:center;font:700 15px/1.3 var(--display);margin-bottom:14px">Python · 40問</p>
+            <div class="tiles">
+              <div class="tile"><strong>34 / 40</strong><span>正解</span></div>
+              <div class="tile"><strong>24:10</strong><span>所要時間</span></div>
+              <div class="tile"><strong>89%</strong><span>回答正答率</span></div>
+              <div class="tile"><strong>6</strong><span>再トレーニング</span></div>
+            </div>
+            <div class="screen-cta">回答を見直す</div>
+          </div>
+        </div>
+        <figcaption>結果とレビュー<span>すべての回答、正解、理由を確認できます。</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">統計</span></div>
+            <div class="tiles">
+              <div class="tile"><strong>48</strong><span>セッション</span></div>
+              <div class="tile"><strong>81%</strong><span>平均スコア</span></div>
+            </div>
+            <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:94%"></i></div>
+            <div class="rowlist">
+              <div>Kotlin<em>92%</em></div>
+              <div>Android<em>84%</em></div>
+              <div>Algorithms<em>71%</em></div>
+              <div>System Design<em>66%</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>統計<span>分野別の正答率、学習時間、成長の推移。</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">69分野</span>
+      <h2>最初のプログラミング言語からシステム設計まで</h2>
+      <p class="lead">すべての分野をトピックとジュニア・ミドル・シニアのレベルに分けています。実際の面接官が尋ねるような、シナリオ、トレードオフ、デバッグ、定番問題を収録しています。</p>
+    </div>
+    <div class="subject-groups">
+      <div class="card">
+        <h3>プログラミング言語</h3>
+        <div class="chips"><span>Java</span><span>Kotlin</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>C#</span><span>Go</span><span>Rust</span><span>Swift</span><span>PHP</span><span>Ruby</span><span>Scala</span><span>Dart</span><span>Elixir</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="card">
+        <h3>モバイル</h3>
+        <div class="chips"><span>Android</span><span>iOS</span><span>Flutter</span><span>React Native</span><span>Kotlin Multiplatform</span></div>
+      </div>
+      <div class="card">
+        <h3>Web・バックエンド</h3>
+        <div class="chips"><span>HTML &amp; CSS</span><span>React</span><span>Angular</span><span>Vue</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Spring</span><span>.NET</span><span>API Design</span><span>Web Performance</span></div>
+      </div>
+      <div class="card">
+        <h3>コンピューターサイエンス・アーキテクチャ</h3>
+        <div class="chips"><span>Algorithms</span><span>OOP &amp; Design Patterns</span><span>System Design</span><span>Microservices</span><span>Networking</span><span>Operating Systems</span><span>Application Security</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h3>データ・AI</h3>
+        <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>Data Analysis</span><span>Data Science</span><span>Data Engineering</span><span>Apache Spark</span><span>Machine Learning</span><span>Deep Learning</span><span>LLMs</span></div>
+      </div>
+      <div class="card">
+        <h3>DevOps・クラウド</h3>
+        <div class="chips"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span><span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>品質・プロダクト・デザイン</h3>
+        <div class="chips"><span>QA &amp; Testing</span><span>Test Automation</span><span>Agile &amp; Scrum</span><span>Product Management</span><span>Business Analysis</span><span>UX Design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">使い方</span>
+      <h2 id="how-title">1分以内に準備完了</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>分野を選ぶ</h3><p>試験や面接の対象分野を選びます。いつでも追加できます。</p></div>
+      <div class="step"><h3>練習または試験に挑戦</h3><p>問題数、難易度、トピックを設定するか、保存済みの初期設定を使います。</p></div>
+      <div class="step"><h3>見直して再トレーニング</h3><p>回答を確認し、スコアが上がるまでミスした問題を繰り返し練習します。</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lang-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">言語</span>
+      <h2 id="lang-title">自分の言語で備える</h2>
+    </div>
+    <div class="langs">
+      <div class="lang-card">
+        <strong class="gradient-text">23</strong>
+        <p>言語に対応しています。すべての質問、回答、解説をそれぞれの言語で利用でき、アプリは端末の言語に自動的に切り替わります。</p>
+        <div class="chips"><span>English</span><span>Español</span><span>Français</span><span>Português</span><span>Русский</span><span>Deutsch</span><span>日本語</span><span>Türkçe</span><span>Italiano</span><span>Polski</span><span>Українська</span><span>Nederlands</span><span>Română</span><span>Ελληνικά</span><span>Čeština</span><span>Slovenčina</span><span>Svenska</span><span>Magyar</span><span>עברית</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span><span>한국어</span><span>العربية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">よくある質問</span>
+      <h2>疑問にお答えします</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Prepatorixは無料ですか？</summary>
+        <p>はい。すべての分野、練習モードと試験モード、解説、回答レビューを、1日の上限なしで無料で利用できます。さらに速く準備したい方のために、Premiumプランを近日提供予定です。各分野の準備度スコアと弱点トピック、間隔反復による全セッションのミス復習、AIアシスタント用の学習プランを利用できます。</p>
+      </details>
+      <details>
+        <summary>アカウントやインターネット接続は必要ですか？</summary>
+        <p>アカウントも登録も不要です。接続が必要なのは分野をダウンロードするときだけです。その後は問題がスマートフォンに保存されるため、飛行機内や地下鉄でも利用できます。</p>
+      </details>
+      <details>
+        <summary>試験の途中でアプリを閉じるとどうなりますか？</summary>
+        <p>何も失われません。回答とタイマーは継続的に保存され、セッションは中断したところから正確に再開されます。</p>
+      </details>
+      <details>
+        <summary>問題は誰が作成していますか？</summary>
+        <p>面接形式の対策用に作成し、正確性を確認しています。すべての問題に解説があります。内容に誤りがあると思われる場合は、問題画面から直接報告してください。修正します。</p>
+      </details>
+      <details>
+        <summary>iPhone版はありますか？</summary>
+        <p>iOSアプリは準備中です。現在、PrepatorixはAndroidで利用できます。</p>
+      </details>
+      <details>
+        <summary>アプリはどのようなデータを収集しますか？</summary>
+        <p>回答と進捗は端末内に保存されます。アプリ改善のため、匿名の利用状況分析を使用しています。詳しくは<a href="/ja/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <img class="mark" src="/assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
+      <h2 id="cta-title">次の面接はここから始まる</h2>
+      <p>Prepatorixをダウンロードして、1分以内に最初の問題に挑戦しましょう。</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Google Playで入手" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store、近日公開"><span class="store-soon-name">App Store</span><span class="store-soon-label">近日公開</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="99" height="24">
+    <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="99" height="24">
+    <span>© 2026 Prepatorix</span>
+    <nav aria-label="フッター">
+      <a href="/ja/privacy/">プライバシーポリシー</a>
+      <a href="/ja/terms/">利用規約</a>
+      <a href="mailto:hello@prepatorix.app">お問い合わせ</a>
+      <a href="https://play.google.com/store/apps/details?id=app.prepatorix">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
+</body>
+</html>

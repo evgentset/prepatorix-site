@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="sk" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zásady ochrany osobných údajov · Prepatorix</title>
+<meta name="description" content="Ako aplikácia Prepatorix zhromažďuje, používa a chráni vaše údaje.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/sk/" aria-label="Domovská stránka Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Jazyk: Slovenčina"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>SK</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk" aria-current="page">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Zásady ochrany osobných údajov</h1>
+<p class="meta">Dátum účinnosti: 12. decembra 2026</p>
+<!-- i18n-legal-note --><p class="meta">Toto je preklad. Ak sa slovenská verzia líši od anglickej verzie, rozhodujúca je <a href="/privacy/">anglická verzia</a>.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix je aplikácia na prípravu na skúšky a pracovné pohovory. Tieto zásady vysvetľujú, aké údaje aplikácia Prepatorix pre Android (ďalej len „aplikácia“) zhromažďuje, prečo ich zhromažďuje, kto ich prijíma a aké máte možnosti. Vzťahujú sa na aplikáciu aj na túto webovú stránku. Pravidlá používania aplikácie nájdete v našich
+<a href="/sk/terms/">Podmienkach používania</a>.</p>
+
+<h2 id="who">1. Kto sme</h2>
+<p>Prepatorix vyvíja a prevádzkuje Yevhen Tsot, individuálny vývojár so sídlom na Ukrajine (ďalej len „Prepatorix“, „my“). Sme prevádzkovateľom osobných údajov opísaných v tomto dokumente.</p>
+<p>Kontakt: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Zhrnutie</h2>
+<ul>
+<li>Účet nepotrebujete. Nežiadame vaše meno, telefónne číslo ani adresu.</li>
+<li>Vaše odpovede, výsledky, história a štatistiky sa ukladajú iba vo vašom zariadení.</li>
+<li>Používame Google Firebase Analytics, aby sme pochopili, ako sa aplikácia používa, a Firebase Crashlytics na vyhľadávanie a opravu zlyhaní. Ani jedna služba nedostáva váš e-mail, odpovede ani žiadny text, ktorý zadáte.</li>
+<li>Váš e-mail zhromažďujeme iba vtedy, ak nás požiadate, aby sme vás upozornili na jazyk alebo predmet, a používame ho iba na toto upozornenie.</li>
+<li>Vaše osobné údaje nepredávame.</li>
+</ul>
+
+<h2 id="device">3. Údaje uložené iba vo vašom zariadení</h2>
+<p>Vaše relácie, odpovede, výsledky, chyby, história, štatistiky a nastavenia sa ukladajú do súkromného úložiska aplikácie vo vašom zariadení, aby ste mohli pokračovať tam, kde ste skončili, a kontrolovať svoj pokrok. Tieto údaje nedostávame. Vymažú sa po odinštalovaní aplikácie alebo vymazaní jej údajov.</p>
+<p>Ak je pre váš účet Google zapnuté zálohovanie Androidu, Android môže tieto údaje zahrnúť do zálohy zariadenia. Túto zálohu spravuje Google podľa nastavení vášho účtu Google; nemáme k nej prístup.</p>
+
+<h2 id="analytics">4. Analýza používania a hlásenia zlyhaní</h2>
+<p>Používame <strong>Google Firebase Analytics</strong>, službu spoločnosti Google, aby sme zistili, ktoré funkcie sa používajú, kde používatelia uviaznu a čo treba zlepšiť. Aplikácia odosiela udalosti, ako napríklad:</p>
+<ul>
+<li>otvorenie aplikácie, dokončenie úvodného nastavenia, zobrazenie obrazovky;</li>
+<li>začatie alebo dokončenie relácie vrátane predmetu, režimu, náročnosti, počtu otázok a rozsahu skóre (napríklad „40–49“), nikdy však vašich presných odpovedí;</li>
+<li>zobrazenie položky Coming soon, začatie alebo dokončenie ukážky, zdieľanie výsledku a aplikácia zvolená v ponuke zdieľania, začatie, zdieľanie alebo zrušenie odovzdania umelej inteligencii;</li>
+<li>požiadanie o jazyk alebo predmet (iba kód jazyka alebo predmetu).</li>
+</ul>
+<p>Firebase tiež automaticky zhromažďuje: identifikátor inštancie aplikácie vygenerovaný pre túto inštaláciu, model zariadenia, verziu operačného systému, verziu aplikácie, jazyk zariadenia, približnú krajinu alebo región (odvodené z vašej IP adresy, ktorú Google neukladá ako súčasť analytických údajov) a čas používania. Zhromažďovanie identifikátora reklamy službou Firebase Analytics sme vypli.</p>
+<p>Analytics nikdy nedostáva váš e-mail, poznámku, ktorú napíšete v žiadosti, text otázok ani odpovedí, text spätnej väzby ani výzvu pre umelú inteligenciu.</p>
+<p><strong>Vaša voľba.</strong> Tam, kde právne predpisy vyžadujú súhlas (napríklad v Európskom hospodárskom priestore, Spojenom kráľovstve a Švajčiarsku), sa analytika spustí až po vašom súhlase. Analytiku môžete kedykoľvek vypnúť v aplikácii v časti Nastavenia → Súkromie.</p>
+<p>Google tieto údaje spracúva podľa vlastných podmienok: pozrite si
+<a href="https://firebase.google.com/support/privacy">ochranu súkromia a zabezpečenie Firebase</a> a
+<a href="https://policies.google.com/privacy">Zásady ochrany súkromia Google</a>.</p>
+
+<h3 id="crashes">Hlásenia zlyhaní</h3>
+<p>Používame <strong>Google Firebase Crashlytics</strong>, službu spoločnosti Google, aby sme zistili, kedy a prečo aplikácia zlyhá alebo prestane reagovať, a mohli to opraviť. V takom prípade aplikácia odošle hlásenie zlyhania obsahujúce: technický záznam chyby, verziu aplikácie, model a výrobcu zariadenia, verziu operačného systému, dostupnú pamäť a úložisko, orientáciu obrazovky, čas zlyhania a identifikátor inštalácie Crashlytics vygenerovaný pre túto inštaláciu. Ak je analytika zapnutá, hlásenie obsahuje aj vyššie uvedené analytické udalosti, ku ktorým došlo krátko pred zlyhaním.</p>
+<p>Hlásenia zlyhaní nikdy neobsahujú váš e-mail, text otázok ani odpovedí, poznámku, ktorú napíšete v žiadosti, text spätnej väzby ani výzvu pre umelú inteligenciu.</p>
+<p><strong>Vaša voľba.</strong> Hlásenia zlyhaní sa odosielajú s cieľom udržať aplikáciu funkčnú. Kedykoľvek ich môžete vypnúť v aplikácii v časti Nastavenia → Súkromie.</p>
+
+<h2 id="notify">5. Žiadosti „Upozorniť ma“</h2>
+<p>Ak jazyk alebo predmet ešte nie je k dispozícii, môžete požiadať o upozornenie, keď bude dostupný. Na tento účel zhromažďujeme:</p>
+<ul>
+<li>vašu e-mailovú adresu;</li>
+<li>jazyk alebo predmet, na ktorý ste sa pýtali;</li>
+<li>pri predmetoch voliteľnú poznámku s dĺžkou najviac 300 znakov o tom, na čo sa pripravujete.</li>
+</ul>
+<p>Váš e-mail používame iba na oznámenie, že tento jazyk alebo predmet je dostupný. Marketingové správy neposielame a váš e-mail nezdieľame s inzerentmi. Žiadosť zostáva vo vašom zariadení, kým sa nedoručí na náš server, ktorý je hostovaný našimi poskytovateľmi služieb (Google Firebase a Cloudflare). Žiadosť môžete kedykoľvek odvolať tak, že nám napíšete.</p>
+
+<h2 id="feedback">6. Spätná väzba k otázkam</h2>
+<p>Ak nahlásite problém s otázkou, dostaneme identifikátor otázky, dôvod, ktorý ste vybrali, a správu, ktorú ste napísali. Do správy, prosím, nezadávajte osobné údaje. Tieto hlásenia používame iba na opravu a zlepšenie obsahu.</p>
+
+<h2 id="ai">7. Odoslanie chýb asistentovi umelej inteligencie</h2>
+<p>Môžete si vybrať, či svoje chyby odošlete asistentovi umelej inteligencie, napríklad ChatGPT alebo Claude, alebo ľubovoľnej aplikácii prostredníctvom ponuky zdieľania v systéme Android. Predtým, ako čokoľvek opustí aplikáciu, zobrazíme vám, čo sa odošle: predmet, témy, otázky, vaše nesprávne odpovede, správne odpovede a vysvetlenia. Výzva neobsahuje e-mail, účet, zariadenie ani analytický identifikátor. Zvolená aplikácia prijíma tento obsah priamo z vášho zariadenia a spracúva ho podľa vlastných zásad ochrany súkromia; my ho nedostávame.</p>
+
+<h2 id="share">8. Zdieľanie výsledku</h2>
+<p>Pri zdieľaní výsledku aplikácia vytvorí obrázok s predmetom, režimom, skóre a trvaním a odošle ho do aplikácie, ktorú si vyberiete. Neobsahuje meno, e-mail ani odpovede. Obrázok nedostávame.</p>
+
+<h2 id="ads">9. Reklama</h2>
+<p>Bezplatná verzia aplikácie môže zobrazovať reklamy poskytované službou <strong>Google AdMob</strong>. Prémiové, skúšobné a iné platené plány reklamy nezobrazujú a reklamná služba sa pri nich nespúšťa.</p>
+<p>Na zobrazovanie a meranie reklám môže AdMob zhromažďovať identifikátor reklamy vášho zariadenia, IP adresu, informácie o zariadení a aplikácii a interakcie s reklamami. Tam, kde právne predpisy vyžadujú súhlas, použijeme nástroj na získanie súhlasu od spoločnosti Google a požiadame vás oň pred každou reklamnou požiadavkou; svoju voľbu môžete neskôr zmeniť v časti Nastavenia → Súkromie. Bez súhlasu sa zobrazujú iba nepersonalizované alebo obmedzené reklamy. Identifikátor reklamy môžete obnoviť alebo vymazať v nastaveniach Androidu.</p>
+<p>Pozrite si <a href="https://policies.google.com/technologies/partner-sites">Ako Google používa informácie zo stránok alebo aplikácií, ktoré využívajú jeho služby</a>.</p>
+
+<h2 id="purchases">10. Nákupy</h2>
+<p>Predplatné a nákupy spracúva <strong>Google Play</strong>. Údaje o vašej karte ani platobné údaje nikdy nedostávame. Od Google Play dostávame iba údaje potrebné na odomknutie vášho plánu: produkt, stav nákupu a token nákupu používaný na jeho overenie.</p>
+
+<h2 id="legal">11. Prečo môžeme spracúvať vaše údaje</h2>
+<ul>
+<li>Analytika a personalizované reklamy: váš súhlas tam, kde sa vyžaduje, a inak náš oprávnený záujem porozumieť aplikácii a zlepšovať ju.</li>
+<li>Hlásenia zlyhaní: náš oprávnený záujem udržiavať aplikáciu stabilnú; môžete ich vypnúť.</li>
+<li>Žiadosti „Upozorniť ma“ a spätná väzba k otázkam: vaša žiadosť, aby sme mohli urobiť to, o čo ste požiadali.</li>
+<li>Nákupy: aby sme poskytli zakúpený plán.</li>
+<li>Bezpečnosť a právne povinnosti: naše právne povinnosti a oprávnený záujem udržiavať službu v bezpečí.</li>
+</ul>
+
+<h2 id="sharing">12. Kto prijíma údaje</h2>
+<p>Údaje zdieľame iba s poskytovateľmi služieb, ktorí pracujú pre nás: Google (Firebase Analytics, Firebase Crashlytics, AdMob, Google Play) a Cloudflare (hosting našej webovej stránky a servera). Údaje môžu spracúvať v Spojených štátoch a iných krajinách. Ak údaje opustia Európsky hospodársky priestor alebo Spojené kráľovstvo, títo poskytovatelia využívajú ochranné opatrenia, ako sú štandardné zmluvné doložky Európskej komisie. Údaje môžeme zverejniť aj vtedy, ak to vyžaduje zákon. Osobné údaje nepredávame a nezdieľame ich na behaviorálnu reklamu naprieč kontextmi, s výnimkou služby AdMob, ak s tým v prípade zákonnej požiadavky na súhlas súhlasíte.</p>
+
+<h2 id="retention">13. Ako dlho údaje uchovávame</h2>
+<ul>
+<li>Analytické udalosti: najviac 14 mesiacov, potom ich Firebase vymaže.</li>
+<li>Hlásenia zlyhaní: 90 dní, potom ich Crashlytics vymaže.</li>
+<li>Žiadosti „Upozorniť ma“: kým neodošleme upozornenie alebo nás nepožiadate o ich vymazanie, podľa toho, čo nastane skôr.</li>
+<li>Spätná väzba k otázkam: tak dlho, ako je potrebné na preskúmanie a opravu otázky, najviac však 2 roky.</li>
+<li>Údaje vo vašom zariadení: kým ich nevymažete alebo neodinštalujete aplikáciu.</li>
+</ul>
+
+<h2 id="rights">14. Vaše práva</h2>
+<p>V závislosti od miesta, kde žijete, nás môžete požiadať o prístup k svojim osobným údajom, ich opravu, vymazanie alebo export, o obmedzenie či namietanie ich spracúvania a svoj súhlas môžete kedykoľvek odvolať. Keďže aplikácia nemá účty, napíšte na
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> a uveďte e-mail, ktorý ste použili v žiadosti, ak ste ho použili. Ak chcete vymazať analytické údaje a hlásenia zlyhaní pre svoju inštaláciu, vypnite ich v aplikácii a vymažte údaje aplikácie alebo ju znova nainštalujte; môžete nás tiež požiadať, aby sme ich vymazali. Odpovieme do 30 dní.</p>
+<p>Máte tiež právo podať sťažnosť orgánu na ochranu údajov, napríklad Komisárovi ukrajinského parlamentu pre ľudské práva alebo orgánu vo svojej krajine.</p>
+
+<h2 id="children">15. Deti</h2>
+<p>Aplikácia nie je určená deťom mladším ako 16 rokov a vedome od nich nezhromažďujeme osobné údaje. Ak sa domnievate, že nám dieťa poskytlo e-mailovú adresu, kontaktujte nás a my ju vymažeme.</p>
+
+<h2 id="security">16. Bezpečnosť</h2>
+<p>Údaje odosielané z aplikácie nám a našim poskytovateľom sú počas prenosu šifrované (HTTPS). Zhromažďovanie údajov obmedzujeme na údaje opísané v tomto dokumente. Žiadny spôsob prenosu ani ukladania nie je úplne bezpečný, ale prijímame primerané opatrenia na ochranu vašich údajov.</p>
+
+<h2 id="changes">17. Zmeny týchto zásad</h2>
+<p>Túto stránku aktualizujeme, keď sa zmení spôsob, akým aplikácia spracúva údaje, a zmeníme vyššie uvedený dátum účinnosti. Ak bude zmena významná, oznámime vám ju aj v aplikácii.</p>
+
+<h2 id="contact">18. Kontakt</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Prepatorix</title>
+<meta name="description" content="Prepatorix uygulamasının verilerinizi nasıl topladığı, kullandığı ve koruduğu.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/tr/" aria-label="Prepatorix ana sayfası"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Dil: Türkçe"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>TR</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr" aria-current="page">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 12 Aralık 2026</p>
+<!-- i18n-legal-note --><p class="meta">Bu metin bir çeviridir. Farklılık olması durumunda, <a href="/privacy/">İngilizce sürüm</a> geçerlidir.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix, sınavlara ve mülakatlara hazırlık için bir uygulamadır. Bu politika, Prepatorix Android uygulamasının ("uygulama") hangi verileri topladığını, neden topladığını, kimlerin aldığını ve sahip olduğunuz seçenekleri açıklar. Uygulama ve bu web sitesi için geçerlidir. Uygulamanın kullanım kuralları <a href="/tr/terms/">Kullanım Koşullarımızda</a> yer alır.</p>
+
+<h2 id="who">1. Biz kimiz</h2>
+<p>Prepatorix, Ukrayna merkezli bağımsız geliştirici Yevhen Tsot tarafından geliştirilip işletilmektedir ("Prepatorix", "biz"). Burada açıklanan kişisel verilerin veri sorumlusu biziz.</p>
+<p>İletişim: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Özet</h2>
+<ul>
+<li>Hesap oluşturmanız gerekmez. Adınızı, telefon numaranızı veya adresinizi istemeyiz.</li>
+<li>Yanıtlarınız, sonuçlarınız, geçmişiniz ve istatistikleriniz yalnızca cihazınızda saklanır.</li>
+<li>Uygulamanın nasıl kullanıldığını anlamak için Google Firebase Analytics'i, çökmeleri bulup düzeltmek için Firebase Crashlytics'i kullanırız. Hiçbiri e-postanızı, yanıtlarınızı veya yazdığınız herhangi bir metni almaz.</li>
+<li>E-postanızı yalnızca bir dil veya konu hakkında sizi bilgilendirmemizi istemeniz halinde toplar ve yalnızca bu bildirim için kullanırız.</li>
+<li>Kişisel verilerinizi satmayız.</li>
+</ul>
+
+<h2 id="device">3. Yalnızca cihazınızda saklanan veriler</h2>
+<p>Oturumlarınız, yanıtlarınız, sonuçlarınız, hatalarınız, geçmişiniz, istatistikleriniz ve ayarlarınız, kaldığınız yerden devam edebilmeniz ve ilerlemenizi gözden geçirebilmeniz için cihazınızdaki uygulamaya özel depolama alanına kaydedilir. Bu verileri almayız. Uygulamayı kaldırdığınızda veya verilerini temizlediğinizde silinir.</p>
+<p>Google hesabınız için Android yedekleme açıksa Android bu verileri cihaz yedeklemenize dahil edebilir. Bu yedekleme, Google hesabı ayarlarınız kapsamında Google tarafından yönetilir; buna erişemeyiz.</p>
+
+<h2 id="analytics">4. Kullanım analitiği ve çökme raporları</h2>
+<p>Hangi özelliklerin kullanıldığını, kullanıcıların nerede takıldığını ve neleri iyileştirmemiz gerektiğini öğrenmek için Google'a ait bir hizmet olan <strong>Google Firebase Analytics</strong>'i kullanırız. Uygulama aşağıdaki gibi etkinlikler gönderir:</p>
+<ul>
+<li>uygulamanın açılması, başlangıç sürecinin tamamlanması, ekranın görüntülenmesi;</li>
+<li>konu, mod, zorluk, soru sayısı ve puan aralığıyla (örneğin "40–49"), bir oturumun başlatılması veya tamamlanması; kesin yanıtlarınız asla gönderilmez;</li>
+<li>Coming soon öğesinin görüntülenmesi, önizlemenin başlatılması veya tamamlanması, sonucun paylaşılması ve paylaşım sayfasında seçilen uygulama, yapay zekâ aktarımının başlatılması, paylaşılması veya iptal edilmesi;</li>
+<li>istenen dil veya konu (yalnızca dil ya da konu kodu).</li>
+</ul>
+<p>Firebase ayrıca otomatik olarak şunları toplar: bu yükleme için oluşturulan uygulama örneği tanımlayıcısı, cihaz modeli, işletim sistemi sürümü, uygulama sürümü, cihaz dili, yaklaşık ülke veya bölge (Google'ın analitik verilerinin bir parçası olarak saklamadığı IP adresinizden türetilir) ve etkileşim süresi. Firebase Analytics'in Reklam Kimliği toplamasını devre dışı bıraktık.</p>
+<p>Analitik veriler e-postanızı, yazdığınız notu, soruların veya yanıtların metnini, geri bildirim raporunun metnini ya da yapay zekâ istemini asla almaz.</p>
+<p><strong>Seçiminiz.</strong> Yasaların onay gerektirdiği yerlerde (örneğin Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre), analitik yalnızca onayınızdan sonra çalışır. Uygulamada Ayarlar → Gizlilik bölümünden analitiği istediğiniz zaman kapatabilirsiniz.</p>
+<p>Google bu verileri kendi koşulları kapsamında işler: <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik</a> ile <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>'na bakın.</p>
+
+<h3 id="crashes">Çökme raporları</h3>
+<p>Uygulamanın ne zaman ve neden çöktüğünü veya yanıt vermeyi durdurduğunu öğrenmek ve sorunu düzeltebilmek için Google'a ait bir hizmet olan <strong>Google Firebase Crashlytics</strong>'i kullanırız. Böyle bir durumda uygulama şu bilgileri içeren bir çökme raporu gönderir: hatanın teknik izi, uygulama sürümü, cihaz modeli ve üreticisi, işletim sistemi sürümü, kullanılabilir bellek ve depolama alanı, ekran yönü, çökme zamanı ve bu yükleme için oluşturulan Crashlytics yükleme tanımlayıcısı. Analitik açıksa rapor, çökmeden kısa süre önce gerçekleşen yukarıda listelenen analitik etkinliklerini de içerir.</p>
+<p>Çökme raporları e-postanızı, soruların veya yanıtların metnini, istekte yazdığınız notu, geri bildirim raporunun metnini ya da yapay zekâ istemini asla içermez.</p>
+<p><strong>Seçiminiz.</strong> Uygulamanın çalışmaya devam etmesi için çökme raporları gönderilir. Uygulamada Ayarlar → Gizlilik bölümünden bunları istediğiniz zaman kapatabilirsiniz.</p>
+
+<h2 id="notify">5. "Beni bilgilendir" istekleri</h2>
+<p>Bir dil veya konu henüz mevcut değilse, mevcut olduğunda bilgilendirilmenizi isteyebilirsiniz. Bunun için şunları toplarız:</p>
+<ul>
+<li>e-posta adresiniz;</li>
+<li>hakkında bilgi istediğiniz dil veya konu;</li>
+<li>konular için, neye hazırlandığınız hakkında en fazla 300 karakterlik isteğe bağlı not.</li>
+</ul>
+<p>E-postanızı yalnızca bu dil veya konunun kullanılabilir olduğunu bildirmek için kullanırız. Pazarlama amaçlı e-posta göndermeyiz ve e-postanızı reklamverenlerle paylaşmayız. İstek, hizmet sağlayıcılarımız (Google Firebase ve Cloudflare) tarafından barındırılan sunucumuza iletilene kadar cihazınızda tutulur. Bize yazarak bir isteği istediğiniz zaman geri çekebilirsiniz.</p>
+
+<h2 id="feedback">6. Soru geri bildirimi</h2>
+<p>Bir sorunda problem bildirirseniz soru tanımlayıcısını, seçtiğiniz nedeni ve yazdığınız mesajı alırız. Lütfen mesaja kişisel bilgi eklemeyin. Bu raporları yalnızca içeriği düzeltmek ve iyileştirmek için kullanırız.</p>
+
+<h2 id="ai">7. Hataların bir yapay zekâ asistanına gönderilmesi</h2>
+<p>Hatalarınızı ChatGPT veya Claude gibi bir yapay zekâ asistanına ya da Android paylaşım sayfası aracılığıyla herhangi bir uygulamaya göndermeyi seçebilirsiniz. Uygulamadan herhangi bir şey çıkmadan önce size gönderilecekleri gösteririz: konu, başlıklar, sorular, yanlış yanıtlarınız, doğru yanıtlar ve açıklamalar. İstem; e-posta, hesap, cihaz veya analitik tanımlayıcısı içermez. Seçtiğiniz uygulama bu içeriği doğrudan cihazınızdan alır ve kendi gizlilik politikası kapsamında işler; biz almayız.</p>
+
+<h2 id="share">8. Sonuç paylaşma</h2>
+<p>Bir sonucu paylaştığınızda uygulama konu, mod, puan ve süreyi içeren bir görsel oluşturur ve bunu seçtiğiniz uygulamaya aktarır. Görsel ad, e-posta veya yanıt içermez. Görseli almayız.</p>
+
+<h2 id="ads">9. Reklamcılık</h2>
+<p>Uygulamanın ücretsiz sürümünde <strong>Google AdMob</strong> tarafından sunulan reklamlar gösterilebilir. Premium, deneme ve diğer ücretli planlarda reklam gösterilmez ve reklam hizmeti bunlar için başlatılmaz.</p>
+<p>Reklamları göstermek ve ölçmek için AdMob, cihazınızın Reklam Kimliğini, IP adresini, cihaz ve uygulama bilgilerini ve reklam etkileşimlerini toplayabilir. Yasaların onay gerektirdiği yerlerde, herhangi bir reklam isteğinden önce size sormak için Google'ın onay aracını kullanırız; seçiminizi daha sonra Ayarlar → Gizlilik bölümünden değiştirebilirsiniz. Onay olmadan yalnızca kişiselleştirilmemiş veya sınırlı reklamlar gösterilir. Reklam Kimliğinizi Android ayarlarından sıfırlayabilir veya silebilirsiniz.</p>
+<p><a href="https://policies.google.com/technologies/partner-sites">Google hizmetlerini kullanan site veya uygulamalardaki bilgileri Google nasıl kullanır?</a> sayfasına bakın.</p>
+
+<h2 id="purchases">10. Satın almalar</h2>
+<p>Abonelikler ve satın almalar <strong>Google Play</strong> tarafından işlenir. Kart veya ödeme bilgilerinizi asla almayız. Google Play'den yalnızca planınızın kilidini açmak için gereken bilgileri alırız: ürün, satın alma durumu ve doğrulama için kullanılan satın alma jetonu.</p>
+
+<h2 id="legal">11. Verilerinizi neden işleyebiliriz</h2>
+<ul>
+<li>Analitik ve kişiselleştirilmiş reklamlar: gerektiğinde onayınız; aksi takdirde uygulamayı anlamaya ve iyileştirmeye yönelik meşru menfaatimiz.</li>
+<li>Çökme raporları: uygulamayı kararlı tutmaya yönelik meşru menfaatimiz; bunları kapatabilirsiniz.</li>
+<li>"Beni bilgilendir" istekleri ve soru geri bildirimi: istediğiniz işlemi yapabilmemiz için isteğiniz.</li>
+<li>Satın almalar: satın aldığınız planı sunmak için.</li>
+<li>Güvenlik ve yasal yükümlülükler: yasal yükümlülüklerimiz ve hizmeti güvenli tutmaya yönelik meşru menfaatimiz.</li>
+</ul>
+
+<h2 id="sharing">12. Verileri kimler alır</h2>
+<p>Verileri yalnızca bizim için çalışan hizmet sağlayıcılarla paylaşırız: Google (Firebase Analytics, Firebase Crashlytics, AdMob, Google Play) ve Cloudflare (web sitemizin ve sunucumuzun barındırılması). Verileri Amerika Birleşik Devletleri'nde ve diğer ülkelerde işleyebilirler. Veriler Avrupa Ekonomik Alanı veya Birleşik Krallık dışına çıktığında bu sağlayıcılar, Avrupa Komisyonu'nun Standart Sözleşme Maddeleri gibi güvencelere dayanır. Yasaların gerektirmesi halinde verileri açıklayabiliriz. Kişisel verileri satmayız ve onayın gerekli olduğu durumlarda AdMob aracılığıyla onayınız olmadıkça bunları bağlamlar arası davranışsal reklamcılık amacıyla paylaşmayız.</p>
+
+<h2 id="retention">13. Verileri ne kadar süre saklarız</h2>
+<ul>
+<li>Analitik etkinlikleri: en fazla 14 ay; ardından Firebase tarafından silinir.</li>
+<li>Çökme raporları: 90 gün; ardından Crashlytics tarafından silinir.</li>
+<li>"Beni bilgilendir" istekleri: bildirimi gönderene veya siz silmemizi isteyene kadar; hangisi önce gerçekleşirse.</li>
+<li>Soru geri bildirimi: soruyu incelemek ve düzeltmek için gerektiği kadar ve 2 yıldan uzun olmamak üzere.</li>
+<li>Cihazınızdaki veriler: siz silene veya uygulamayı kaldırana kadar.</li>
+</ul>
+
+<h2 id="rights">14. Haklarınız</h2>
+<p>Yaşadığınız yere bağlı olarak kişisel verilerinize erişmemizi, bunları düzeltmemizi, silmemizi veya dışa aktarmamızı; işlenmesini kısıtlamamızı veya buna itiraz etmemizi ve onayınızı istediğiniz zaman geri çekmenizi isteyebilirsiniz. Uygulamanın hesabı olmadığından <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> adresine yazın ve varsa bir istek için kullandığınız e-postayı ekleyin. Yüklemenize ait analitik verilerini ve çökme raporlarını silmek için uygulamada bunları kapatıp uygulamanın verilerini temizleyin veya uygulamayı yeniden yükleyin; bunları silmemizi de isteyebilirsiniz. 30 gün içinde yanıt veririz.</p>
+<p>Ayrıca bir veri koruma makamına, örneğin Ukrayna Parlamento İnsan Hakları Komiseri'ne veya ülkenizdeki makama şikâyette bulunma hakkınız vardır.</p>
+
+<h2 id="children">15. Çocuklar</h2>
+<p>Uygulama 16 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Bir çocuğun bize e-posta adresi verdiğine inanıyorsanız bizimle iletişime geçin; adresi sileriz.</p>
+
+<h2 id="security">16. Güvenlik</h2>
+<p>Uygulamadan bize ve sağlayıcılarımıza gönderilen veriler aktarım sırasında (HTTPS) şifrelenir. Topladığımız verileri burada açıklananlarla sınırlandırırız. Hiçbir aktarım veya depolama yöntemi tamamen güvenli değildir; ancak verilerinizi korumak için makul önlemler alırız.</p>
+
+<h2 id="changes">17. Bu politikadaki değişiklikler</h2>
+<p>Uygulamanın veri uygulamaları değiştiğinde bu sayfayı günceller ve yukarıdaki yürürlük tarihini değiştiririz. Bir değişiklik önemliyse sizi uygulama içinde de bilgilendiririz.</p>
+
+<h2 id="contact">18. İletişim</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

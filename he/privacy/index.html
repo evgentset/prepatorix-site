@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מדיניות פרטיות · Prepatorix</title>
+<meta name="description" content="כיצד אפליקציית Prepatorix אוספת, משתמשת בנתונים שלך ומגינה עליהם.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/he/" aria-label="דף הבית של Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="שפה: עברית"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>HE</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he" aria-current="page">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>מדיניות פרטיות</h1>
+<p class="meta">תאריך תחילה: 12 בדצמבר 2026</p>
+<!-- i18n-legal-note --><p class="meta">זהו תרגום של מדיניות זו. במקרה של סתירה בין הגרסאות, הגרסה באנגלית, המקושרת <a href="/privacy/">כאן</a>, גוברת.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix היא אפליקציה להכנה למבחנים ולראיונות. מדיניות זו מסבירה אילו נתונים
+אפליקציית Prepatorix ל-Android ("האפליקציה") אוספת, מדוע, מי מקבל אותם ואילו אפשרויות עומדות
+לרשותך. היא חלה על האפליקציה ועל אתר זה. הכללים לשימוש באפליקציה מפורטים ב<a href="/he/terms/">תנאי השימוש</a>
+שלנו.</p>
+
+<h2 id="who">1. מי אנחנו</h2>
+<p>Prepatorix מפותחת ומופעלת על ידי Yevhen Tsot, מפתח עצמאי המתגורר באוקראינה
+("Prepatorix", "אנחנו", "אותנו"). אנחנו האחראים לעיבוד הנתונים האישיים המתוארים כאן.</p>
+<p>יצירת קשר: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. סיכום</h2>
+<ul>
+<li>אין צורך בחשבון. איננו מבקשים את שמך, מספר הטלפון או כתובתך.</li>
+<li>התשובות, התוצאות, ההיסטוריה והסטטיסטיקות שלך נשמרות במכשיר שלך בלבד.</li>
+<li>אנחנו משתמשים ב-Google Firebase Analytics כדי להבין כיצד נעשה שימוש באפליקציה וב-Firebase Crashlytics כדי למצוא תקלות ולתקן אותן. אף אחד מהם אינו מקבל את כתובת הדוא"ל שלך, את התשובות שלך או טקסט כלשהו שהקלדת.</li>
+<li>אנחנו אוספים את כתובת הדוא"ל שלך רק אם ביקשת שנודיע לך על שפה או נושא, ומשתמשים בה רק לצורך הודעה זו.</li>
+<li>איננו מוכרים את הנתונים האישיים שלך.</li>
+</ul>
+
+<h2 id="device">3. נתונים שנשמרים במכשיר שלך בלבד</h2>
+<p>הסשנים, התשובות, התוצאות, הטעויות, ההיסטוריה, הסטטיסטיקות וההגדרות שלך נשמרים באחסון הפרטי של
+האפליקציה במכשיר שלך, כדי שתוכל להמשיך מהמקום שבו הפסקת ולעיין בהתקדמות שלך. איננו מקבלים
+נתונים אלה. הם נמחקים כאשר מסירים את האפליקציה או מוחקים את הנתונים שלה.</p>
+<p>אם גיבוי Android מופעל עבור חשבון Google שלך, Android עשוי לכלול נתונים אלה בגיבוי
+המכשיר שלך. גיבוי זה מנוהל על ידי Google בהתאם להגדרות חשבון Google שלך; אין לנו גישה אליו.</p>
+
+<h2 id="analytics">4. ניתוח שימוש ודוחות תקלות</h2>
+<p>אנחנו משתמשים ב<strong>Google Firebase Analytics</strong>, שירות של Google, כדי להבין אילו תכונות
+נמצאות בשימוש, היכן משתמשים נתקעים ומה כדאי לשפר. האפליקציה שולחת אירועים כגון:</p>
+<ul>
+<li>האפליקציה נפתחה, תהליך ההיכרות הושלם, מסך נצפה;</li>
+<li>סשן התחיל או הושלם, כולל הנושא, המצב, רמת הקושי, מספר השאלות וטווח הציונים
+(לדוגמה "40–49"), אך לעולם לא את התשובות המדויקות שלך;</li>
+<li>פריט Coming soon נצפה, תצוגה מקדימה התחילה או הושלמה, תוצאה שותפה והאפליקציה שנבחרה
+בגיליון השיתוף, העברה לעוזר AI התחילה, שותפה או בוטלה;</li>
+<li>שפה או נושא שהתבקשו (קוד השפה או הנושא בלבד).</li>
+</ul>
+<p>Firebase אוספת גם באופן אוטומטי: מזהה מופע של האפליקציה שנוצר עבור התקנה זו, דגם המכשיר,
+גרסת מערכת ההפעלה, גרסת האפליקציה, שפת המכשיר, מדינה או אזור משוערים (הנגזרים מכתובת ה-IP
+שלך, שאותה Google אינה שומרת כחלק מנתוני הניתוח) וזמן השימוש. השבתנו את איסוף מזהה הפרסום
+על ידי Firebase Analytics.</p>
+<p>Analytics לעולם אינה מקבלת את כתובת הדוא"ל שלך, את ההערה שכתבת בבקשה, את טקסט השאלות או
+התשובות, את הטקסט של דוח משוב או הנחיית AI.</p>
+<p><strong>הבחירה שלך.</strong> במקומות שבהם החוק דורש הסכמה (לדוגמה באזור הכלכלי האירופי,
+בבריטניה ובשווייץ), הניתוח פועל רק לאחר שנתת את הסכמתך. ניתן להשבית את הניתוח בכל עת
+בהגדרות → פרטיות באפליקציה.</p>
+<p>Google מעבדת נתונים אלה בהתאם לתנאיה: ראו
+<a href="https://firebase.google.com/support/privacy">פרטיות ואבטחה ב-Firebase</a> וכן
+<a href="https://policies.google.com/privacy">מדיניות הפרטיות של Google</a>.</p>
+
+<h3 id="crashes">דוחות תקלות</h3>
+<p>אנחנו משתמשים ב<strong>Google Firebase Crashlytics</strong>, שירות של Google, כדי להבין מתי ומדוע
+האפליקציה קורסת או מפסיקה להגיב, כדי שנוכל לתקן אותה. במקרה כזה, האפליקציה שולחת דוח תקלה
+הכולל: את המעקב הטכני אחר השגיאה, גרסת האפליקציה, דגם היצרן של המכשיר, גרסת מערכת ההפעלה,
+הזיכרון והאחסון הזמינים, כיוון המסך, מועד התקלה ומזהה התקנה של Crashlytics שנוצר עבור התקנה זו.
+אם Analytics מופעל, הדוח כולל גם את אירועי הניתוח המפורטים לעיל שהתרחשו זמן קצר לפני התקלה.</p>
+<p>דוחות תקלות לעולם אינם כוללים את כתובת הדוא"ל שלך, את טקסט השאלות או התשובות, את ההערה
+שכתבת בבקשה, את הטקסט של דוח משוב או הנחיית AI.</p>
+<p><strong>הבחירה שלך.</strong> דוחות תקלות נשלחים כדי לשמור על פעילות תקינה של האפליקציה. ניתן
+להשבית אותם בכל עת בהגדרות → פרטיות באפליקציה.</p>
+
+<h2 id="notify">5. בקשות "הודיעו לי"</h2>
+<p>כאשר שפה או נושא עדיין אינם זמינים, ניתן לבקש שנודיע לך כאשר יהיו זמינים. לצורך כך אנו אוספים:</p>
+<ul>
+<li>כתובת הדוא"ל שלך;</li>
+<li>השפה או הנושא שביקשת לגביהם מידע;</li>
+<li>בנושאים, הערה אופציונלית באורך של עד 300 תווים על מה שאתה מתכונן אליו.</li>
+</ul>
+<p>אנחנו משתמשים בכתובת הדוא"ל שלך רק כדי להודיע לך שהשפה או הנושא זמינים. איננו שולחים
+הודעות שיווקיות ואיננו משתפים את כתובת הדוא"ל שלך עם מפרסמים. הבקשה נשמרת במכשיר שלך
+עד שהיא נשלחת לשרת שלנו, המתארח אצל ספקי השירות שלנו (Google Firebase ו-Cloudflare).
+ניתן לבטל בקשה בכל עת באמצעות פנייה אלינו.</p>
+
+<h2 id="feedback">6. משוב על שאלות</h2>
+<p>אם תדווח על בעיה בשאלה, נקבל את מזהה השאלה, את הסיבה שבחרת ואת ההודעה שכתבת. אין לכלול
+מידע אישי בהודעה. אנחנו משתמשים בדוחות אלה רק כדי לתקן ולשפר את התוכן.</p>
+
+<h2 id="ai">7. שליחת טעויות לעוזר AI</h2>
+<p>ניתן לבחור לשלוח את הטעויות שלך לעוזר AI כגון ChatGPT או Claude, או לכל אפליקציה באמצעות
+גיליון השיתוף של Android. לפני שמשהו יוצא מהאפליקציה, אנחנו מציגים לך מה יישלח: הנושא,
+הנושאים המשניים, השאלות, התשובות השגויות שלך, התשובות הנכונות וההסברים. ההנחיה אינה כוללת
+כתובת דוא"ל, חשבון, מכשיר או מזהה Analytics. האפליקציה שתבחר מקבלת תוכן זה ישירות מהמכשיר
+שלך ומטפלת בו בהתאם למדיניות הפרטיות שלה; אנחנו איננו מקבלים אותו.</p>
+
+<h2 id="share">8. שיתוף תוצאה</h2>
+<p>כאשר משתפים תוצאה, האפליקציה יוצרת תמונה עם הנושא, המצב, הציון ומשך הזמן ומעבירה אותה
+לאפליקציה שתבחר. היא אינה כוללת שם, כתובת דוא"ל או תשובות. אנחנו איננו מקבלים את התמונה.</p>
+
+<h2 id="ads">9. פרסום</h2>
+<p>הגרסה החינמית של האפליקציה עשויה להציג מודעות המוצגות על ידי <strong>Google AdMob</strong>.
+במסלולי Premium, ניסיון ובמסלולים בתשלום אחרים לא מוצגות מודעות, ושירות הפרסום אינו מופעל עבורם.</p>
+<p>לצורך הצגה ומדידה של מודעות, AdMob עשויה לאסוף את מזהה הפרסום של המכשיר שלך, כתובת ה-IP,
+מידע על המכשיר והאפליקציה ואינטראקציות עם מודעות. במקומות שבהם החוק דורש הסכמה, אנו משתמשים
+בכלי ההסכמה של Google כדי לבקש את הסכמתך לפני כל בקשת מודעה, וניתן לשנות את בחירתך מאוחר יותר
+בהגדרות → פרטיות. ללא הסכמה יוצגו רק מודעות שאינן מותאמות אישית או מודעות מוגבלות. ניתן לאפס
+או למחוק את מזהה הפרסום בהגדרות Android.</p>
+<p>ראו <a href="https://policies.google.com/technologies/partner-sites">כיצד Google משתמשת במידע
+מאתרים או מאפליקציות המשתמשים בשירותיה</a>.</p>
+
+<h2 id="purchases">10. רכישות</h2>
+<p>מינויים ורכישות מעובדים על ידי <strong>Google Play</strong>. לעולם איננו מקבלים את פרטי הכרטיס
+או התשלום שלך. מ-Google Play אנו מקבלים רק את מה שנדרש כדי לפתוח את המסלול שלך: המוצר, סטטוס
+הרכישה ואסימון רכישה המשמש לאימותה.</p>
+
+<h2 id="legal">11. מדוע אנו רשאים לעבד את הנתונים שלך</h2>
+<ul>
+<li>ניתוח ומודעות מותאמות אישית: הסכמתך כאשר היא נדרשת, ובמקרים אחרים האינטרס הלגיטימי שלנו
+להבין את האפליקציה ולשפר אותה.</li>
+<li>דוחות תקלות: האינטרס הלגיטימי שלנו לשמור על יציבות האפליקציה; ניתן להשבית אותם.</li>
+<li>בקשות "הודיעו לי" ומשוב על שאלות: בקשתך, כדי שנוכל לבצע את מה שביקשת.</li>
+<li>רכישות: כדי לספק את המסלול שרכשת.</li>
+<li>אבטחה וחובות משפטיות: החובות המשפטיות שלנו והאינטרס הלגיטימי שלנו לשמור על בטיחות השירות.</li>
+</ul>
+
+<h2 id="sharing">12. מי מקבל נתונים</h2>
+<p>אנחנו משתפים נתונים רק עם ספקי שירות שעובדים עבורנו: Google (Firebase Analytics,
+Firebase Crashlytics, AdMob, Google Play) ו-Cloudflare (אירוח האתר והשרת שלנו). הם עשויים
+לעבד נתונים בארצות הברית ובמדינות אחרות. כאשר נתונים יוצאים מהאזור הכלכלי האירופי או
+מהממלכה המאוחדת, ספקים אלה מסתמכים על אמצעי הגנה כגון סעיפים חוזיים אחידים של הנציבות
+האירופית. ייתכן שנחשוף נתונים גם אם החוק מחייב זאת. איננו מוכרים נתונים אישיים ואיננו
+משתפים אותם לצורך פרסום התנהגותי חוצה-הקשרים, למעט באמצעות AdMob ובהסכמתך כאשר הסכמה נדרשת.</p>
+
+<h2 id="retention">13. כמה זמן אנו שומרים נתונים</h2>
+<ul>
+<li>אירועי Analytics: עד 14 חודשים, ולאחר מכן נמחקים על ידי Firebase.</li>
+<li>דוחות תקלות: 90 ימים, ולאחר מכן נמחקים על ידי Crashlytics.</li>
+<li>בקשות "הודיעו לי": עד לשליחת ההודעה או עד שתבקש למחוק אותן, לפי המוקדם מביניהם.</li>
+<li>משוב על שאלות: כל עוד נדרש כדי לבדוק ולתקן את השאלה, ולא יותר משנתיים.</li>
+<li>נתונים במכשיר שלך: עד שתמחק אותם או תסיר את האפליקציה.</li>
+</ul>
+
+<h2 id="rights">14. הזכויות שלך</h2>
+<p>בהתאם למקום מגוריך, ניתן לבקש מאיתנו גישה לנתונים האישיים שלך, תיקון, מחיקה או ייצוא שלהם,
+הגבלה או התנגדות לעיבודם, וכן לבטל את הסכמתך בכל עת. מאחר שלאפליקציה אין חשבונות, כתוב אלינו
+בכתובת <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> וציין את כתובת הדוא"ל
+שבה השתמשת לבקשה, אם השתמשת בכתובת כזו. כדי למחוק נתוני Analytics ודוחות תקלות עבור ההתקנה
+שלך, השבת אותם באפליקציה ומחק את נתוני האפליקציה או התקן אותה מחדש; ניתן גם לבקש מאיתנו
+למחוק אותם. נשיב בתוך 30 ימים.</p>
+<p>יש לך גם זכות להגיש תלונה לרשות להגנת מידע, למשל לנציב הפרלמנטרי האוקראיני לזכויות אדם
+או לרשות במדינתך.</p>
+
+<h2 id="children">15. ילדים</h2>
+<p>האפליקציה אינה מיועדת לילדים מתחת לגיל 16, ואיננו אוספים ביודעין נתונים אישיים מהם. אם
+לדעתך ילד מסר לנו כתובת דוא"ל, פנה אלינו ונמחק אותה.</p>
+
+<h2 id="security">16. אבטחה</h2>
+<p>נתונים הנשלחים מהאפליקציה אלינו ואל הספקים שלנו מוצפנים בעת העברתם (HTTPS). אנו מגבילים
+את הנתונים שאנו אוספים למה שמתואר כאן. שום שיטת העברה או אחסון אינה מאובטחת לחלוטין, אך אנו
+נוקטים אמצעים סבירים כדי להגן על הנתונים שלך.</p>
+
+<h2 id="changes">17. שינויים במדיניות זו</h2>
+<p>נעדכן את הדף הזה כאשר נוהלי הנתונים של האפליקציה ישתנו, ונשנה את תאריך התחילה שלעיל. אם
+השינוי משמעותי, נודיע לך עליו גם באפליקציה.</p>
+
+<h2 id="contact">18. יצירת קשר</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

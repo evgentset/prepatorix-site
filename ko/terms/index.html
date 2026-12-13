@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이용약관 · Prepatorix</title>
+<meta name="description" content="Prepatorix 앱을 사용할 때 적용되는 약관입니다.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/ko/terms/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/terms/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/terms/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/terms/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/terms/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/terms/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/terms/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/terms/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/terms/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/terms/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/terms/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/terms/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/terms/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/terms/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/terms/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/terms/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/terms/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/terms/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/terms/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/terms/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/terms/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/terms/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/terms/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/terms/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/terms/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/ko/" aria-label="Prepatorix 홈"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="언어: 한국어"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>KO</span></summary><ul><li><a href="/terms/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/terms/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/terms/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/terms/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/terms/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/terms/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/terms/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/terms/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/terms/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/terms/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/terms/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/terms/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/terms/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/terms/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/terms/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/terms/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/terms/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/terms/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/terms/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/terms/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/terms/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/terms/" hreflang="ko" lang="ko" data-lang="ko" aria-current="page">한국어</a></li><li><a href="/ar/terms/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>이용약관</h1>
+<p class="meta">시행일: 2026년 12월 12일</p>
+<!-- i18n-legal-note --><p class="meta">이 문서는 번역본입니다. 내용이 다를 경우 <a href="/terms/">영문 버전</a>이 우선합니다.</p><!-- /i18n-legal-note -->
+
+<p>본 약관은 Android 및 iOS용 Prepatorix 앱(이하 “앱”)과 이 웹사이트를 사용할 때 적용됩니다. 앱을 설치하거나 사용하면 본 약관에 동의하는 것입니다. 동의하지 않는 경우 앱을 사용하지 마세요.</p>
+
+<h2 id="who">1. 운영 주체</h2>
+<p>Prepatorix는 우크라이나에 기반을 둔 개인 개발자 Yevhen Tsot이 개발하고 운영합니다(이하 “Prepatorix”, “당사”).</p>
+<p>문의: <a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+
+<h2 id="app">2. 앱의 기능</h2>
+<p>Prepatorix는 연습 문제, 해설, 시험, 결과 및 통계를 제공하여 시험과 기술 면접을 준비할 수 있도록 돕습니다. 계정은 필요하지 않으며, 진행 상황은 <a href="/ko/privacy/">개인정보 처리방침</a>에 설명된 대로 기기에 저장됩니다.</p>
+<p>앱을 사용하려면 만 16세 이상이어야 하며, 그렇지 않은 경우 부모 또는 보호자의 허락을 받아야 합니다.</p>
+
+<h2 id="content">3. 학습 콘텐츠</h2>
+<p>당사는 문제, 답변 및 해설을 신중하게 작성하고 검토하며 지속적으로 개선합니다. 그러나 콘텐츠는 학습과 연습만을 위한 것입니다.</p>
+<ul>
+<li>오류가 포함되어 있거나 기술 변화에 따라 최신이 아닐 수 있습니다.</li>
+<li>전문적, 법률 또는 경력 관련 조언이 아닙니다.</li>
+<li>시험, 면접 또는 자격 인증에 합격한다는 보장을 제공하지 않습니다.</li>
+</ul>
+<p>오류를 발견하면 앱의 해당 문제에서 신고해 주세요. 이는 모든 사용자에게 도움이 됩니다.</p>
+<p>앱에 언급된 언어, 프레임워크, 제품 및 자격 인증의 명칭은 각 소유자의 상표입니다. Prepatorix는 이들과 제휴하거나 이들의 보증을 받지 않습니다.</p>
+
+<h2 id="plans">4. 무료 및 유료 요금제</h2>
+<p>앱의 핵심 기능은 무료입니다. 일부 기능, 더 큰 사용 한도 및 추가 콘텐츠는 유료 요금제(Premium)에서 제공됩니다. 각 요금제에 포함되는 내용은 구매 전에 앱에 표시됩니다.</p>
+<ul>
+<li><strong>무료 체험 및 프로모션 이용.</strong> 신규 설치 시 Premium 무료 기간이 제공될 수 있으며, 초기 사용자는 앱에 당시 안내된 창립자 혜택으로 Premium을 받을 수 있습니다. 이 이용 권한은 기기에 앱을 설치한 것과 연결되며, 앱을 다시 설치하거나 새 기기로 변경하면 복원되지 않을 수 있습니다.</li>
+<li><strong>구독</strong>은 선택한 기간에 대해 Google Play(iOS에서는 App Store)를 통해 청구되며, 취소할 때까지 자동 갱신됩니다. Google Play 또는 App Store의 구독 설정에서 언제든지 취소할 수 있습니다. Premium은 결제한 기간이 끝날 때까지 활성 상태로 유지됩니다.</li>
+<li><strong>일회성 구매</strong>인 시즌 패스 등은 구매에 사용한 스토어 계정에 연결되며, 동일한 계정을 사용하는 기기에서 복원할 수 있습니다. 시즌 패스는 구매 시 표시된 기간 동안 Premium을 제공하며 자동 갱신되지 않습니다.</li>
+<li><strong>가격</strong>은 구매를 확인하기 전에 앱과 스토어에 현지 통화로 표시됩니다. 구독 가격이 변경되는 경우 스토어의 규정에 따라 사전에 알림을 받게 됩니다.</li>
+<li><strong>환불</strong>은 Google Play 또는 App Store의 환불 정책에 따라 처리됩니다. 스토어가 허용하는 경우 당사에 문의하시면 도움을 드릴 수 있습니다.</li>
+</ul>
+<p>유럽연합 또는 영국에 거주하는 경우 디지털 콘텐츠 구매 후 14일 이내에 철회할 권리가 있습니다. 콘텐츠 또는 구독을 즉시 시작해 달라고 요청하면 법률이 허용하는 범위에서 이용이 시작되는 즉시 이 권리가 종료된다는 데 동의하는 것입니다. 이는 결함이 있거나 설명과 다른 콘텐츠에 대해 법률상 보장되는 권리에 영향을 주지 않습니다.</p>
+
+<h2 id="ads">5. 광고</h2>
+<p>앱의 무료 버전에는 광고가 표시될 수 있습니다. 유료 요금제, 무료 체험 및 창립자 이용 권한에는 광고가 표시되지 않습니다. 광고의 데이터 사용 방식은 <a href="/ko/privacy/#ads">개인정보 처리방침</a>에 설명되어 있습니다.</p>
+
+<h2 id="use">6. 허용되는 사용</h2>
+<p>앱은 개인적인 학습을 위해 사용할 수 있습니다. 다음 행위는 하지 않기로 동의합니다.</p>
+<ul>
+<li>문제, 답변 또는 해설의 전부 또는 상당 부분을 복사, 추출, 게시, 판매 또는 재배포하는 행위(다른 제품이나 데이터세트를 훈련하거나 구축하는 데 사용하는 행위 포함)</li>
+<li>앱을 디컴파일, 수정 또는 변조하거나 요금제, 사용 한도 또는 구매 제한을 우회하는 행위</li>
+<li>앱 또는 피드백 양식을 사용하여 스팸, 불법 또는 악의적인 콘텐츠를 보내는 행위</li>
+<li>앱, 당사 웹사이트 또는 서버의 운영을 방해하는 행위</li>
+</ul>
+<p>자신의 결과를 사진으로 공유하거나, 논의를 위해 단일 문제를 인용하는 것은 허용됩니다.</p>
+
+<h2 id="ip">7. 소유권</h2>
+<p>앱, 앱의 디자인, Prepatorix 이름과 로고 및 학습 콘텐츠는 당사 또는 당사의 라이선스 제공자에게 귀속됩니다. 본 약관과 앱을 다운로드한 스토어의 규정에 따라, 귀하가 소유하거나 관리하는 기기에서 앱을 사용할 수 있는 개인적이고 비독점적이며 양도할 수 없는 권리를 부여합니다.</p>
+<p>문제에 대한 신고 등 피드백이나 제안을 보내면, 당사에 대한 어떠한 의무도 없이 앱 개선을 위해 이를 사용할 수 있도록 허용하는 것입니다.</p>
+
+<h2 id="third-party">8. 다른 앱 및 서비스</h2>
+<p>앱은 귀하가 선택한 AI assistant 또는 다른 앱으로 문제를 전달할 수 있으며, 기기의 공유 시트를 통해 결과 이미지를 공유할 수 있습니다. 이러한 앱과 서비스는 당사가 운영하지 않으며 각자의 약관이 적용됩니다. AI 답변은 틀릴 수 있으므로, 이에 의존하기 전에 확인하세요.</p>
+<p>구매는 Google Play 또는 App Store의 약관에 따라 처리됩니다.</p>
+
+<h2 id="availability">9. 앱의 변경</h2>
+<p>당사는 앱을 지속적으로 개선하며 기능과 콘텐츠를 추가, 변경 또는 삭제할 수 있습니다. 결제한 요금제의 핵심 유료 기능을 삭제하는 경우, 스토어가 허용하는 범위에서 비례 환불 등 공정한 해결책을 제공합니다. 앱 제공을 중단할 수도 있으며, 중단하는 경우 사전에 알리도록 노력하겠습니다.</p>
+
+<h2 id="liability">10. 당사의 책임</h2>
+<p>앱은 “있는 그대로” 및 “제공 가능한 상태로” 제공됩니다. 법률이 허용하는 범위에서 당사는 간접적 또는 결과적 손실, 시험이나 면접 실패와 같은 기회 손실 또는 기기에 저장된 데이터의 손실에 대해 책임을 지지 않습니다. 당사가 귀하에게 부담하는 총 책임은 청구 전 12개월 동안 앱에 대해 귀하가 지급한 금액으로 제한됩니다.</p>
+<p>고의 또는 중대한 과실에 대한 책임이나 귀하가 거주하는 국가에서 소비자로서 가지는 강행적 권리처럼 법률상 제한할 수 없는 책임은 본 약관의 어떠한 내용으로도 제한되지 않습니다.</p>
+
+<h2 id="termination">11. 약관의 종료</h2>
+<p>스토어 설정에서 먼저 구독을 취소한 후 언제든지 앱을 삭제하여 사용을 중단할 수 있습니다. 앱 또는 앱의 구매를 변조하여 취득한 유료 기능에 대한 접근을 당사가 중지할 수 있습니다.</p>
+
+<h2 id="law">12. 준거법</h2>
+<p>본 약관에는 우크라이나 법률이 적용됩니다. 소비자인 경우 귀하가 거주하는 국가의 강행 법률이 제공하는 보호도 계속 유지되며, 해당 국가의 법원에 청구를 제기할 수 있습니다. 법원에 가기 전에 당사에 문의해 주세요. 대부분의 문제는 신속하게 해결할 수 있습니다.</p>
+
+<h2 id="changes">13. 약관의 변경</h2>
+<p>기능을 추가하거나 법률이 변경되는 경우 등 당사는 본 약관을 업데이트할 수 있습니다. 위의 시행일을 변경하며, 변경 사항이 중대한 경우 앱에서도 알려드립니다. 변경 사항이 시행된 후에도 앱을 계속 사용하면 새로운 약관이 적용됩니다.</p>
+
+<h2 id="contact">14. 문의</h2>
+<p>Prepatorix<br>
+<a href="mailto:support@prepatorix.app">support@prepatorix.app</a></p>
+</main>
+</body>
+</html>

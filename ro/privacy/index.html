@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="ro" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politica de confidențialitate · Prepatorix</title>
+<meta name="description" content="Cum colectează, utilizează și protejează aplicația Prepatorix datele dumneavoastră.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/privacy/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/privacy/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/privacy/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/privacy/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/privacy/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/privacy/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/privacy/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/privacy/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/privacy/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/privacy/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/privacy/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/privacy/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/privacy/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/privacy/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/privacy/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/privacy/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/privacy/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/privacy/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/privacy/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/privacy/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/privacy/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/privacy/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/privacy/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+<main>
+<div class="topbar"><p class="back"><a href="/ro/" aria-label="Pagina principală Prepatorix"><img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="116" height="28"><img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="116" height="28"></a></p><!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Limbă: Română"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>RO</span></summary><ul><li><a href="/privacy/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/privacy/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/privacy/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/privacy/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/privacy/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/privacy/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/privacy/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/privacy/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/privacy/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/privacy/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/privacy/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/privacy/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/privacy/" hreflang="ro" lang="ro" data-lang="ro" aria-current="page">Română</a></li><li><a href="/el/privacy/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/privacy/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/privacy/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/privacy/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/privacy/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/privacy/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/privacy/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/privacy/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/privacy/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/privacy/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher --></div>
+<h1>Politica de confidențialitate</h1>
+<p class="meta">Data intrării în vigoare: 12 decembrie 2026</p>
+<!-- i18n-legal-note --><p class="meta">Aceasta este o traducere; dacă există diferențe, prevalează <a href="/privacy/">versiunea în limba engleză</a>.</p><!-- /i18n-legal-note -->
+
+<p>Prepatorix este o aplicație pentru pregătirea examenelor și interviurilor. Această politică explică ce date colectează aplicația Android Prepatorix (denumită „aplicația”), de ce le colectează, cine le primește și ce opțiuni aveți. Se aplică aplicației și acestui site. Regulile de utilizare a aplicației se găsesc în <a href="/ro/terms/">Termenii de utilizare</a>.</p>
+
+<h2 id="who">1. Cine suntem</h2>
+<p>Prepatorix este dezvoltată și administrată de Yevhen Tsot, dezvoltator individual cu sediul în Ucraina (denumit „Prepatorix”, „noi”). Suntem operatorul datelor cu caracter personal descrise aici.</p>
+<p>Contact: <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+
+<h2 id="summary">2. Rezumat</h2>
+<ul>
+<li>Nu aveți nevoie de un cont. Nu vă solicităm numele, numărul de telefon sau adresa.</li>
+<li>Răspunsurile, rezultatele, istoricul și statisticile dumneavoastră sunt stocate numai pe dispozitiv.</li>
+<li>Folosim Google Firebase Analytics pentru a înțelege cum este utilizată aplicația și Firebase Crashlytics pentru a identifica și remedia blocările. Niciunul dintre aceste servicii nu primește adresa dumneavoastră de e-mail, răspunsurile sau textele introduse de dumneavoastră.</li>
+<li>Colectăm adresa dumneavoastră de e-mail numai dacă ne solicitați să vă anunțăm despre o limbă sau un subiect și o folosim doar pentru această notificare.</li>
+<li>Nu vindem datele dumneavoastră cu caracter personal.</li>
+</ul>
+
+<h2 id="device">3. Date stocate numai pe dispozitiv</h2>
+<p>Sesiunile, răspunsurile, rezultatele, greșelile, istoricul, statisticile și setările dumneavoastră sunt salvate în spațiul privat de stocare al aplicației de pe dispozitiv, astfel încât să puteți continua de unde ați rămas și să vă verificați progresul. Nu primim aceste date. Ele sunt șterse când dezinstalați aplicația sau îi ștergeți datele.</p>
+<p>Dacă backupul Android este activat pentru contul dumneavoastră Google, Android poate include aceste date în backupul dispozitivului. Acest backup este gestionat de Google prin setările contului dumneavoastră Google; nu îl putem accesa.</p>
+
+<h2 id="analytics">4. Analiza utilizării și rapoarte de blocare</h2>
+<p>Folosim <strong>Google Firebase Analytics</strong>, un serviciu Google, pentru a afla ce funcții sunt utilizate, unde întâmpină oamenii dificultăți și ce trebuie îmbunătățit. Aplicația trimite evenimente precum:</p>
+<ul>
+<li>aplicația a fost deschisă, configurarea inițială a fost finalizată, un ecran a fost vizualizat;</li>
+<li>o sesiune a fost începută sau finalizată, împreună cu subiectul, modul, dificultatea, numărul de întrebări și un interval de scor (de exemplu „40–49”), niciodată răspunsurile exacte;</li>
+<li>un element „În curând” a fost vizualizat, o previzualizare a fost începută sau finalizată, un rezultat a fost distribuit și aplicația aleasă din meniul de distribuire, o redirecționare către un AI a fost începută, distribuită sau anulată;</li>
+<li>a fost solicitată o limbă sau un subiect (doar codul limbii sau al subiectului).</li>
+</ul>
+<p>Firebase colectează automat și: un identificator al instanței aplicației generat pentru această instalare, modelul dispozitivului, versiunea sistemului de operare, versiunea aplicației, limba dispozitivului, țara sau regiunea aproximativă (dedusă din adresa dumneavoastră IP, pe care Google nu o stochează ca parte a datelor de analiză) și timpul de utilizare. Am dezactivat colectarea ID-ului de publicitate de către Firebase Analytics.</p>
+<p>Analiza nu primește niciodată adresa dumneavoastră de e-mail, nota scrisă într-o solicitare, textul întrebărilor sau al răspunsurilor, textul unui raport de feedback sau un prompt AI.</p>
+<p><strong>Opțiunea dumneavoastră.</strong> Acolo unde legea impune consimțământul (de exemplu în Spațiul Economic European, Regatul Unit și Elveția), analiza funcționează numai după ce vă exprimați acordul. Puteți dezactiva analiza oricând din Setări → Confidențialitate, în aplicație.</p>
+<p>Google prelucrează aceste date conform propriilor termeni: consultați <a href="https://firebase.google.com/support/privacy">confidențialitatea și securitatea Firebase</a> și <a href="https://policies.google.com/privacy">Politica de confidențialitate Google</a>.</p>
+
+<h3 id="crashes">Rapoarte de blocare</h3>
+<p>Folosim <strong>Google Firebase Crashlytics</strong>, un serviciu Google, pentru a afla când și de ce aplicația se blochează sau nu mai răspunde, astfel încât să o putem remedia. În acest caz, aplicația trimite un raport de blocare care conține: urma tehnică a erorii, versiunea aplicației, modelul și producătorul dispozitivului, versiunea sistemului de operare, memoria și spațiul de stocare disponibile, orientarea ecranului, momentul blocării și un identificator Crashlytics al instalării, generat pentru această instalare. Dacă analiza este activată, raportul include și evenimentele de analiză enumerate mai sus care au avut loc cu puțin timp înainte de blocare.</p>
+<p>Rapoartele de blocare nu conțin niciodată adresa dumneavoastră de e-mail, textul întrebărilor sau al răspunsurilor, nota scrisă într-o solicitare, textul unui raport de feedback sau un prompt AI.</p>
+<p><strong>Opțiunea dumneavoastră.</strong> Rapoartele de blocare sunt trimise pentru a menține aplicația funcțională. Le puteți dezactiva oricând din Setări → Confidențialitate, în aplicație.</p>
+
+<h2 id="notify">5. Solicitări „Anunță-mă”</h2>
+<p>Când o limbă sau un subiect nu este încă disponibil, puteți solicita să fiți anunțat(ă) când devine disponibil. Pentru aceasta colectăm:</p>
+<ul>
+<li>adresa dumneavoastră de e-mail;</li>
+<li>limba sau subiectul despre care ați întrebat;</li>
+<li>pentru subiecte, o notă opțională de cel mult 300 de caractere despre ceea ce pregătiți.</li>
+</ul>
+<p>Folosim adresa dumneavoastră de e-mail numai pentru a vă anunța că limba sau subiectul este disponibil. Nu trimitem mesaje de marketing și nu comunicăm adresa dumneavoastră de e-mail agenților de publicitate. Solicitarea rămâne pe dispozitiv până când este transmisă serverului nostru, găzduit de furnizorii noștri de servicii (Google Firebase și Cloudflare). Puteți retrage o solicitare oricând, scriindu-ne.</p>
+
+<h2 id="feedback">6. Feedback despre întrebări</h2>
+<p>Dacă raportați o problemă la o întrebare, primim identificatorul întrebării, motivul selectat și mesajul scris de dumneavoastră. Vă rugăm să nu includeți informații cu caracter personal în mesaj. Folosim aceste rapoarte numai pentru a remedia și îmbunătăți conținutul.</p>
+
+<h2 id="ai">7. Trimiterea greșelilor către un asistent AI</h2>
+<p>Puteți alege să trimiteți greșelile către un asistent AI precum ChatGPT sau Claude ori către orice aplicație prin meniul de distribuire Android. Înainte ca ceva să părăsească aplicația, vă arătăm ce va fi trimis: subiectul, temele, întrebările, răspunsurile greșite, răspunsurile corecte și explicațiile. Promptul nu conține adresa de e-mail, contul, dispozitivul sau identificatorul de analiză. Aplicația aleasă primește direct acest conținut de pe dispozitivul dumneavoastră și îl gestionează conform propriei politici de confidențialitate; noi nu îl primim.</p>
+
+<h2 id="share">8. Distribuirea unui rezultat</h2>
+<p>Când distribuiți un rezultat, aplicația creează o imagine cu subiectul, modul, scorul și durata și o transmite aplicației alese de dumneavoastră. Imaginea nu conține nume, adresă de e-mail sau răspunsuri. Noi nu primim imaginea.</p>
+
+<h2 id="ads">9. Publicitate</h2>
+<p>Versiunea gratuită a aplicației poate afișa reclame furnizate de <strong>Google AdMob</strong>. Planurile Premium, de încercare și celelalte planuri plătite nu afișează reclame, iar serviciul de publicitate nu este pornit pentru acestea.</p>
+<p>Pentru a afișa și măsura reclamele, AdMob poate colecta ID-ul de publicitate, adresa IP, informații despre dispozitiv și aplicație și interacțiunile cu reclamele. Acolo unde legea impune consimțământul, folosim instrumentul Google pentru consimțământ ca să vă cerem acordul înainte de orice solicitare de reclamă, iar ulterior vă puteți schimba opțiunea din Setări → Confidențialitate. Fără consimțământ, sunt afișate numai reclame nepersonalizate sau limitate. Puteți reseta sau șterge ID-ul de publicitate din setările Android.</p>
+<p>Consultați <a href="https://policies.google.com/technologies/partner-sites">Cum utilizează Google informațiile de pe site-uri sau din aplicații care folosesc serviciile sale</a>.</p>
+
+<h2 id="purchases">10. Achiziții</h2>
+<p>Abonamentele și achizițiile sunt procesate de <strong>Google Play</strong>. Nu primim niciodată datele cardului sau ale plății dumneavoastră. De la Google Play primim doar informațiile necesare pentru deblocarea planului dumneavoastră: produsul, starea achiziției și un token de achiziție folosit pentru verificare.</p>
+
+<h2 id="legal">11. De ce putem prelucra datele dumneavoastră</h2>
+<ul>
+<li>Analiză și reclame personalizate: consimțământul dumneavoastră acolo unde este necesar, iar în celelalte cazuri interesul nostru legitim de a înțelege și îmbunătăți aplicația.</li>
+<li>Rapoarte de blocare: interesul nostru legitim de a menține aplicația stabilă; le puteți dezactiva.</li>
+<li>Solicitări „Anunță-mă” și feedback despre întrebări: solicitarea dumneavoastră, pentru a putea face ceea ce ați cerut.</li>
+<li>Achiziții: pentru a furniza planul cumpărat.</li>
+<li>Securitate și obligații legale: obligațiile noastre legale și interesul legitim de a menține serviciul în siguranță.</li>
+</ul>
+
+<h2 id="sharing">12. Cine primește datele</h2>
+<p>Comunicăm date numai furnizorilor de servicii care lucrează pentru noi: Google (Firebase Analytics, Firebase Crashlytics, AdMob, Google Play) și Cloudflare (găzduirea site-ului și a serverului nostru). Aceștia pot prelucra date în Statele Unite și în alte țări. Atunci când datele părăsesc Spațiul Economic European sau Regatul Unit, acești furnizori se bazează pe garanții precum Clauzele contractuale standard ale Comisiei Europene. De asemenea, putem divulga date dacă legea ne impune acest lucru. Nu vindem date cu caracter personal și nu le comunicăm pentru publicitate comportamentală între contexte, cu excepția comunicării prin AdMob cu consimțământul dumneavoastră acolo unde consimțământul este necesar.</p>
+
+<h2 id="retention">13. Cât timp păstrăm datele</h2>
+<ul>
+<li>Evenimente de analiză: până la 14 luni, apoi sunt șterse de Firebase.</li>
+<li>Rapoarte de blocare: 90 de zile, apoi sunt șterse de Crashlytics.</li>
+<li>Solicitări „Anunță-mă”: până când trimitem notificarea sau ne solicitați să le ștergem, oricare dintre acestea survine prima.</li>
+<li>Feedback despre întrebări: atât timp cât este necesar pentru verificarea și remedierea întrebării, dar nu mai mult de 2 ani.</li>
+<li>Datele de pe dispozitiv: până când le ștergeți sau dezinstalați aplicația.</li>
+</ul>
+
+<h2 id="rights">14. Drepturile dumneavoastră</h2>
+<p>În funcție de locul în care locuiți, ne puteți solicita accesul la datele dumneavoastră cu caracter personal, corectarea, ștergerea sau exportul acestora, restricționarea ori opunerea față de prelucrarea lor și retragerea consimțământului în orice moment. Deoarece aplicația nu are conturi, scrieți la <a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a> și includeți adresa de e-mail folosită pentru o solicitare, dacă este cazul. Pentru a șterge datele de analiză și rapoartele de blocare asociate instalării dumneavoastră, dezactivați-le în aplicație și ștergeți datele aplicației sau reinstalați-o; ne puteți solicita, de asemenea, să le ștergem. Răspundem în termen de 30 de zile.</p>
+<p>De asemenea, aveți dreptul să depuneți o plângere la o autoritate pentru protecția datelor, de exemplu la Comisarul Parlamentului Ucrainei pentru Drepturile Omului sau la autoritatea din țara dumneavoastră.</p>
+
+<h2 id="children">15. Copiii</h2>
+<p>Aplicația nu este destinată copiilor cu vârsta sub 16 ani și nu colectăm cu bună știință date cu caracter personal de la aceștia. Dacă considerați că un copil ne-a furnizat o adresă de e-mail, contactați-ne și o vom șterge.</p>
+
+<h2 id="security">16. Securitate</h2>
+<p>Datele trimise din aplicație către noi și furnizorii noștri sunt criptate în tranzit (HTTPS). Limităm datele pe care le colectăm la cele descrise aici. Nicio metodă de transfer sau stocare nu este perfect sigură, dar luăm măsuri rezonabile pentru a vă proteja datele.</p>
+
+<h2 id="changes">17. Modificări ale acestei politici</h2>
+<p>Vom actualiza această pagină atunci când se modifică practicile privind datele aplicației și vom modifica data intrării în vigoare de mai sus. Dacă o modificare este semnificativă, vă vom informa și în aplicație.</p>
+
+<h2 id="contact">18. Contact</h2>
+<p>Prepatorix<br>
+<a href="mailto:privacy@prepatorix.app">privacy@prepatorix.app</a></p>
+</main>
+</body>
+</html>

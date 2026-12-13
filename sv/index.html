@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="sv" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepatorix · Förberedelser inför prov och intervjuer</title>
+<meta name="description" content="Förbered dig inför tekniska intervjuer och prov med över 30 000 frågor inom 69 ämnesområden. Övnings- och provlägen, kodfrågor, träning på misstag och statistik. Fungerar offline.">
+<meta name="theme-color" content="#5E0081">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepatorix · Förberedelser inför prov och intervjuer">
+<meta property="og:description" content="Över 30 000 frågor inom 69 ämnesområden. Öva, gör prov med tidtagning och lär dig av dina misstag. Fungerar offline.">
+<meta property="og:url" content="https://prepatorix.app/sv/">
+<meta property="og:image" content="https://prepatorix.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepatorix. Förbered dig. Öva. Utvecklas.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepatorix.app/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/landing.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/sv/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path fill="currentColor" d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></symbol>
+  <symbol id="i-restore" viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Prepatorix startsida">
+      <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="124" height="30">
+      <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="124" height="30">
+    </a>
+    <nav class="nav" aria-label="Avsnitt">
+      <a href="#features">Funktioner</a>
+      <a href="#modes">Lägen</a>
+      <a href="#subjects">Ämnen</a>
+      <a href="#faq">Vanliga frågor</a>
+    </nav>
+    <!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Språk: Svenska"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>SV</span></summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">Français</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv" aria-current="page">Svenska</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher -->
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">Hämta appen</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Förberedelser inför prov och intervjuer</span>
+      <h1>Gå in i intervjun <span class="gradient-text">väl förberedd.</span></h1>
+      <p class="lead">Prepatorix förvandlar över 30 000 noggrant skrivna frågor till korta, fokuserade övningar. Träna med omedelbara förklaringar, öva under provliknande förhållanden och gör varje misstag till nästa lektion.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Hämta på Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, kommer snart"><span class="store-soon-name">App Store</span><span class="store-soon-label">Kommer snart</span></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>30 000+</strong><span>frågor</span></div>
+        <div class="stat"><strong>69</strong><span>ämnen</span></div>
+        <div class="stat"><strong>23</strong><span>innehållsspråk</span></div>
+        <div class="stat"><strong>100 %</strong><span>offline</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+          <div class="appbar"><span class="title">Kotlin</span><span class="chip">Öva</span></div>
+          <div class="progress"><i></i></div>
+          <div class="q">
+            <div class="meta">Fråga 8 av 20 · Samlingar</div>
+            <h4>Vad skriver den här koden ut?</h4>
+            <div class="code">val list = listOf(1, 2, 3)
+val result = list
+    .map { it * 2 }
+    .filter { it &gt; 2 }
+println(result)</div>
+            <div class="opt"><b>A</b>[2, 4, 6]</div>
+            <div class="opt correct"><b>B</b>[4, 6]<span class="tag">✓ Rätt</span></div>
+            <div class="opt"><b>C</b>[1, 2, 3]</div>
+            <div class="opt"><b>D</b>Kompileringsfel</div>
+          </div>
+          <div class="explain"><strong>Varför:</strong> map dubblar varje värde till [2, 4, 6], sedan behåller filter värden större än 2.</div>
+          <div class="screen-cta">Nästa fråga</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Funktioner</span>
+      <h2>Allt du behöver för att förbereda dig, utan något som stör</h2>
+      <p class="lead">Skapad för de minuter du faktiskt har: på väg till jobbet, mellan möten eller kvällen före intervjun.</p>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-school"/></svg></div>
+        <h3>Lär dig medan du övar</h3>
+        <p>I övningsläget kontrolleras varje svar direkt, med en förklaring till varför det är rätt eller fel.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-timer"/></svg></div>
+        <h3>Riktiga provförhållanden</h3>
+        <p>Provläget lägger till en timer och döljer återkopplingen tills du är klar, så att resultatet speglar vad du verkligen kan.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>Frågor med riktig kod</h3>
+        <p>Läs kodsnutten, förutsäg resultatet och hitta felet. Koden behåller sin formatering och radbryts aldrig, inte ens på en liten skärm.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-replay"/></svg></div>
+        <h3>Gör misstagen till träning</h3>
+        <p>Varje felaktigt svar sparas. Träna om exakt de frågorna tills de sitter, efter ämne eller tema.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-restore"/></svg></div>
+        <h3>Fortsätt där du slutade</h3>
+        <p>Stäng appen mitt i en session, även mitt i ett prov. Dina svar och timern sparas, och du fortsätter exakt där du slutade.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>Följ dina framsteg</h3>
+        <p>Historik över alla sessioner, genomgång av svar, träffsäkerhet per ämne och studietid. Se var du står innan det riktiga provet.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-offline"/></svg></div>
+        <h3>Fungerar helt offline</h3>
+        <p>Ladda ner ett ämne en gång så finns frågorna på din telefon. Ingen anslutning, inget konto, ingen väntan.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-ai"/></svg></div>
+        <h3>Fördjupa dig med AI</h3>
+        <p>Skicka dina misstag till ChatGPT, Claude eller en annan assistent med en färdig prompt: förklarade koncept och nya övningar.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Två sätt att förbereda dig</span>
+      <h2>Lär dig först. Visa sedan vad du kan.</h2>
+    </div>
+    <div class="modes">
+      <div class="mode">
+        <span class="chip">Öva</span>
+        <h3>Övningsläge</h3>
+        <p>För inlärning. Välj ämne, svårighetsgrad och teman och få återkoppling direkt när du svarar.</p>
+        <ul>
+          <li>Omedelbart resultat efter varje fråga</li>
+          <li>Förklaringar till varje svar</li>
+          <li>Välj teman och svårighetsgrad</li>
+          <li>Envals- och flervalsfrågor</li>
+        </ul>
+      </div>
+      <div class="mode exam">
+        <span class="chip">Prov</span>
+        <h3>Provläge</h3>
+        <p>För att testa dig själv. Ett tidsbegränsat försök utan ledtrådar, precis som ett riktigt prov eller en screeningintervju.</p>
+        <ul>
+          <li>Timer som fortsätter även när appen stängs</li>
+          <li>Återkoppling först när du är klar</li>
+          <li>Hoppa mellan frågor med navigeringen</li>
+          <li>Fullständig svarsgenomgång på resultatskärmen</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">I appen</span>
+      <h2 id="showcase-title">Tydlig, lugn och fokuserad på frågan</h2>
+    </div>
+    <div class="showcase-grid">
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">System Design</span><span class="chip">⏱ 18:42</span></div>
+            <div class="progress"><i style="width:30%"></i></div>
+            <div class="q">
+              <div class="meta">Fråga 12 av 40 · Välj alla som stämmer</div>
+              <h4>Vilka tekniker minskar läslatensen för en populär produktsida?</h4>
+              <div class="opt sel"><b>✓</b>Cachelagra den renderade sidan på CDN:et</div>
+              <div class="opt sel"><b>✓</b>Lägg till en läsreplik för katalogen</div>
+              <div class="opt"><b></b>Öka storleken på skrivbatchen</div>
+              <div class="opt sel"><b>✓</b>Behåll populära objekt i en minnescache</div>
+            </div>
+            <div class="screen-cta">Nästa</div>
+          </div>
+        </div>
+        <figcaption>Provläge<span>En timer, en frågenavigering och inga ledtrådar förrän du är klar.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Resultat</span><span class="chip">Prov</span></div>
+            <div class="score-ring"><div><span><strong>86 %</strong>Resultat</span></div></div>
+            <p style="text-align:center;font:700 15px/1.3 var(--display);margin-bottom:14px">Python · 40 frågor</p>
+            <div class="tiles">
+              <div class="tile"><strong>34 / 40</strong><span>Rätt</span></div>
+              <div class="tile"><strong>24:10</strong><span>Tid</span></div>
+              <div class="tile"><strong>89 %</strong><span>Träffsäkerhet</span></div>
+              <div class="tile"><strong>6</strong><span>Att träna om</span></div>
+            </div>
+            <div class="screen-cta">Gå igenom svaren</div>
+          </div>
+        </div>
+        <figcaption>Resultat och genomgång<span>Se varje svar, det rätta svaret och varför.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Statistik</span></div>
+            <div class="tiles">
+              <div class="tile"><strong>48</strong><span>Sessioner</span></div>
+              <div class="tile"><strong>81 %</strong><span>Genomsnittligt resultat</span></div>
+            </div>
+            <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:94%"></i></div>
+            <div class="rowlist">
+              <div>Kotlin<em>92 %</em></div>
+              <div>Android<em>84 %</em></div>
+              <div>Algoritmer<em>71 %</em></div>
+              <div>System Design<em>66 %</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Statistik<span>Träffsäkerhet per ämne, studietid och din utveckling.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">69 ämnen</span>
+      <h2>Från ditt första programmeringsspråk till systemdesign</h2>
+      <p class="lead">Varje ämne är indelat i teman och junior-, middle- och seniornivåer, med frågor i samma stil som riktiga intervjuare använder: scenarier, avvägningar, felsökning och klassiker.</p>
+    </div>
+    <div class="subject-groups">
+      <div class="card">
+        <h3>Programmeringsspråk</h3>
+        <div class="chips"><span>Java</span><span>Kotlin</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>C#</span><span>Go</span><span>Rust</span><span>Swift</span><span>PHP</span><span>Ruby</span><span>Scala</span><span>Dart</span><span>Elixir</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="card">
+        <h3>Mobilutveckling</h3>
+        <div class="chips"><span>Android</span><span>iOS</span><span>Flutter</span><span>React Native</span><span>Kotlin Multiplatform</span></div>
+      </div>
+      <div class="card">
+        <h3>Webb och backend</h3>
+        <div class="chips"><span>HTML &amp; CSS</span><span>React</span><span>Angular</span><span>Vue</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Spring</span><span>.NET</span><span>API-design</span><span>Webbprestanda</span></div>
+      </div>
+      <div class="card">
+        <h3>Datavetenskap och arkitektur</h3>
+        <div class="chips"><span>Algoritmer</span><span>OOP och designmönster</span><span>System Design</span><span>Mikrotjänster</span><span>Nätverk</span><span>Operativsystem</span><span>Applikationssäkerhet</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h3>Data och AI</h3>
+        <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>Dataanalys</span><span>Datavetenskap</span><span>Datateknik</span><span>Apache Spark</span><span>Maskininlärning</span><span>Djupinlärning</span><span>LLM:er</span></div>
+      </div>
+      <div class="card">
+        <h3>DevOps och moln</h3>
+        <div class="chips"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span><span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>Kvalitet, produkt och design</h3>
+        <div class="chips"><span>QA och testning</span><span>Testautomatisering</span><span>Agilt och Scrum</span><span>Produktledning</span><span>Verksamhetsanalys</span><span>UX-design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Så fungerar det</span>
+      <h2 id="how-title">Redo på under en minut</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Välj dina ämnen</h3><p>Välj vad provet eller intervjun omfattar. Lägg till fler när som helst.</p></div>
+      <div class="step"><h3>Öva eller gör ett prov</h3><p>Ange antal frågor, svårighetsgrad och teman, eller använd dina sparade standardval.</p></div>
+      <div class="step"><h3>Gå igenom och träna om</h3><p>Gå igenom dina svar och träna sedan på misstagen tills resultatet stiger.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lang-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Språk</span>
+      <h2 id="lang-title">Förbered dig på ditt språk</h2>
+    </div>
+    <div class="langs">
+      <div class="lang-card">
+        <strong class="gradient-text">23</strong>
+        <p>språk för appen och innehållet. Alla frågor, svar och förklaringar finns tillgängliga på vart och ett av dem, och appen följer automatiskt språket på din enhet.</p>
+        <div class="chips"><span>English</span><span>Español</span><span>Français</span><span>Português</span><span>Русский</span><span>Deutsch</span><span>日本語</span><span>Türkçe</span><span>Italiano</span><span>Polski</span><span>Українська</span><span>Nederlands</span><span>Română</span><span>Ελληνικά</span><span>Čeština</span><span>Slovenčina</span><span>Svenska</span><span>Magyar</span><span>עברית</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span><span>한국어</span><span>العربية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Vanliga frågor</span>
+      <h2>Frågor och svar</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Är Prepatorix gratis?</summary>
+        <p>Ja. Alla ämnen, övnings- och provlägen, förklaringar och svarsgenomgångar är gratis, utan daglig gräns. Ett Premium-abonnemang kommer för dig som vill förbereda dig snabbare: ett beredskapsresultat för varje ämne med dina svagaste teman, genomgång av misstag från alla dina sessioner med repetition över tid samt en studieplan för din AI-assistent.</p>
+      </details>
+      <details>
+        <summary>Behöver jag ett konto eller en internetanslutning?</summary>
+        <p>Nej, inget konto och ingen registrering krävs. Du behöver bara en anslutning för att ladda ner ett ämne. Därefter lagras frågorna på din telefon, så appen fungerar på flyget eller tunnelbanan.</p>
+      </details>
+      <details>
+        <summary>Vad händer om jag stänger appen mitt i ett prov?</summary>
+        <p>Ingenting går förlorat. Dina svar och timern sparas kontinuerligt, och sessionen öppnas exakt där du slutade.</p>
+      </details>
+      <details>
+        <summary>Vem skriver frågorna?</summary>
+        <p>Frågorna är skrivna för intervjuförberedelser och granskas för att säkerställa att de är korrekta. Varje fråga har en förklaring. Om något verkar fel kan du rapportera det direkt från frågan, så rättar vi det.</p>
+      </details>
+      <details>
+        <summary>Finns det en iPhone-version?</summary>
+        <p>iOS-appen är på väg. Prepatorix finns tillgängligt för Android redan idag.</p>
+      </details>
+      <details>
+        <summary>Vilka data samlar appen in?</summary>
+        <p>Dina svar och framsteg stannar på din enhet. Vi använder anonym användningsstatistik för att förbättra appen. Läs mer i vår <a href="/sv/privacy/">integritetspolicy</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <img class="mark" src="/assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
+      <h2 id="cta-title">Din nästa intervju börjar här</h2>
+      <p>Ladda ner Prepatorix och besvara din första fråga på under en minut.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Hämta på Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, kommer snart"><span class="store-soon-name">App Store</span><span class="store-soon-label">Kommer snart</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="99" height="24">
+    <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="99" height="24">
+    <span>© 2026 Prepatorix</span>
+    <nav aria-label="Sidfot">
+      <a href="/sv/privacy/">Integritetspolicy</a>
+      <a href="/sv/terms/">Användarvillkor</a>
+      <a href="mailto:hello@prepatorix.app">Kontakt</a>
+      <a href="https://play.google.com/store/apps/details?id=app.prepatorix">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
+</body>
+</html>

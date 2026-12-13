@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prepatorix · Préparation aux examens et aux entretiens</title>
+<meta name="description" content="Préparez vos entretiens techniques et vos examens avec plus de 30 000 questions réparties sur 69 sujets. Modes Entraînement et Examen, questions de code, entraînement ciblé sur les erreurs et statistiques. Fonctionne hors ligne.">
+<meta name="theme-color" content="#5E0081">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prepatorix · Préparation aux examens et aux entretiens">
+<meta property="og:description" content="Plus de 30 000 questions réparties sur 69 sujets. Entraînez-vous, passez des examens chronométrés et apprenez de vos erreurs. Fonctionne hors ligne.">
+<meta property="og:url" content="https://prepatorix.app/fr/">
+<meta property="og:image" content="https://prepatorix.app/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Prepatorix. Préparez-vous. Entraînez-vous. Progressez.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://prepatorix.app/assets/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/landing.css">
+<!-- i18n-head -->
+<link rel="canonical" href="https://prepatorix.app/fr/">
+<link rel="alternate" hreflang="en" href="https://prepatorix.app/">
+<link rel="alternate" hreflang="es" href="https://prepatorix.app/es/">
+<link rel="alternate" hreflang="fr" href="https://prepatorix.app/fr/">
+<link rel="alternate" hreflang="pt" href="https://prepatorix.app/pt/">
+<link rel="alternate" hreflang="ru" href="https://prepatorix.app/ru/">
+<link rel="alternate" hreflang="de" href="https://prepatorix.app/de/">
+<link rel="alternate" hreflang="ja" href="https://prepatorix.app/ja/">
+<link rel="alternate" hreflang="tr" href="https://prepatorix.app/tr/">
+<link rel="alternate" hreflang="it" href="https://prepatorix.app/it/">
+<link rel="alternate" hreflang="pl" href="https://prepatorix.app/pl/">
+<link rel="alternate" hreflang="uk" href="https://prepatorix.app/uk/">
+<link rel="alternate" hreflang="nl" href="https://prepatorix.app/nl/">
+<link rel="alternate" hreflang="ro" href="https://prepatorix.app/ro/">
+<link rel="alternate" hreflang="el" href="https://prepatorix.app/el/">
+<link rel="alternate" hreflang="cs" href="https://prepatorix.app/cs/">
+<link rel="alternate" hreflang="sk" href="https://prepatorix.app/sk/">
+<link rel="alternate" hreflang="sv" href="https://prepatorix.app/sv/">
+<link rel="alternate" hreflang="hu" href="https://prepatorix.app/hu/">
+<link rel="alternate" hreflang="he" href="https://prepatorix.app/he/">
+<link rel="alternate" hreflang="id" href="https://prepatorix.app/id/">
+<link rel="alternate" hreflang="vi" href="https://prepatorix.app/vi/">
+<link rel="alternate" hreflang="ko" href="https://prepatorix.app/ko/">
+<link rel="alternate" hreflang="ar" href="https://prepatorix.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://prepatorix.app/">
+<script>
+(function () {
+  var codes = ["en", "es", "fr", "pt", "ru", "de", "ja", "tr", "it", "pl", "uk", "nl", "ro", "el", "cs", "sk", "sv", "hu", "he", "id", "vi", "ko", "ar"], key = "prepatorix-lang", alias = { "in": "id", "iw": "he", "nb": "sv" };
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[data-lang]");
+    if (link) { try { localStorage.setItem(key, link.getAttribute("data-lang")); } catch (e) {} }
+  });
+  if (location.pathname !== "/") return;
+  var go = function (code) { if (code !== "en") location.replace("/" + code + "/" + location.hash); };
+  var saved = null;
+  try { saved = localStorage.getItem(key); } catch (e) {}
+  if (saved) { if (codes.indexOf(saved) >= 0) go(saved); return; }
+  var preferred = navigator.languages || [navigator.language || ""];
+  for (var i = 0; i < preferred.length; i++) {
+    var code = (preferred[i] || "").toLowerCase().split("-")[0];
+    code = alias[code] || code;
+    if (codes.indexOf(code) >= 0) { go(code); return; }
+  }
+})();
+</script>
+<!-- /i18n-head -->
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-school" viewBox="0 0 24 24"><path fill="currentColor" d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z"/></symbol>
+  <symbol id="i-timer" viewBox="0 0 24 24"><path fill="currentColor" d="M15 1H9v2h6V1zm-4 13h2V8h-2v6zm8.03-6.61 1.42-1.42c-.43-.51-.9-.99-1.41-1.41l-1.42 1.42A8.96 8.96 0 0 0 12 4c-4.97 0-9 4.03-9 9s4.02 9 9 9 9-4.03 9-9c0-2.12-.74-4.07-1.97-5.61zM12 20c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="currentColor" d="M9.4 16.6 4.8 12l4.6-4.6L8 6l-6 6 6 6 1.4-1.4zm5.2 0 4.6-4.6-4.6-4.6L16 6l6 6-6 6-1.4-1.4z"/></symbol>
+  <symbol id="i-replay" viewBox="0 0 24 24"><path fill="currentColor" d="M12 5V1L7 6l5 5V7c3.31 0 6 2.69 6 6s-2.69 6-6 6-6-2.69-6-6H4c0 4.42 3.58 8 8 8s8-3.58 8-8-3.58-8-8-8z"/></symbol>
+  <symbol id="i-restore" viewBox="0 0 24 24"><path fill="currentColor" d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.95 8.95 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path fill="currentColor" d="M5 9.2h3V19H5zM10.6 5h2.8v14h-2.8zm5.6 8H19v6h-2.8z"/></symbol>
+  <symbol id="i-offline" viewBox="0 0 24 24"><path fill="currentColor" d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><path fill="currentColor" d="m19 9 1.25-2.75L23 5l-2.75-1.25L19 1l-1.25 2.75L15 5l2.75 1.25L19 9zm-7.5.5L9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5zM19 15l-1.25 2.75L15 19l2.75 1.25L19 23l1.25-2.75L23 19l-2.75-1.25L19 15z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Accueil de Prepatorix">
+      <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="124" height="30">
+      <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="124" height="30">
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#features">Fonctionnalités</a>
+      <a href="#modes">Modes</a>
+      <a href="#subjects">Sujets</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <!-- i18n-switcher --><details class="lang-switch"><summary aria-label="Langue: Français"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.2 8.2 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.7 14.7 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.2 8.2 0 0 1 0 4h-3.38z"/></svg><span>FR</span></summary><ul><li><a href="/" hreflang="en" lang="en" data-lang="en">English</a></li><li><a href="/es/" hreflang="es" lang="es" data-lang="es">Español</a></li><li><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr" aria-current="page">Français</a></li><li><a href="/pt/" hreflang="pt" lang="pt" data-lang="pt">Português</a></li><li><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">Русский</a></li><li><a href="/de/" hreflang="de" lang="de" data-lang="de">Deutsch</a></li><li><a href="/ja/" hreflang="ja" lang="ja" data-lang="ja">日本語</a></li><li><a href="/tr/" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a></li><li><a href="/it/" hreflang="it" lang="it" data-lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl" data-lang="pl">Polski</a></li><li><a href="/uk/" hreflang="uk" lang="uk" data-lang="uk">Українська</a></li><li><a href="/nl/" hreflang="nl" lang="nl" data-lang="nl">Nederlands</a></li><li><a href="/ro/" hreflang="ro" lang="ro" data-lang="ro">Română</a></li><li><a href="/el/" hreflang="el" lang="el" data-lang="el">Ελληνικά</a></li><li><a href="/cs/" hreflang="cs" lang="cs" data-lang="cs">Čeština</a></li><li><a href="/sk/" hreflang="sk" lang="sk" data-lang="sk">Slovenčina</a></li><li><a href="/sv/" hreflang="sv" lang="sv" data-lang="sv">Svenska</a></li><li><a href="/hu/" hreflang="hu" lang="hu" data-lang="hu">Magyar</a></li><li><a href="/he/" hreflang="he" lang="he" data-lang="he">עברית</a></li><li><a href="/id/" hreflang="id" lang="id" data-lang="id">Bahasa Indonesia</a></li><li><a href="/vi/" hreflang="vi" lang="vi" data-lang="vi">Tiếng Việt</a></li><li><a href="/ko/" hreflang="ko" lang="ko" data-lang="ko">한국어</a></li><li><a href="/ar/" hreflang="ar" lang="ar" data-lang="ar">العربية</a></li></ul></details><!-- /i18n-switcher -->
+    <a class="btn btn-primary header-cta" id="get-app" href="#download">Télécharger l’app</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Préparation aux examens et aux entretiens</span>
+      <h1>Entrez en entretien <span class="gradient-text">déjà préparé.</span></h1>
+      <p class="lead">Prepatorix transforme plus de 30 000 questions soigneusement rédigées en séances d’entraînement courtes et ciblées. Entraînez-vous avec des explications instantanées, répétez dans les conditions de l’examen et transformez chaque erreur en prochaine leçon.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Disponible sur Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, bientôt disponible"><span class="store-soon-name">App Store</span><span class="store-soon-label">Bientôt disponible</span></span>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>30 000+</strong><span>questions</span></div>
+        <div class="stat"><strong>69</strong><span>sujets</span></div>
+        <div class="stat"><strong>23</strong><span>langues de contenu</span></div>
+        <div class="stat"><strong>100 %</strong><span>hors ligne</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+          <div class="appbar"><span class="title">Kotlin</span><span class="chip">Entraînement</span></div>
+          <div class="progress"><i></i></div>
+          <div class="q">
+            <div class="meta">Question 8 sur 20 · Collections</div>
+            <h4>Que va afficher ce code&nbsp;?</h4>
+            <div class="code">val list = listOf(1, 2, 3)
+val result = list
+    .map { it * 2 }
+    .filter { it &gt; 2 }
+println(result)</div>
+            <div class="opt"><b>A</b>[2, 4, 6]</div>
+            <div class="opt correct"><b>B</b>[4, 6]<span class="tag">✓ Correct</span></div>
+            <div class="opt"><b>C</b>[1, 2, 3]</div>
+            <div class="opt"><b>D</b>Erreur de compilation</div>
+          </div>
+          <div class="explain"><strong>Pourquoi&nbsp;:</strong> map double chaque élément pour obtenir [2, 4, 6], puis filter conserve les valeurs supérieures à 2.</div>
+          <div class="screen-cta">Question suivante</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Fonctionnalités</span>
+      <h2>Tout ce qu’il vous faut pour vous préparer, sans rien qui vous distraie</h2>
+      <p class="lead">Conçu pour les quelques minutes dont vous disposez vraiment&nbsp;: dans les transports, entre deux réunions, la veille de l’entretien.</p>
+    </div>
+    <div class="features">
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-school"/></svg></div>
+        <h3>Apprenez au fil des questions</h3>
+        <p>En mode Entraînement, chaque réponse est vérifiée instantanément et accompagnée d’une explication.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-timer"/></svg></div>
+        <h3>Les conditions réelles de l’examen</h3>
+        <p>Le mode Examen ajoute un chronomètre et masque les corrections jusqu’à la fin, pour que votre score reflète réellement vos connaissances.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>De vraies questions de code</h3>
+        <p>Lisez l’extrait, prédisez le résultat, repérez le bug. Le code conserve sa mise en forme et ne passe jamais à la ligne, même sur un petit écran.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-replay"/></svg></div>
+        <h3>Transformez vos erreurs en entraînement</h3>
+        <p>Chaque mauvaise réponse est enregistrée. Retravaillez précisément ces questions jusqu’à les maîtriser, par sujet ou par thème.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-restore"/></svg></div>
+        <h3>Reprenez là où vous vous êtes arrêté</h3>
+        <p>Fermez l’app en pleine session, même pendant un examen. Vos réponses et le chronomètre sont sauvegardés, et vous reprenez exactement là où vous vous étiez arrêté.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></div>
+        <h3>Suivez votre progression</h3>
+        <p>Historique de chaque session, revue des réponses, précision par sujet et temps d’étude. Sachez où vous en êtes avant le jour J.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-offline"/></svg></div>
+        <h3>Fonctionne entièrement hors ligne</h3>
+        <p>Téléchargez un sujet une seule fois et retrouvez ses questions sur votre téléphone. Pas de connexion, pas de compte, pas d’attente.</p>
+      </article>
+      <article class="card">
+        <div class="icon"><svg aria-hidden="true"><use href="#i-ai"/></svg></div>
+        <h3>Allez plus loin avec l’IA</h3>
+        <p>Envoyez vos erreurs à ChatGPT, Claude ou un autre assistant avec un prompt prêt à l’emploi&nbsp;: concepts expliqués et nouveaux exercices.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="modes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Deux façons de vous préparer</span>
+      <h2>Apprenez d’abord. Puis vérifiez vos acquis.</h2>
+    </div>
+    <div class="modes">
+      <div class="mode">
+        <span class="chip">Entraînement</span>
+        <h3>Mode Entraînement</h3>
+        <p>Pour apprendre. Choisissez un sujet, un niveau de difficulté et des thèmes, puis obtenez une correction dès que vous répondez.</p>
+        <ul>
+          <li>Résultat instantané après chaque question</li>
+          <li>Explications pour chaque réponse</li>
+          <li>Choix des thèmes et de la difficulté</li>
+          <li>Questions à choix unique ou multiple</li>
+        </ul>
+      </div>
+      <div class="mode exam">
+        <span class="chip">Examen</span>
+        <h3>Mode Examen</h3>
+        <p>Pour vous évaluer. Une session chronométrée sans indice, comme lors d’un vrai test ou d’une phase de sélection.</p>
+        <ul>
+          <li>Chronomètre conservé même si vous fermez l’app</li>
+          <li>Correction uniquement après la fin</li>
+          <li>Navigation entre les questions</li>
+          <li>Revue complète des réponses à l’écran de résultat</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="showcase" aria-labelledby="showcase-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Dans l’app</span>
+      <h2 id="showcase-title">Clair, serein et centré sur la question</h2>
+    </div>
+    <div class="showcase-grid">
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">System Design</span><span class="chip">⏱ 18:42</span></div>
+            <div class="progress"><i style="width:30%"></i></div>
+            <div class="q">
+              <div class="meta">Question 12 sur 40 · Sélectionnez toutes les réponses pertinentes</div>
+              <h4>Quelles techniques réduisent la latence de lecture d’une page produit très consultée&nbsp;?</h4>
+              <div class="opt sel"><b>✓</b>Mettre la page rendue en cache sur le CDN</div>
+              <div class="opt sel"><b>✓</b>Ajouter une réplica de lecture pour le catalogue</div>
+              <div class="opt"><b></b>Augmenter la taille des lots d’écriture</div>
+              <div class="opt sel"><b>✓</b>Conserver les éléments très consultés dans un cache en mémoire</div>
+            </div>
+            <div class="screen-cta">Suivant</div>
+          </div>
+        </div>
+        <figcaption>Mode Examen<span>Un chronomètre, un navigateur de questions et aucun indice jusqu’à la fin.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Résultat</span><span class="chip">Examen</span></div>
+            <div class="score-ring"><div><span><strong>86 %</strong>Score</span></div></div>
+            <p style="text-align:center;font:700 15px/1.3 var(--display);margin-bottom:14px">Python · 40 questions</p>
+            <div class="tiles">
+              <div class="tile"><strong>34 / 40</strong><span>Correctes</span></div>
+              <div class="tile"><strong>24:10</strong><span>Durée</span></div>
+              <div class="tile"><strong>89 %</strong><span>Précision des réponses</span></div>
+              <div class="tile"><strong>6</strong><span>À retravailler</span></div>
+            </div>
+            <div class="screen-cta">Revoir les réponses</div>
+          </div>
+        </div>
+        <figcaption>Résultats et revue<span>Consultez chaque réponse, la bonne réponse et son explication.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="statusbar"><span>9:41</span><span>5G ▮▮▮</span></div>
+            <div class="appbar"><span class="title">Statistiques</span></div>
+            <div class="tiles">
+              <div class="tile"><strong>48</strong><span>Sessions</span></div>
+              <div class="tile"><strong>81 %</strong><span>Score moyen</span></div>
+            </div>
+            <div class="bars"><i style="height:45%"></i><i style="height:60%"></i><i style="height:52%"></i><i style="height:74%"></i><i style="height:68%"></i><i style="height:88%"></i><i style="height:94%"></i></div>
+            <div class="rowlist">
+              <div>Kotlin<em>92 %</em></div>
+              <div>Android<em>84 %</em></div>
+              <div>Algorithmes<em>71 %</em></div>
+              <div>System Design<em>66 %</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Statistiques<span>Précision par sujet, temps d’étude et évolution de vos résultats.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="subjects">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">69 sujets</span>
+      <h2>De votre premier langage au System Design</h2>
+      <p class="lead">Chaque sujet est divisé en thèmes et en niveaux junior, confirmé et senior, avec des questions inspirées de celles posées par les vrais recruteurs&nbsp;: scénarios, compromis, débogage et grands classiques.</p>
+    </div>
+    <div class="subject-groups">
+      <div class="card">
+        <h3>Langages de programmation</h3>
+        <div class="chips"><span>Java</span><span>Kotlin</span><span>Python</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>C#</span><span>Go</span><span>Rust</span><span>Swift</span><span>PHP</span><span>Ruby</span><span>Scala</span><span>Dart</span><span>Elixir</span><span>R</span><span>Bash</span></div>
+      </div>
+      <div class="card">
+        <h3>Mobile</h3>
+        <div class="chips"><span>Android</span><span>iOS</span><span>Flutter</span><span>React Native</span><span>Kotlin Multiplatform</span></div>
+      </div>
+      <div class="card">
+        <h3>Web et backend</h3>
+        <div class="chips"><span>HTML &amp; CSS</span><span>React</span><span>Angular</span><span>Vue</span><span>Node.js</span><span>Next.js</span><span>Django</span><span>Spring</span><span>.NET</span><span>API Design</span><span>Performances web</span></div>
+      </div>
+      <div class="card">
+        <h3>Informatique et architecture</h3>
+        <div class="chips"><span>Algorithmes</span><span>Programmation orientée objet et Design Patterns</span><span>System Design</span><span>Microservices</span><span>Réseaux</span><span>Systèmes d’exploitation</span><span>Sécurité applicative</span><span>Git</span></div>
+      </div>
+      <div class="card">
+        <h3>Données et IA</h3>
+        <div class="chips"><span>SQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Kafka</span><span>Analyse de données</span><span>Data Science</span><span>Ingénierie des données</span><span>Apache Spark</span><span>Machine Learning</span><span>Deep Learning</span><span>LLM</span></div>
+      </div>
+      <div class="card">
+        <h3>DevOps et cloud</h3>
+        <div class="chips"><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span><span>AWS</span><span>Azure</span><span>Google Cloud</span><span>Linux</span></div>
+      </div>
+      <div class="card">
+        <h3>Qualité, produit et design</h3>
+        <div class="chips"><span>QA et tests</span><span>Automatisation des tests</span><span>Agile et Scrum</span><span>Gestion de produit</span><span>Analyse métier</span><span>UX Design</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Comment ça marche</span>
+      <h2 id="how-title">Prêt en moins d’une minute</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Choisissez vos sujets</h3><p>Sélectionnez les thèmes de votre examen ou de votre entretien. Ajoutez-en d’autres à tout moment.</p></div>
+      <div class="step"><h3>Entraînez-vous ou passez un examen</h3><p>Définissez le nombre de questions, la difficulté et les thèmes, ou utilisez vos paramètres enregistrés.</p></div>
+      <div class="step"><h3>Revoyez vos réponses et retravaillez vos erreurs</h3><p>Parcourez vos réponses, puis retravaillez vos erreurs jusqu’à faire progresser votre score.</p></div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="lang-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Langues</span>
+      <h2 id="lang-title">Préparez-vous dans votre langue</h2>
+    </div>
+    <div class="langs">
+      <div class="lang-card">
+        <strong class="gradient-text">23</strong>
+        <p>langues pour l’application et le contenu. Chaque question, réponse et explication est disponible dans chacune d’elles, et l’app suit automatiquement la langue de votre appareil.</p>
+        <div class="chips"><span>English</span><span>Español</span><span>Français</span><span>Português</span><span>Русский</span><span>Deutsch</span><span>日本語</span><span>Türkçe</span><span>Italiano</span><span>Polski</span><span>Українська</span><span>Nederlands</span><span>Română</span><span>Ελληνικά</span><span>Čeština</span><span>Slovenčina</span><span>Svenska</span><span>Magyar</span><span>עברית</span><span>Bahasa Indonesia</span><span>Tiếng Việt</span><span>한국어</span><span>العربية</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Vos questions, nos réponses</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Prepatorix est-elle gratuite&nbsp;?</summary>
+        <p>Oui. Tous les sujets, les modes Entraînement et Examen, les explications et la revue des réponses sont gratuits, sans limite quotidienne. Une formule Premium est prévue pour celles et ceux qui souhaitent se préparer plus rapidement&nbsp;: un score de préparation pour chaque sujet avec vos thèmes les plus faibles, une revue des erreurs de toutes vos sessions avec répétition espacée, ainsi qu’un plan d’étude pour votre assistant IA.</p>
+      </details>
+      <details>
+        <summary>Ai-je besoin d’un compte ou d’une connexion Internet&nbsp;?</summary>
+        <p>Ni compte ni inscription. Vous avez besoin d’une connexion uniquement pour télécharger un sujet&nbsp;: ensuite, ses questions sont stockées sur votre téléphone et l’app fonctionne dans l’avion ou le métro.</p>
+      </details>
+      <details>
+        <summary>Que se passe-t-il si je ferme l’app au milieu d’un examen&nbsp;?</summary>
+        <p>Rien n’est perdu. Vos réponses et le chronomètre sont enregistrés en continu, et la session s’ouvre exactement là où vous l’avez laissée.</p>
+      </details>
+      <details>
+        <summary>Qui rédige les questions&nbsp;?</summary>
+        <p>Les questions sont conçues pour une préparation aux entretiens et vérifiées avec soin. Chacune comporte une explication. Si quelque chose semble incorrect, signalez-le directement depuis la question et nous le corrigerons.</p>
+      </details>
+      <details>
+        <summary>Existe-t-il une version pour iPhone&nbsp;?</summary>
+        <p>L’app iOS arrive bientôt. Prepatorix est disponible dès aujourd’hui sur Android.</p>
+      </details>
+      <details>
+        <summary>Quelles données l’app collecte-t-elle&nbsp;?</summary>
+        <p>Vos réponses et votre progression restent sur votre appareil. Nous utilisons des statistiques d’utilisation anonymes pour améliorer l’app. Consultez les détails dans notre <a href="/fr/privacy/">Politique de confidentialité</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="download" aria-labelledby="cta-title">
+  <div class="wrap">
+    <div class="cta-band">
+      <img class="mark" src="/assets/prepatorix_mark_white.svg" alt="" width="64" height="82">
+      <h2 id="cta-title">Votre prochain entretien commence ici</h2>
+      <p>Téléchargez Prepatorix et répondez à votre première question en moins d’une minute.</p>
+      <div class="store-buttons">
+        <a class="badge badge-play" href="https://play.google.com/store/apps/details?id=app.prepatorix"><img src="/assets/badges/google-play-badge.png" alt="Disponible sur Google Play" width="207" height="80"></a>
+        <span class="store-soon" aria-label="App Store, bientôt disponible"><span class="store-soon-name">App Store</span><span class="store-soon-label">Bientôt disponible</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img class="logo-light" src="/assets/prepatorix_logo.svg" alt="Prepatorix" width="99" height="24">
+    <img class="logo-dark" src="/assets/prepatorix_logo_on_dark.svg" alt="Prepatorix" width="99" height="24">
+    <span>© 2026 Prepatorix</span>
+    <nav aria-label="Pied de page">
+      <a href="/fr/privacy/">Politique de confidentialité</a>
+      <a href="/fr/terms/">Conditions d’utilisation</a>
+      <a href="mailto:hello@prepatorix.app">Contact</a>
+      <a href="https://play.google.com/store/apps/details?id=app.prepatorix">Google Play</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  // Android visitors go straight to Google Play; everyone else scrolls to the download section,
+  // since there is no App Store listing yet and a desktop cannot install the app directly.
+  (function () {
+    var platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.userAgent;
+    if (/android/i.test(platform)) {
+      document.getElementById("get-app").href = "https://play.google.com/store/apps/details?id=app.prepatorix";
+    }
+  })();
+</script>
+</body>
+</html>
